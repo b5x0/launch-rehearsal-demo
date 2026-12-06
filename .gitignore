@@ -68,3 +68,6 @@ logs/
 demo/tests/node_modules
 backend/.hf-cache/
 backend/runs/
+
+# Local rules for Claude sessions (names private infrastructure): never commit
+CLAUDE.md

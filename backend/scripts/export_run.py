@@ -243,7 +243,7 @@ h1,h2,.big{font-family:'Bricolage Grotesque','DM Sans','Helvetica Neue',Arial,sa
 .panel{background:#fff;border-radius:16px;padding:22px 28px;margin-bottom:22px}
 blockquote{font-size:27px;line-height:1.35;font-style:italic}
 .who{font-size:21px;color:#46535F;margin-top:8px}
-.chip{display:inline-block;background:#1F2A36;color:#fff;border-radius:999px;padding:4px 22px;font-size:30px;font-weight:800;margin-right:16px;font-family:'Bricolage Grotesque','DM Sans',Arial,sans-serif}
+.chip{display:inline-block;white-space:nowrap;background:#1F2A36;color:#fff;border-radius:999px;padding:4px 22px;font-size:30px;font-weight:800;margin-right:16px;font-family:'Bricolage Grotesque','DM Sans',Arial,sans-serif}
 .row{display:flex;align-items:center}
 .meaning{font-size:24px;line-height:1.3}
 .fm{font-size:26px;font-weight:700;margin-bottom:6px}
@@ -267,7 +267,7 @@ def card_html(d: Dict[str, Any]) -> str:
     legend = " &nbsp;&nbsp; ".join(f'<span style="white-space:nowrap">{sw.get(s, "")} {c.get(s, 0)} {STANCE_WORDS[s]}</span>'
                                    for s in STANCE_ORDER)
     obj = d.get("objection")
-    obj_html = (f'<div class="panel"><div class="label">Top objection</div><blockquote>“{e(obj["quote"])}”</blockquote>'
+    obj_html = (f'<div class="panel"><div class="label">Top objection</div><blockquote>“{e(obj["quote"])}”{"" if obj["quote"].rstrip().endswith((".", "!", "?", "…")) else "…"}</blockquote>'
                 f'<div class="who">— {e(obj["agent"])}</div></div>') if obj else ""
     fm = d.get("failure_mode")
     fm_html = (f'<div class="panel"><div class="label">Top failure mode</div><div class="fm">{e(fm["title"])}</div>'
@@ -276,7 +276,9 @@ def card_html(d: Dict[str, Any]) -> str:
     if fx:
         fix_html = (f'<div class="panel"><div class="label">Fix tried</div><div class="fix">'
                     f'<span class="badge{"" if fx["adopted"] else " no"}">{"Adopted" if fx["adopted"] else "Rejected"}</span>'
-                    f'{e(fx["reason"])}</div></div>')
+                    f'{e(fx.get("description", ""))[:140]}<br><b>{round(100*fx["before"]["share_sign_up"])}% → '
+                    f'{round(100*fx["after"]["share_sign_up"])}% would sign up</b> · gain {fx["gain"]:+.2f} vs noise margin '
+                    f'{fx["noise_margin"]:.2f}</div></div>')
     else:
         fix_html = ""
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{e(d['title'])}</title>
@@ -412,7 +414,16 @@ def main() -> int:
 
     gk = grade_key(trust.get("grade"))
     meaning = GRADE_MEANING[gk]
-    herd_ok = trust.get("herd_measurable", det.get("herd_measurable"))
+    # Recomputed from the actions with the same rule herd_index() uses (>= 10 targeted engagements, >= 3 targets).
+    _eng = ("LIKE_POST", "REPOST", "QUOTE_POST", "CREATE_COMMENT", "LIKE_COMMENT", "DISLIKE_POST", "DISLIKE_COMMENT")
+    _t: Dict[Any, int] = {}
+    for _a in art_d.get("actions", []):
+        if _a.get("action_type") in _eng:
+            _args = _a.get("action_args") or {}
+            _k = next((_args[k] for k in ("post_id", "comment_id", "post_uuid") if _args.get(k) is not None), None)
+            if _k is not None:
+                _t[_k] = _t.get(_k, 0) + 1
+    herd_ok = sum(_t.values()) >= 10 and len(_t) >= 3
     herd = trust.get("herd_index", verdict.get("herd_index"))
     herd_val = round(float(herd), 3) if (herd_ok and herd is not None) else None
     auc_ci = trust.get("auc_ci90")
@@ -427,13 +438,19 @@ def main() -> int:
         bc, ac = counts_of(verdict), counts_of(best["verdict"])
         gain, margin = float(best.get("delta") or 0), float(pm.get("margin_used") or 0)
         adopted = bool(pm["iterations"][0].get("chosen")) and pm["iterations"][0]["chosen"] == best.get("label")
+        scale = "on the calibrated scale" if "calibrated odds" in (pm.get("summary") or "") else "in the share that would sign up"
+        shares = (f"Would sign up: {round(100*float(bc['share_sign_up']))}% before "
+                  f"({bc.get('would_sign_up')} of {bc.get('total')}), {round(100*float(ac['share_sign_up']))}% after "
+                  f"({ac.get('would_sign_up')} of {ac.get('total')}). ")
         if adopted:
-            reason = f"Gain {gain:+.2f} is above the noise margin {margin:.2f}, so the fix was adopted."
+            reason = shares + f"The decision uses the gain {scale}: {gain:+.2f}, above the noise margin {margin:.2f}, so the fix was adopted."
         elif gain < margin:
-            reason = f"Gain {gain:+.2f} is below the noise margin {margin:.2f}, so the fix was rejected."
+            reason = shares + f"The decision uses the gain {scale}: {gain:+.2f}, below the noise margin {margin:.2f}, so the fix was rejected."
         else:
-            reason = (f"Gain {gain:+.2f} reaches the noise margin {margin:.2f}, but the pre-mortem did not choose "
-                      "this fix, so it was rejected.")
+            reason = shares + (f"The gain {scale} ({gain:+.2f}) reaches the noise margin {margin:.2f}, but the "
+                               "pre-mortem did not choose this fix, so it was rejected.")
+        if dropped:
+            reason += f" {dropped} people from the original crowd were not rebuilt in the fix run, so the dots compare the {len(ba_rows)} people present in both."
         fix = {
             "description": best.get("what_changed") or best.get("label", ""),
             "before": {"agents": [{"id": i, "name": n, "stance": b} for n, i, b, _ in ba_rows],

@@ -1,0 +1,253 @@
+{
+ "adoption_score": 0.35,
+ "purchase_intent": 0.35,
+ "top_objections": [
+  "No. In my forty years of engineering, I have learned that the only way to know if a machine works—or if a tool is useful—is to build the prototype and hold it in your own hands, not to ask a generative algorithm to"
+ ],
+ "top_motivations": [
+  "Structured pre-mortem to identify blind spots early",
+  "Cost-effective alternative to manual surveys for students/early-stage founders",
+  "Potential to save months of wasted development time"
+ ],
+ "herd_index": 0.0,
+ "n_actions": 33,
+ "rationale": "The tool faces a significant 'authenticity gap' where experienced founders and researchers view synthetic data as inherently inferior to real-world friction. While it has clear utility as a low-cost brainstorming aid for students or inexperienced founders, it struggles to displace established, high-fidelity validation methods like paid ad campaigns or direct user testing.",
+ "details": {
+  "score_definition": "share of roster agents whose interview stance is would_sign_up",
+  "herd_measurable": true,
+  "engagement_actions": 13,
+  "counts": {
+   "would_sign_up": 7,
+   "would_not": 1,
+   "undecided": 12,
+   "total": 20,
+   "share_sign_up": 0.35
+  },
+  "per_agent": [
+   {
+    "agent_id": 0,
+    "name": "Anita Desai",
+    "stance": "undecided",
+    "quote": "Not sure.\n\nWhile the simulation of AI customers and the pre-mortem feature could offer interesting data points for my sustainable housing platform, I am wary of how well it can synthesize the nuances of urban design and",
+    "quote_source": "interview",
+    "method": "fallback"
+   },
+   {
+    "agent_id": 2,
+    "name": "Aarav Mehta",
+    "stance": "undecided",
+    "quote": "I’d probably give it a look if it were priced under $20-30 for a few runs, but today I mostly rely on building a simple landing page with a waitlist and running cheap targeted ads or cold outreach to get real data.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 3,
+    "name": "Noah Kim",
+    "stance": "undecided",
+    "quote": "I would only consider this tool if its training data for \"known outcomes\" could be audited for academic rigor, as a flawed simulation could lead to premature rejection of potentially viable research initiatives.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 4,
+    "name": "Chloe Dubois",
+    "stance": "would_sign_up",
+    "quote": "Yes, I would absolutely sign up for this!",
+    "quote_source": "interview",
+    "method": "fallback"
+   },
+   {
+    "agent_id": 5,
+    "name": "Liam O'Connor",
+    "stance": "undecided",
+    "quote": "For this to be a viable tool for a seasoned founder, it would need to prove its predictive accuracy with a level of rigor that outweighs the cost of my existing, human-in-the-loop validation processes.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 6,
+    "name": "Sofia Martinez",
+    "stance": "would_sign_up",
+    "quote": "I would pay around $30–$50 USD per project for this kind of \"reality check,\" as it’s a small price to pay to avoid the months of wasted development time that could sink a social enterprise.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 7,
+    "name": "Viktor Volkov",
+    "stance": "undecided",
+    "quote": "I would only consider this tool if it proved significantly more cost-effective than my current $200–$500 per project validation budget.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 10,
+    "name": "Carlos Ruiz",
+    "stance": "undecided",
+    "quote": "I would only consider investing in this if the tool could provide verifiable, cross-referenced longitudinal studies that outperform my current manual data-first methodology.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 11,
+    "name": "Marcus Thorne",
+    "stance": "would_sign_up",
+    "quote": "I would be willing to pay a premium enterprise subscription fee if this simulation consistently maps to the 14-startup benchmark data, as it would automate the rigorous gatekeeping protocols I currently enforce manually.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 12,
+    "name": "Rachel Goldberg",
+    "stance": "undecided",
+    "quote": "Not sure.\n\nWhile the premise of reducing cognitive load for first-time founders is compelling, I remain skeptical of simulated \"AI customers\" as a replacement for the nuanced qualitative insights gained from real human",
+    "quote_source": "interview",
+    "method": "fallback"
+   },
+   {
+    "agent_id": 13,
+    "name": "Sarah Jenkins",
+    "stance": "would_sign_up",
+    "quote": "I would allocate a budget of roughly £100–£200 per month for this tool to accelerate the initial \"pre-mortem\" phase and eliminate non-viable ideas before they consume our primary research budget.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 15,
+    "name": "Emily Chen",
+    "stance": "would_sign_up",
+    "quote": "Yes, I would absolutely sign up for this.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 16,
+    "name": "Ingrid Berg",
+    "stance": "undecided",
+    "quote": "I would need to see a very clear, transparent pricing model and proof of its reliability before committing any of my limited budget to a new digital service.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 18,
+    "name": "David Osei",
+    "stance": "undecided",
+    "quote": "I would only consider this if it offered a significant time-saving advantage over my current method, but for now, my boots-on-the-ground validation approach is what keeps my retail business lean and risk-free.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 19,
+    "name": "Samuel Adeyemi",
+    "stance": "would_sign_up",
+    "quote": "As someone who’s spent way too many nights building MVPs that ended up as digital ghost towns, I’d definitely use this to sanity-check my ideas before diving into the code.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 20,
+    "name": "Isabella Silva",
+    "stance": "undecided",
+    "quote": "Sometimes our gut is the best guide, but having a structure to check blind spots makes the journey so much smoother. Love this approach! 🚀✨",
+    "quote_source": "action",
+    "method": "llm"
+   },
+   {
+    "agent_id": 21,
+    "name": "Hans Müller",
+    "stance": "would_not",
+    "quote": "No. In my forty years of engineering, I have learned that the only way to know if a machine works—or if a tool is useful—is to build the prototype and hold it in your own hands, not to ask a generative algorithm to",
+    "quote_source": "interview",
+    "method": "fallback"
+   },
+   {
+    "agent_id": 22,
+    "name": "Fatima Al-Sayed",
+    "stance": "undecided",
+    "quote": "I would only consider integrating this if it demonstrated clear ROI by significantly reducing the cost-per-acquisition during the initial validation phase without compromising the integrity of our quantitative datasets.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 23,
+    "name": "Kenji Tanaka",
+    "stance": "undecided",
+    "quote": "To earn my approval, this tool would need to provide absolute transparency into its training methodology to ensure it meets our strict institutional compliance and quality control standards.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 24,
+    "name": "Elena Rossi",
+    "stance": "would_sign_up",
+    "quote": "Finally, a way to test my final year project without bothering my friends with surveys! This AI simulation tool sounds like a game-changer for student developers on a budget.",
+    "quote_source": "action",
+    "method": "llm"
+   }
+  ],
+  "excluded_agents": [
+   {
+    "agent_id": 1,
+    "name": "Startup Incubator",
+    "stance": "would_sign_up",
+    "quote": "If this tool can accurately predict market fit based on historical outcomes, it could save my founders months of wasted development time. Testing it with my next cohort.",
+    "quote_source": "action",
+    "method": "llm"
+   },
+   {
+    "agent_id": 8,
+    "name": "WhatsApp",
+    "stance": "undecided",
+    "quote": "I would likely only be comfortable using a tool like this if it operated with the same \"privacy-first\" standard that I champion for my own users.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 9,
+    "name": "David Osei's retail business",
+    "stance": "would_sign_up",
+    "quote": "Yes. As someone who spends significant time gauging interest via WhatsApp and Facebook groups before importing a single container, this tool would save me weeks of manual community polling and help me refine my inventory",
+    "quote_source": "interview",
+    "method": "fallback"
+   },
+   {
+    "agent_id": 14,
+    "name": "Facebook",
+    "stance": "undecided",
+    "quote": "Not sure. While the premise of using AI to simulate customer feedback and conduct pre-mortems is an intriguing addition to the entrepreneurial toolkit, Facebook’s ecosystem already provides organic, real-time community",
+    "quote_source": "interview",
+    "method": "fallback"
+   },
+   {
+    "agent_id": 17,
+    "name": "UserTesting.com",
+    "stance": "would_sign_up",
+    "quote": "I would be willing to pay a subscription or project-based fee—perhaps $50–$100 per idea validation—given the time and capital it saves compared to traditional prototype development.",
+    "quote_source": "interview",
+    "method": "llm"
+   }
+  ],
+  "objections": [
+   {
+    "quote": "No. In my forty years of engineering, I have learned that the only way to know if a machine works—or if a tool is useful—is to build the prototype and hold it in your own hands, not to ask a generative algorithm to",
+    "agent": "Hans Müller",
+    "agent_id": 21
+   }
+  ],
+  "analyst_score": 0.35,
+  "analyst_purchase_intent": 0.15,
+  "analyst_objections": [
+   "Risk of 'hallucinated' validation leading to false confidence",
+   "Preference for real-world market signals (ad spend, landing pages) over synthetic data",
+   "Lack of qualitative depth compared to human-centric research",
+   "Perception as a 'supplement' rather than a replacement for primary discovery",
+   "Budgetary prioritization of infrastructure (hosting/domains) over validation tools"
+  ],
+  "analyst_motivations": [
+   "Structured pre-mortem to identify blind spots early",
+   "Cost-effective alternative to manual surveys for students/early-stage founders",
+   "Potential to save months of wasted development time"
+  ],
+  "analyst_rationale": "The tool faces a significant 'authenticity gap' where experienced founders and researchers view synthetic data as inherently inferior to real-world friction. While it has clear utility as a low-cost brainstorming aid for students or inexperienced founders, it struggles to displace established, high-fidelity validation methods like paid ad campaigns or direct user testing."
+ }
+}

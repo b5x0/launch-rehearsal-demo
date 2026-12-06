@@ -1,1 +1,9 @@
-{ "runs": [] }
+{
+  "runs": [
+    {
+      "slug": "a-our-idea",
+      "title": "Our own idea",
+      "one_line": "A tool to rehearse a launch: would founders, student teams and incubators sign up?"
+    }
+  ]
+}

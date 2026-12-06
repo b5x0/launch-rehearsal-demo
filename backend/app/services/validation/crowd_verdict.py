@@ -25,6 +25,23 @@ def _engagements(actions: List[Dict[str, Any]]) -> int:
     return sum(1 for a in actions if a.get("action_type") in ENGAGEMENT_ACTIONS)
 
 
+def herd_is_measurable(actions: List[Dict[str, Any]]) -> bool:
+    """Same data condition herd_index() uses: >= 10 targeted engagements on >= 3 distinct targets."""
+    from collections import Counter
+
+    from .extractor import ENGAGEMENT_ACTIONS
+
+    targets: Counter = Counter()
+    for a in actions:
+        if a.get("action_type") not in ENGAGEMENT_ACTIONS:
+            continue
+        args = a.get("action_args") or {}
+        t = next((args[k] for k in ("post_id", "comment_id", "post_uuid") if args.get(k) is not None), None)
+        if t is not None:
+            targets[t] += 1
+    return sum(targets.values()) >= 10 and len(targets) >= 3
+
+
 def _norm(name: Any) -> str:
     return " ".join(str(name or "").lower().split())
 
@@ -87,7 +104,7 @@ class CrowdVerdictExtractor:
             details={
                 "score_definition": "share of roster agents whose interview stance is would_sign_up",
                 # herd_index() returns 0.0 when there are under 10 engagement actions: that means "not measurable"
-                "herd_measurable": _engagements(artifacts.actions) >= 10,
+                "herd_measurable": herd_is_measurable(artifacts.actions),
                 "engagement_actions": _engagements(artifacts.actions),
                 "counts": counts,
                 "per_agent": crowd,

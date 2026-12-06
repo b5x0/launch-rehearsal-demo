@@ -10,6 +10,11 @@ const STAGES = [
 const prefersReduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 // Small DOM helper. Always uses textContent, so run data can never inject markup.
+const STANCE_ORDER = ["would_sign_up", "undecided", "would_not"];
+function sortByStance(agents) {
+  return [...agents].sort((a, b) => STANCE_ORDER.indexOf(a.stance) - STANCE_ORDER.indexOf(b.stance));
+}
+
 function el(tag, props = {}, ...kids) {
   const n = document.createElement(tag);
   for (const [k, v] of Object.entries(props)) {
@@ -73,7 +78,7 @@ function crowdSection(run) {
   const c = run.crowd;
   s.append(el("p", { class: "muted", text: run.crowd_description || "" }),
     el("p", { class: "big", text: `${pct(c.share_sign_up)} would sign up` }),
-    dotGrid(c.agents, "crowd-grid"), legend(c.counts),
+    dotGrid(sortByStance(c.agents), "crowd-grid"), legend(c.counts),
     el("h3", { text: "Top objections" }));
   for (const o of run.objections || []) {
     s.append(el("blockquote", {}, el("p", { text: o.quote }), el("footer", { text: "— " + o.agent })));
@@ -111,7 +116,7 @@ function failSection(pm) {
   const side = (label, part) => el("div", {}, el("h4", { text: `${label}: ${pct(part.share_sign_up)} would sign up` }), dotGrid(part.agents));
   s.append(el("p", { text: fx.description }),
     el("div", { class: "compare" }, side("Before", fx.before), side("After", fx.after)),
-    el("p", { text: `Gain: ${pct(fx.gain)}. Noise margin: ${pct(fx.noise_margin)}.` }),
+    el("p", { text: `Gain ${fx.gain >= 0 ? "+" : ""}${fx.gain.toFixed(2)} against a noise margin of ${fx.noise_margin.toFixed(2)}.` }),
     el("p", {}, el("span", { class: "badge" + (fx.adopted ? "" : " no"), text: fx.adopted ? "Adopted" : "Rejected" }), " " + fx.reason));
   return s;
 }

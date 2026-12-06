@@ -33,7 +33,7 @@ async function loadCards() {
     const runs = (await res.json()).runs || [];
     if (!runs.length) throw new Error("none");
     for (const r of runs) {
-      const b = el("button", { class: "card", type: "button" },
+      const b = el("button", { class: "card", type: "button", "data-slug": r.slug },
         el("strong", { text: r.title }), el("span", { class: "muted", text: r.one_line }));
       b.addEventListener("click", () => { location.hash = "run=" + r.slug; });
       list.append(el("li", {}, b));
@@ -90,7 +90,9 @@ function trustSection(t) {
     const ci = Array.isArray(t.auc_ci) ? ` (interval ${t.auc_ci[0].toFixed(2)} to ${t.auc_ci[1].toFixed(2)})` : "";
     s.append(el("p", { text: `AUC: ${t.auc.toFixed(2)}${ci}. 0.50 is a coin flip, 1.00 is perfect.` }));
   }
-  s.append(el("p", { text: `Herding index: ${t.herd_index.toFixed(2)}. How much the crowd copies each other. Higher means be more careful.` }));
+  s.append(el("p", { text: t.herd_index == null
+    ? "Herding index: Not enough interaction to measure."
+    : `Herding index: ${t.herd_index.toFixed(2)}. How much the crowd copies each other. Higher means be more careful.` }));
   if (t.stale) s.append(el("div", { class: "warn", role: "note", text: "Warning: this check may be out of date. " + (t.stale_reason || "") }));
   if (t.grade === "D" || t.grade === "F") s.append(el("p", { class: "warn strong", text: "This is not a forecast. Ask real people." }));
   return s;

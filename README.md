@@ -1,203 +1,107 @@
-<div align="center">
+# Launch rehearsal (demo)
 
-<img src="./static/image/MiroFish_logo_compressed.jpeg" alt="MiroFish Logo" width="75%"/>
+Rehearse your launch before you build. A founder's pitch becomes a crowd of AI customers who each say whether they
+would sign up; the engine is graded on 14 past startups with known outcomes before its answer is shown; and a
+pre-mortem names the likeliest reasons customers stay away, each with the cheapest real-world test, and re-tests one
+fix against a noise margin.
 
-<a href="https://trendshift.io/repositories/16144" target="_blank"><img src="https://trendshift.io/api/badge/repositories/16144" alt="666ghj%2FMiroFish | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+- **Live page (static, saved runs):** https://b5x0.github.io/launch-rehearsal-demo/
+- **The three documented simulations:** [`docs/simulations/INDEX.md`](docs/simulations/INDEX.md)
+- **Numbers we can say:** [`docs/NUMBERS_WE_CAN_SAY.md`](docs/NUMBERS_WE_CAN_SAY.md) · progress log:
+  [`docs/PROGRESS.md`](docs/PROGRESS.md) · spend log: [`docs/SPEND.md`](docs/SPEND.md)
 
-简洁通用的群体智能引擎，预测万物
-</br>
-<em>A Simple and Universal Swarm Intelligence Engine, Predicting Anything</em>
+Built on [MiroFish](https://github.com/666ghj/MiroFish) (commit `7657031`), AGPL-3.0. This repository is the
+modified source, offered as the AGPL requires. MiroFish's own README: [`README-MIROFISH.md`](README-MIROFISH.md).
 
-<a href="https://www.shanda.com/" target="_blank"><img src="./static/image/shanda_logo.png" alt="666ghj%2FMiroFish | Shanda" height="40"/></a>
+## What is in here
 
-[![GitHub Stars](https://img.shields.io/github/stars/666ghj/MiroFish?style=flat-square&color=DAA520)](https://github.com/666ghj/MiroFish/stargazers)
-[![GitHub Watchers](https://img.shields.io/github/watchers/666ghj/MiroFish?style=flat-square)](https://github.com/666ghj/MiroFish/watchers)
-[![GitHub Forks](https://img.shields.io/github/forks/666ghj/MiroFish?style=flat-square)](https://github.com/666ghj/MiroFish/network)
-[![Docker](https://img.shields.io/badge/Docker-Build-2496ED?style=flat-square&logo=docker&logoColor=white)](https://hub.docker.com/)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/666ghj/MiroFish)
+| Part | Where |
+|---|---|
+| Static demo page (one page, plain HTML/JS, mobile first) | `demo/` (`index.html`, `app.js`, `styles.css`, saved runs in `demo/runs/`) |
+| Validation layer: crowd roster, interviews, per-agent stances with verbatim quotes, trust grade, pre-mortem | `backend/app/services/validation/` |
+| Run scripts | `backend/scripts/run_full.py`, `backtest_demo.py`, `export_run.py`, `overnight.sh` |
+| OpenAI-format → Vertex AI proxy with usage log and hard spend cap | `backend/scripts/vertex_proxy.py` |
+| Rebuilt 14 historical cases + sources | `backend/app/services/validation/data/` |
 
-[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=flat-square&logo=discord&logoColor=white)](http://discord.gg/ePf5aPaHnA)
-[![X](https://img.shields.io/badge/X-Follow-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/mirofish_ai)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/mirofish_ai/)
+## Where your text goes (data flow)
 
-[English](./README.md) | [中文文档](./README-ZH.md)
+When a simulation is **run**, the pitch and a roster of AI personas written from it are sent to **Google Vertex AI**
+(the model, `gemini-3.1-flash-lite`) and to **Zep Cloud** (a memory graph MiroFish builds from the text). Agent posts
+and interviews stay in the backend (MiroFish's option to write them back to Zep is off). **Opening a saved run on the
+page sends nothing anywhere**: it is a static JSON file. The deployed page has no live "try it" path.
 
-</div>
+## Run it locally
 
-## ⚡ Overview
-
-**MiroFish** is a next-generation AI prediction engine powered by multi-agent technology. By extracting seed information from the real world (such as breaking news, policy drafts, or financial signals), it automatically constructs a high-fidelity parallel digital world. Within this space, thousands of intelligent agents with independent personalities, long-term memory, and behavioral logic freely interact and undergo social evolution. You can inject variables dynamically from a "God's-eye view" to precisely deduce future trajectories — **rehearse the future in a digital sandbox, and win decisions after countless simulations**.
-
-> You only need to: Upload seed materials (data analysis reports or interesting novel stories) and describe your prediction requirements in natural language</br>
-> MiroFish will return: A detailed prediction report and a deeply interactive high-fidelity digital world
-
-### Our Vision
-
-MiroFish is dedicated to creating a swarm intelligence mirror that maps reality. By capturing the collective emergence triggered by individual interactions, we break through the limitations of traditional prediction:
-
-- **At the Macro Level**: We are a rehearsal laboratory for decision-makers, allowing policies and public relations to be tested at zero risk
-- **At the Micro Level**: We are a creative sandbox for individual users — whether deducing novel endings or exploring imaginative scenarios, everything can be fun, playful, and accessible
-
-From serious predictions to playful simulations, we let every "what if" see its outcome, making it possible to predict anything.
-
-## 🌐 Live Demo
-
-Welcome to visit our online demo environment and experience a prediction simulation on trending public opinion events we've prepared for you: [mirofish-live-demo](https://666ghj.github.io/mirofish-demo/)
-
-## 📸 Screenshots
-
-<div align="center">
-<table>
-<tr>
-<td><img src="./static/image/Screenshot/运行截图1.png" alt="Screenshot 1" width="100%"/></td>
-<td><img src="./static/image/Screenshot/运行截图2.png" alt="Screenshot 2" width="100%"/></td>
-</tr>
-<tr>
-<td><img src="./static/image/Screenshot/运行截图3.png" alt="Screenshot 3" width="100%"/></td>
-<td><img src="./static/image/Screenshot/运行截图4.png" alt="Screenshot 4" width="100%"/></td>
-</tr>
-<tr>
-<td><img src="./static/image/Screenshot/运行截图5.png" alt="Screenshot 5" width="100%"/></td>
-<td><img src="./static/image/Screenshot/运行截图6.png" alt="Screenshot 6" width="100%"/></td>
-</tr>
-</table>
-</div>
-
-## 🎬 Demo Videos
-
-### 1. Wuhan University Public Opinion Simulation + MiroFish Project Introduction
-
-<div align="center">
-<a href="https://www.bilibili.com/video/BV1VYBsBHEMY/" target="_blank"><img src="./static/image/武大模拟演示封面.png" alt="MiroFish Demo Video" width="75%"/></a>
-
-Click the image to watch the complete demo video for prediction using BettaFish-generated "Wuhan University Public Opinion Report"
-</div>
-
-### 2. Dream of the Red Chamber Lost Ending Simulation
-
-<div align="center">
-<a href="https://www.bilibili.com/video/BV1cPk3BBExq" target="_blank"><img src="./static/image/红楼梦模拟推演封面.jpg" alt="MiroFish Demo Video" width="75%"/></a>
-
-Click the image to watch MiroFish's deep prediction of the lost ending based on hundreds of thousands of words from the first 80 chapters of "Dream of the Red Chamber"
-</div>
-
-> **Financial Prediction**, **Political News Prediction** and more examples coming soon...
-
-## 🔄 Workflow
-
-1. **Graph Building**: Seed extraction & Individual/collective memory injection & GraphRAG construction
-2. **Environment Setup**: Entity relationship extraction & Persona generation & Agent configuration injection
-3. **Simulation**: Dual-platform parallel simulation & Auto-parse prediction requirements & Dynamic temporal memory updates
-4. **Report Generation**: ReportAgent with rich toolset for deep interaction with post-simulation environment
-5. **Deep Interaction**: Chat with any agent in the simulated world & Interact with ReportAgent
-
-## 🚀 Quick Start
-
-### Option 1: Source Code Deployment (Recommended)
-
-#### Prerequisites
-
-| Tool | Version | Description | Check Installation |
-|------|---------|-------------|-------------------|
-| **Node.js** | 18+ | Frontend runtime, includes npm | `node -v` |
-| **Python** | ≥3.11, ≤3.12 | Backend runtime | `python --version` |
-| **uv** | Latest | Python package manager | `uv --version` |
-
-#### 1. Configure Environment Variables
+Requirements: Docker (the locked `torch` has no macOS Intel wheel, so the backend runs in a Linux container), a
+Vertex AI API key, a Zep Cloud API key.
 
 ```bash
-# Copy the example configuration file
-cp .env.example .env
-
-# Edit the .env file and fill in the required API keys
+cp .env.example .env          # fill VERTEX_API_KEY, VERTEX_PROJECT, ZEP_API_KEY and the LLM_* lines for the proxy
+docker build -f Dockerfile.demo -t lr-demo:dev .
+./scripts/dev_up.sh           # Flask on 127.0.0.1:5001 + the Vertex proxy inside the container
 ```
 
-**Required Environment Variables:**
+The first simulation downloads `Twitter/twhin-bert-base` (~1.1 GB) from Hugging Face; it is cached in
+`backend/.hf-cache`.
 
-```env
-# LLM API Configuration (supports any LLM API with OpenAI SDK format)
-# Recommended: Alibaba Qwen-plus model via Bailian Platform: https://bailian.console.aliyun.com/
-# High consumption, try simulations with fewer than 40 rounds first
-LLM_API_KEY=your_api_key
-LLM_BASE_URL=https://dashscope.aliyuncs.com/compatible-mode/v1
-LLM_MODEL_NAME=qwen-plus
-
-# Zep Cloud Configuration
-# Free monthly quota is sufficient for simple usage: https://app.getzep.com/
-ZEP_API_KEY=your_zep_api_key
-```
-
-#### 2. Install Dependencies
+Run one documented simulation (about 7 minutes and $0.14 per crowd run; a pre-mortem adds up to 4 fix re-runs):
 
 ```bash
-# One-click installation of all dependencies (root + frontend + backend)
-npm run setup:all
+docker exec lr-backend sh -c "cd /app/backend && uv run --no-sync python scripts/run_full.py --seed runs/my-idea/seed.md --out runs/my-idea --premortem"
 ```
 
-Or install step by step:
+Run the reality check (14 cases, cached per case and settings fingerprint):
 
 ```bash
-# Install Node dependencies (root + frontend)
-npm run setup
-
-# Install Python dependencies (backend, auto-creates virtual environment)
-npm run setup:backend
+docker exec lr-backend sh -c "cd /app/backend && uv run --no-sync python scripts/backtest_demo.py"
 ```
 
-#### 3. Start Services
+Preview the page: `cd demo && python3 -m http.server 4173`, then open http://127.0.0.1:4173/.
+Page tests: `cd demo/tests && npm install && npx playwright install chromium && npx playwright test`.
+Backend tests: `docker exec lr-backend sh -c "cd /app/backend && uv run --no-sync python -m pytest tests/test_validation.py tests/test_per_agent.py tests/test_real_fixture.py -q"`.
+
+## Add a saved run to the page
 
 ```bash
-# Start both frontend and backend (run from project root)
-npm run dev
+python3 backend/scripts/export_run.py --run backend/runs/my-idea --doc docs/simulations/05-my-idea \
+  --slug my-idea --title "My idea" --one-line "One line for the card" --crowd "Who the crowd was" \
+  --profile backend/runs/backtest/trust_profile.json
 ```
 
-**Service URLs:**
-- Frontend: `http://localhost:3000`
-- Backend API: `http://localhost:5001`
+It checks that every quote is a verbatim substring of the simulation output (and refuses to write otherwise), writes
+the documentation folder, `demo/runs/my-idea.json` and the index entry. Commit and push: the GitHub Pages workflow
+deploys `demo/`.
 
-**Start Individually:**
+## Deploy
 
-```bash
-npm run backend   # Start backend only
-npm run frontend  # Start frontend only
-```
+- **GitHub Pages (current):** `.github/workflows/pages.yml` publishes `demo/` (without tests or fixtures) on every push
+  to `main` that touches `demo/`. Free.
+- **Vercel (alternative):** import the repository in Vercel; `vercel.json` copies `demo/` to `public/`. No build
+  step, no environment variables, free tier.
 
-### Option 2: Docker Deployment
+## Environment variables
 
-```bash
-# 1. Configure environment variables (same as source deployment)
-cp .env.example .env
+| Variable | Meaning |
+|---|---|
+| `LLM_API_KEY`, `LLM_BASE_URL`, `LLM_MODEL_NAME` | MiroFish's OpenAI-format settings. With the proxy: `unused-by-proxy`, `http://127.0.0.1:8787/v1`, `google/gemini-3.1-flash-lite` |
+| `VERTEX_API_KEY`, `VERTEX_PROJECT`, `VERTEX_LOCATION` | Used only by the proxy. The key is sent as `x-goog-api-key` (Vertex rejects it as `Bearer`) |
+| `SPEND_HARD_CAP_USD` | The proxy refuses every call once the logged spend reaches it |
+| `ZEP_API_KEY` | Zep Cloud (memory graph) |
+| `SIM_START_HOUR` | Shifts the simulated clock (upstream starts at 00:00, when every agent is asleep). Demo: 12 |
+| `DEMO_MAX_ROUNDS`, `DEMO_CROWD_SIZE` | Rounds per run and roster size. Demo: 3 and 20 |
 
-# 2. Pull image and start
-docker compose up -d
-```
+## Upstream files changed
 
-Reads `.env` from root directory by default, maps ports `3000 (frontend) / 5001 (backend)`
+See [`docs/UPSTREAM_CHANGES.md`](docs/UPSTREAM_CHANGES.md).
 
-> Mirror address for faster pulling is provided as comments in `docker-compose.yml`, replace if needed.
+## Teardown (temporary project, 2 days)
 
-## 📬 Join the Conversation
+The demo page is static and costs nothing. When the project ends:
 
-<div align="center">
-<img src="./static/image/QQ群.png" alt="QQ Group" width="60%"/>
-</div>
-
-&nbsp;
-
-The MiroFish team is recruiting full-time/internship positions. If you're interested in multi-agent simulation and LLM applications, feel free to send your resume to: **mirofish@shanda.com**
-
-## 📄 Acknowledgments
-
-**MiroFish has received strategic support and incubation from Shanda Group!**
-
-MiroFish's simulation engine is powered by **[OASIS (Open Agent Social Interaction Simulations)](https://github.com/camel-ai/oasis)**, We sincerely thank the CAMEL-AI team for their open-source contributions!
-
-## 📈 Project Statistics
-
-<a href="https://github.com/666ghj/MiroFish">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="static/image/star-history-dark.svg" />
-   <source media="(prefers-color-scheme: light)" srcset="static/image/star-history-light.svg" />
-   <img alt="666ghj/MiroFish Star History Chart" src="static/image/star-history-light.svg" />
- </picture>
-</a>
+1. Delete the `tmp` Vertex API key and the `tmp-vertex@callout6` service account (in the owner's console; billing
+   for model calls went to that project).
+2. Delete GCP project `temp-side-1205-1845` with `gcloud projects delete temp-side-1205-1845` (recoverable for
+   30 days). Nothing was created or deployed in it by this work; its own first API key was already deleted.
+3. Local: `docker rm -f -v lr-backend && docker rmi lr-demo:dev`; delete `.env`.
+4. Optionally unpublish GitHub Pages (repo Settings → Pages) or archive the repository. The AGPL source offer
+   matters only while a modified version is served.

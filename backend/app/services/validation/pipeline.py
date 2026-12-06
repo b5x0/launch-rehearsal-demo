@@ -25,7 +25,7 @@ INTERVIEW_TEMPLATE = (
 
 
 def interview_prompt(pitch: str) -> str:
-    return INTERVIEW_TEMPLATE.format(pitch=pitch.strip()[:1500])
+    return INTERVIEW_TEMPLATE.format(pitch=pitch.strip()[:2500])
 
 
 class Pipeline(Protocol):

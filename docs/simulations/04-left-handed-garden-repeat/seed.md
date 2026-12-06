@@ -1,0 +1,1 @@
+A monthly subscription box of tools and seeds for left-handed gardeners, $39 a month. Each box contains one or two garden hand tools designed for left-handed use (pruners, trowels, weeders, knives), a few packets of seasonal seeds, and a short printed guide with planting tips. Subscribers can pause or cancel at any time. It is sold online and shipped to the subscriber's home.

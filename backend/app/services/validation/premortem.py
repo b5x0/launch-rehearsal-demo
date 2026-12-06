@@ -169,7 +169,10 @@ class PreMortem:
 
     # -- scoring ----------------------------------------------------------
     def _prob(self, verdict: Verdict) -> float:
-        if self.calibration is not None and self.calibration.n_cases > 0:
+        # Demo edit: only map through calibration when it is usable. An unusable (weak or tiny) calibration
+        # flattens every difference, so fixes would be compared on a meaningless scale; compare the raw
+        # headline score (share that would sign up) instead, with the stricter uncalibrated margin.
+        if self.calibration is not None and self.calibration.usable:
             return cal.calibrated_probability(self.calibration, verdict.adoption_score)
         return verdict.adoption_score
 

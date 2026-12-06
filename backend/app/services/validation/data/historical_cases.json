@@ -1,0 +1,114 @@
+[
+ {
+  "case_id": "c01",
+  "name": "Buffer (2010)",
+  "category": "b2b",
+  "outcome": 1,
+  "outcome_note": "Launched in 2010, grew to about 1 million users with roughly 16,000 paying customers and $2 million revenue by September 2013, and is still operating.",
+  "seed_text": "The service is a web tool for people who share links and short posts on social networks. Users connect their accounts and add items to a queue. Instead of publishing everything at once, the tool spaces the items out and posts them at preset times across the day. A browser extension lets a user add the page they are reading to the queue with one click. It is aimed at individuals, freelancers and small businesses who want a steady presence on social networks without staying online all day or logging in many times. Social networks are growing quickly and many professionals feel pressure to post often. The service is free for one account with a short queue. A paid monthly plan costing about ten dollars adds more accounts, a longer queue and basic analytics on how posts perform. The founder built the first version alone in a few weeks and plans to add features based on early user feedback. Revenue comes only from the paid subscriptions."
+ },
+ {
+  "case_id": "c02",
+  "name": "Juicero (2016)",
+  "category": "hardware",
+  "outcome": 0,
+  "outcome_note": "Launched in 2016 at $699 (cut to $399 in 2017) and suspended sales in September 2017 after slow sales.",
+  "seed_text": "The company sells a countertop kitchen appliance that makes fresh juice at home. The appliance connects to home wifi and is controlled through a phone app. It does not take whole fruit. Instead, it uses single-serving packs of chopped fruits and vegetables that the company prepares and ships to the customer on a weekly basis. The customer places a pack in the appliance, which reads a code on the pack to check freshness and then presses it to release the juice into a glass in about a minute. The product is aimed at health-conscious urban professionals who like fresh juice but do not want to shop for produce, wash a blender, or clean a juicer. The appliance is a premium device with a high one-time price. The packs are sold only by subscription, at a few dollars each, and customers can skip or pause deliveries in the app. The company says the appliance applies far more pressing force than a typical household juicer to extract more liquid, and it ships in the first year to customers in a few metropolitan regions."
+ },
+ {
+  "case_id": "c03",
+  "name": "Zune (2006)",
+  "category": "hardware",
+  "outcome": 0,
+  "outcome_note": "Launched in November 2006 at $249.95, took only about 2% of US player sales in 2009, and Microsoft discontinued the hardware in 2011.",
+  "seed_text": "The company is releasing a portable digital media player with a hard drive that holds several thousand songs, along with photos and video clips. It has a medium-sized color screen, an FM radio and a directional control pad. A feature lets two players send songs to each other over a short-range wireless link, with the received songs playable for a limited number of days. The player works with a desktop application and an online store where users can buy tracks individually or pay a monthly fee for unlimited downloads to the device and computer. The target customers are music fans who want an alternative to the market-leading player, which already sells in large numbers and has a large library of accessories. The player is priced in the mid-range of existing hard-drive players and is sold through electronics retailers in North America first. The company plans a range of colors and accessories, and an online community for sharing recommendations with friends."
+ },
+ {
+  "case_id": "c04",
+  "name": "Warby Parker (2010)",
+  "category": "consumer",
+  "outcome": 1,
+  "outcome_note": "Launched in February 2010 as an online eyewear retailer and grew into a retailer with hundreds of stores and a stock listing in 2021.",
+  "seed_text": "The company is an online-only retailer of prescription eyeglasses sold directly to customers, without a middleman. Typical prescription glasses in physical stores cost several hundred dollars because of high markups and a small number of dominant manufacturers and brands. The company designs its own frames and sells them for a flat price of under one hundred dollars including prescription lenses. Customers choose up to five frames on the website, receive them at home for five days at no charge, try them on and send them back, then order their chosen pair with their prescription. Return shipping is paid. The target customers are young adults who are comfortable buying clothes and electronics online but have not yet bought glasses this way, since most people think they have to try frames on in person. For every pair sold, the company plans to fund a pair for someone in a developing country. The founders are business school students launching with a small team and a few dozen frame styles."
+ },
+ {
+  "case_id": "c05",
+  "name": "Reverb (2013)",
+  "category": "marketplace",
+  "outcome": 1,
+  "outcome_note": "Launched in 2013 and grew into a leading online marketplace for musical gear; Etsy bought it in 2019 and it was sold on to new owners in 2025.",
+  "seed_text": "The service is an online marketplace for new, used and vintage musical instruments and audio equipment, such as guitars, amplifiers, synthesizers and effects pedals. Sellers list items for free and pay a percentage commission only when something sells, plus a payment processing fee. Buyers can browse by instrument type, brand and condition, and a price guide built from actual sales helps both sides judge what a fair price is. It is aimed at working musicians and hobbyists who currently buy and sell gear through general auction sites with high fees, local classified ads with little protection, or forum threads. The founder, who also runs a music equipment store, says that existing sites are not built for the details that matter to players, like model years, finishes and modifications. The service offers listing tools built for gear, a way to message sellers and make offers, and mobile apps for iPhone and Android. It plans to start with guitars and add other categories over time."
+ },
+ {
+  "case_id": "c06",
+  "name": "Google Wave (2009)",
+  "category": "consumer",
+  "outcome": 0,
+  "outcome_note": "Announced in May 2009 and opened to the public in May 2010; Google ended standalone development in August 2010 citing lack of interest.",
+  "seed_text": "The company is introducing a web-based communication tool that combines email, instant messaging, document editing and photo sharing in one place. A conversation is a shared document stored on a central server. Every participant can see in real time what others are typing, letter by letter, can edit any part of the conversation and can replay it to see how it developed. Participants can add others to a conversation at any time, and new members can see the full history. Third-party developers can write extensions that add features such as maps, polls, spell-checking and automated assistants. The core software will be released as open source so that other companies can run compatible servers. The product is aimed at groups that currently manage projects by sending many email messages back and forth, such as teams, event organizers and families. It will be free to use and will start as an invitation-only preview for developers and early adopters, with wider access later as the system scales."
+ },
+ {
+  "case_id": "c07",
+  "name": "Lytro (2012)",
+  "category": "hardware",
+  "outcome": 0,
+  "outcome_note": "Began shipping in February 2012 at $399, shifted focus to virtual reality in 2015, and announced it was closing in March 2018.",
+  "seed_text": "The company is releasing a pocket-sized camera built around a new kind of sensor that records the direction of all the light rays entering the lens rather than just their total brightness. Because of this, a picture can be refocused after it has been taken: viewers tap any part of the image and that part comes into sharp focus. There is no need to focus before shooting, which also reduces shutter delay. The camera is a small rectangular tube with a touchscreen on the back, a fixed zoom lens and built-in storage for several hundred pictures. Pictures are moved to a computer through a desktop application, which lets owners share interactive images on a website and social networks. The product is aimed at photography enthusiasts and early adopters who want to experiment with a new way of capturing moments, and at families who struggle with blurred snapshots. It is priced at the level of a mid-range compact camera and sold online first."
+ },
+ {
+  "case_id": "c08",
+  "name": "Oura Ring (2015)",
+  "category": "hardware",
+  "outcome": 1,
+  "outcome_note": "Introduced via crowdfunding in 2015 and began commercial production in 2016; reported about 2.5 million rings sold by end of 2024.",
+  "seed_text": "The company is making a ring-shaped wearable that tracks sleep, daily activity and readiness for exercise. The ring is made of lightweight titanium and holds sensors that measure pulse, body temperature and movement from the finger. It pairs with a phone app that provides a daily sleep score, a breakdown of sleep stages and suggestions on whether the person should push hard or rest. The battery lasts several days on one charge and the ring does not need to be taken off to shower. It is aimed at athletes, busy professionals and others who want to understand their sleep and recovery without wearing a bulky wrist device or a screen at night. Many existing wrist trackers count steps but do not measure sleep well. The ring is available in several sizes, with a sizing kit sent to buyers beforehand. It is priced at the upper end of consumer fitness trackers. The first units will be made in a small batch for early backers who pay in advance."
+ },
+ {
+  "case_id": "c09",
+  "name": "Vessel (2015)",
+  "category": "consumer",
+  "outcome": 0,
+  "outcome_note": "Launched in early 2015 with a $3 monthly Early Access tier; sold to Verizon in October 2016 and closed days later.",
+  "seed_text": "The company is starting an online video service run by former television executives. Most videos can be watched for free with advertising, much as on the leading video sites. Subscribers pay three dollars a month, or twenty dollars a year, to see new videos from selected creators 72 hours before everyone else, and they see fewer ads. Creators receive a larger share of the revenue than on existing platforms, because both advertising and subscription income are shared with them. Creators who upload to the service are paid and may keep posting on other sites after the early window ends. The service is aimed at fans of online video personalities who watch regularly and at creators who say that advertising alone does not pay enough to produce quality work. It has apps for iPhone and Android and a website. The company signed a first group of established creators from music, comedy and lifestyle categories and plans to add more in the first year."
+ },
+ {
+  "case_id": "c10",
+  "name": "Dollar Shave Club (2012)",
+  "category": "consumer",
+  "outcome": 1,
+  "outcome_note": "Launched its membership service in March 2012 with a viral video that brought 12,000 orders in 48 hours; had about 3.2 million subscribers by 2016.",
+  "seed_text": "The company is a subscription service that mails razor blades to customers every month. Men typically buy blades in drugstores, where well-known brands cost a lot, the packs are often locked behind glass and the extra features add little for most people. The company sells blades made by an overseas supplier at a much lower price. Customers choose from three plans at a few dollars a month, with a handle included, and the blades arrive by regular post in a small package. Plans can be changed or cancelled at any time through the website. The target customers are men who find shopping for razors annoying or overpriced and who are comfortable with a card on file and online ordering. The founders plan to market it mostly through an online video made with a small budget and shared on social channels, and by word of mouth. They plan to add related grooming products for the same customers later. The founders are launching with a small team and a limited initial stock."
+ },
+ {
+  "case_id": "c11",
+  "name": "Trello (2011)",
+  "category": "b2b",
+  "outcome": 1,
+  "outcome_note": "Released in September 2011 and grew to tens of millions of users; Atlassian bought it in 2017.",
+  "seed_text": "The company is releasing a web and mobile tool for organizing work with a visual layout. A project is a board with columns, and each column holds small notes that can be dragged from one column to another as work moves along, for example from to-do to doing to done. Each note can have a description, checklist, due date, attachments and comments, and it can be assigned to a person. Several people can use a board at the same time and see changes immediately on their phones and computers. The tool is aimed at small teams, freelancers and families who find spreadsheets too rigid and heavyweight project software too complex. Core use is free, with no limit on the number of boards or members. A paid tier gives larger attachments and extra features such as more customization. The company plans to grow by letting users invite colleagues and by offering the product to many different kinds of teams, not just software developers."
+ },
+ {
+  "case_id": "c12",
+  "name": "Amazon Fire Phone (2014)",
+  "category": "hardware",
+  "outcome": 0,
+  "outcome_note": "Launched July 2014 at $199 on contract, price cut to $0.99 within weeks, Amazon wrote down about $170 million and ended production in August 2015.",
+  "seed_text": "The company, which already sells tablets and other consumer devices, is releasing its first smartphone. It has a mid-sized screen, a fast processor and a high-resolution camera with free unlimited photo storage in the cloud. Four front-facing cameras track the user's head so that the interface shifts perspective as the phone is tilted, giving a three-dimensional effect on screens and in some games and maps. A feature lets the user point the camera at a product, a book, a song or a television show, identify it and buy it or add it to a wish list from the retailer's store. The phone runs a customized version of an open-source operating system and has its own app store with fewer apps than the main alternatives. It comes with a one-year trial of the company's membership program, including free shipping and streaming video. The phone is sold through one wireless carrier at a price on a two-year contract matching premium phones, aimed at the company's existing customers."
+ },
+ {
+  "case_id": "c13",
+  "name": "Duolingo (2012)",
+  "category": "consumer",
+  "outcome": 1,
+  "outcome_note": "Opened to the public in June 2012 and became the most downloaded language-learning app, with about 10.9 million paying subscribers by mid-2025.",
+  "seed_text": "The service is a free website and phone application for learning foreign languages. Lessons are short and game-like, with points, levels and daily goals that encourage learners to practice a little every day. Learners translate sentences and match words, hearing and speaking them, and they move along a path of skills that grows harder. Learning is free. The founders expect to cover costs by having learners translate real documents as practice exercises, with the finished translations sold to businesses and publishers. The founders are academic computer scientists with a background in using many people online to do small tasks. The target audience is people who want to learn Spanish, French, German or English, and who do not have the money for classes or expensive software. The product is designed to run on a basic smartphone so people in many countries can use it. It starts with a small number of languages and adds more based on demand."
+ },
+ {
+  "case_id": "c14",
+  "name": "Munchery (2010)",
+  "category": "food",
+  "outcome": 0,
+  "outcome_note": "Launched in 2010 as a prepared-meal delivery service and ceased operations abruptly in January 2019.",
+  "seed_text": "The company delivers ready-to-heat dinners to homes in a city. Local chefs design rotating menus, and the meals are cooked in a central kitchen, chilled and delivered by company drivers during an evening window. Customers order through a website or phone app, either the same day or a few days ahead, and reheat the food in a few minutes. Meals cost a bit more than takeout but are healthier than frozen dinners, and the company does not charge a membership fee. It is aimed at busy urban professionals and young families who like cooking but have little time after work, and who find restaurant delivery slow, expensive and inconsistent. Customers can rate each dish, and the company uses ratings to decide which dishes stay on the menu. It starts in one metropolitan area and plans to open kitchens in other cities as demand grows. Delivery has a flat fee, and larger orders for groups can be placed in advance."
+ }
+]

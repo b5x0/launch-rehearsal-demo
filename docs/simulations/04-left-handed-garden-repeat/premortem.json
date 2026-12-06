@@ -1,0 +1,1268 @@
+{
+ "original_idea": "A monthly subscription box of tools and seeds for left-handed gardeners, $39 a month. Each box contains one or two garden hand tools designed for left-handed use (pruners, trowels, weeders, knives), a few packets of seasonal seeds, and a short printed guide with planting tips. Subscribers can pause or cancel at any time. It is sold online and shipped to the subscriber's home.",
+ "final_idea": "A premium e-commerce marketplace dedicated exclusively to professional-grade, left-handed garden tools sourced from artisanal European blacksmiths. By positioning the brand as a specialist retailer rather than a subscription service, we leverage high-margin, high-ticket individual sales to offset customer acquisition costs. The inventory focuses on lifetime-guaranteed items that big-box retailers cannot replicate, targeting serious hobbyists who value craftsmanship and ergonomic precision over the convenience of a recurring box.",
+ "baseline_probability": 0.44586199563463264,
+ "final_probability": 0.6102405344822183,
+ "grade": "C",
+ "margin_used": 0.08,
+ "iterations": [
+  {
+   "index": 1,
+   "start_probability": 0.44586199563463264,
+   "failure_modes": [
+    {
+     "title": "Low Perceived Value vs. Existing Tools",
+     "lens": "skeptical_customer",
+     "why": "The customer already owns high-quality, long-lasting tools and sees no incremental benefit in paying for a subscription box of potentially inferior quality.",
+     "evidence": "I've been using the same heavy-duty tools for forty years. A $39 monthly subscription for a few tools and seeds seems like an unnecessary luxury.",
+     "severity": 5,
+     "likelihood": 5,
+     "cheapest_test": "Run a survey asking left-handed gardeners to rank their satisfaction with their current tools on a scale of 1-10."
+    },
+    {
+     "title": "Inertia and Habitual Behavior",
+     "lens": "do_nothing",
+     "why": "Gardening is a hobby built on routine; most gardeners are not looking for a monthly influx of new tools and prefer to purchase specific items only when a replacement is needed.",
+     "evidence": "none",
+     "severity": 4,
+     "likelihood": 5,
+     "cheapest_test": "Track the conversion rate of a landing page offering a 'one-time purchase' versus a 'monthly subscription' for the same kit."
+    },
+    {
+     "title": "Unfavorable Unit Economics",
+     "lens": "economics",
+     "why": "The Customer Acquisition Cost (CAC) to reach a niche audience of left-handed gardeners likely exceeds the Lifetime Value (LTV) given high churn rates for subscription boxes.",
+     "evidence": "Paying $39 a month for potentially mass-produced, flimsy tools that lack clinical validation is an inefficient use of resources.",
+     "severity": 5,
+     "likelihood": 4,
+     "cheapest_test": "Calculate the projected CAC using Facebook Ad Manager targeting 'left-handed' and 'gardening' interests."
+    },
+    {
+     "title": "Market Entry by Established Brands",
+     "lens": "incumbent",
+     "why": "Major garden tool manufacturers can easily release a 'left-handed' line or bundle existing ergonomic products at a lower price point, rendering the subscription model redundant.",
+     "evidence": "none",
+     "severity": 4,
+     "likelihood": 4,
+     "cheapest_test": "Search e-commerce platforms for existing 'left-handed' tool availability from major brands like Fiskars or Felco."
+    },
+    {
+     "title": "Lack of Professional-Grade Quality",
+     "lens": "incumbent",
+     "why": "Serious gardeners require heavy-duty, ergonomic tools that the subscription model cannot sustain at a $39 price point while maintaining healthy margins.",
+     "evidence": "my professional practice requires heavy-duty, ergonomic tools built for rigorous, daily site use that far exceed the quality typically found in [subscription boxes].",
+     "severity": 3,
+     "likelihood": 4,
+     "cheapest_test": "Send a prototype tool to a professional gardener and ask for a durability review."
+    },
+    {
+     "title": "Niche Audience Fatigue",
+     "lens": "do_nothing",
+     "why": "The 'left-handed' USP is not a strong enough pain point to drive recurring monthly revenue; customers will stop subscribing once they have acquired the 2-3 essential tools they actually need.",
+     "evidence": "none",
+     "severity": 3,
+     "likelihood": 4,
+     "cheapest_test": "Run a mock subscription sign-up page and measure the drop-off rate after the first month."
+    }
+   ],
+   "candidates": [
+    {
+     "label": "Ergonomic Retrofit Kit",
+     "change_type": "product",
+     "what_changed": "Pivot from a recurring subscription box of tools to a one-time purchase of high-end, universal-fit ergonomic tool handles and grips.",
+     "addresses": [
+      "Low Perceived Value vs. Existing Tools",
+      "Inertia and Habitual Behavior"
+     ],
+     "revised_idea": "An ergonomic gardening kit consisting of specialized, modular soft-grip handles that can be retrofitted onto any standard-sized hand tool. Priced as a one-time $59 purchase, this product allows left-handed gardeners to convert the high-quality tools they already own into comfortable, left-hand-optimized equipment. Sold directly through gardening forums and social media ads, the kit provides a durable, permanent solution rather than disposable recurring items, eliminating the need for habitual monthly purchasing.",
+     "verdict": {
+      "adoption_score": 0.3,
+      "purchase_intent": 0.3,
+      "top_objections": [
+       "I’ll stick to my custom-fit wood grips for now; they’re solid, reliable, and I know exactly how they’re put together.",
+       "No. It’s an over-engineered solution for a problem that doesn’t exist; if your grip isn't right, just wrap the handle in some friction tape or customize the profile with a bit of file work.",
+       "No. $59 is far too expensive for most of us here in Lagos, especially when I can just wrap my existing trowel handles with some scrap rubber or durable twine to get that same ergonomic grip for free."
+      ],
+      "top_motivations": [
+       "Physical comfort for aging gardeners",
+       "Ability to upgrade existing high-quality tools",
+       "Avoidance of replacing entire tool collections"
+      ],
+      "herd_index": 0.0,
+      "n_actions": 26,
+      "rationale": "The product addresses a genuine pain point for a specific, underserved demographic, but the $59 price tag is a significant barrier for a non-essential retrofit. The business model lacks recurring revenue, making it highly dependent on constant customer acquisition in a niche market that is prone to 'habitual adaptation' rather than purchasing new solutions.",
+      "details": {
+       "score_definition": "share of roster agents whose interview stance is would_sign_up",
+       "herd_measurable": false,
+       "engagement_actions": 6,
+       "counts": {
+        "would_sign_up": 6,
+        "would_not": 9,
+        "undecided": 5,
+        "total": 20,
+        "share_sign_up": 0.3
+       },
+       "per_agent": [
+        {
+         "agent_id": 0,
+         "name": "Chloe Lefebvre",
+         "stance": "would_not",
+         "quote": "I'll stick to my current setup and just adapt as I always have. It's a nice innovation, but maybe not a necessity for everyone.",
+         "quote_source": "action",
+         "method": "llm"
+        },
+        {
+         "agent_id": 2,
+         "name": "Ingrid Berg",
+         "stance": "would_sign_up",
+         "quote": "As a lefty who has struggled with standard pruners for years, this modular handle kit is a game-changer! Finally, a way to make my high-quality tools comfortable without replacing my entire collection.",
+         "quote_source": "action",
+         "method": "llm"
+        },
+        {
+         "agent_id": 4,
+         "name": "Sarah Jenkins",
+         "stance": "undecided",
+         "quote": "I’d love something more ergonomic to save my hands, but that’s a pretty big investment for just a few small herb pots on my windowsill.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 5,
+         "name": "Fatima Al-Sayed",
+         "stance": "undecided",
+         "quote": "I would have to see if these modular grips maintain the refined look and balance of my existing collection, which cost significantly more than the $59 kit.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 6,
+         "name": "Marcus Thorne",
+         "stance": "would_not",
+         "quote": "I’d rather put that $59 toward a high-quality heirloom variety of seeds or a solid sharpening stone than attach plastic \"gadgetry\" to tools that are already doing the job just fine.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 7,
+         "name": "Thomas Wright",
+         "stance": "would_not",
+         "quote": "While the modular concept is functional, $59 is far too steep for an accessory that would ultimately end up sitting in a drawer next to my neglected succulents.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 8,
+         "name": "Hiroshi Tanaka",
+         "stance": "undecided",
+         "quote": "For a $59 investment, I would much rather put that capital toward a specialized, dedicated tool made from high-grade carbon steel that requires no modification at all.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 9,
+         "name": "Elena Rodriguez",
+         "stance": "would_sign_up",
+         "quote": "I’d love to finally be able to \"retrofit\" my favorite high-quality tools into something that actually respects the anatomy of a left-handed gardener without sacrificing the design aesthetic of my space.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 10,
+         "name": "David Miller",
+         "stance": "would_not",
+         "quote": "I’ll stick to my custom-fit wood grips for now; they’re solid, reliable, and I know exactly how they’re put together.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 11,
+         "name": "Linda Peterson",
+         "stance": "would_sign_up",
+         "quote": "Yes, I would definitely be interested in trying this out.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 13,
+         "name": "Arthur Penhaligon",
+         "stance": "would_not",
+         "quote": "I find no reason to complicate a perfectly functional arrangement with modular gadgets.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 14,
+         "name": "Susan Wu",
+         "stance": "would_sign_up",
+         "quote": "Yes. As someone who has long advocated for the necessity of ergonomic adaptation to prevent repetitive strain injuries, I find the prospect of modular, retrofittable grips to be a sensible engineering solution for the",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 15,
+         "name": "Liam O'Connor",
+         "stance": "would_not",
+         "quote": "It sounds like a decent idea for someone with a real garden, but for a student living in a shoebox, it’s just not in the cards.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 16,
+         "name": "Kevin Dubois",
+         "stance": "would_not",
+         "quote": "No. It’s an over-engineered solution for a problem that doesn’t exist; if your grip isn't right, just wrap the handle in some friction tape or customize the profile with a bit of file work.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 17,
+         "name": "Javier Gomez",
+         "stance": "undecided",
+         "quote": "Not sure. While the idea of ergonomic handles is brilliant—especially since I’m always battling wrist fatigue after a long shift at the café—$59 is a pretty steep investment for my budget when I’m usually saving every",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 18,
+         "name": "Amara Okafor",
+         "stance": "would_not",
+         "quote": "No. $59 is far too expensive for most of us here in Lagos, especially when I can just wrap my existing trowel handles with some scrap rubber or durable twine to get that same ergonomic grip for free.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 19,
+         "name": "Elias Thorne",
+         "stance": "would_not",
+         "quote": "No. I don't own a garden, and spending 59 euros on modular handles for tools I don't possess would be a textbook example of \"lifestyle inflation\" that I can’t afford.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 20,
+         "name": "Beatriz Silva",
+         "stance": "would_sign_up",
+         "quote": "Ergonomics are truly the backbone of longevity in our profession. Protecting your hands and wrists with adaptable, high-quality gear is not an expense, but a vital investment in your career sustainability.",
+         "quote_source": "action",
+         "method": "llm"
+        },
+        {
+         "agent_id": 21,
+         "name": "Priya Sharma",
+         "stance": "undecided",
+         "quote": "Investing $59 in a modular kit might compromise the structural integrity of my existing equipment, and frankly, I find that the discipline of refining one's posture is more effective than adding plastic retrofits.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 22,
+         "name": "Samuel Bernstein",
+         "stance": "would_sign_up",
+         "quote": "As someone who has spent years struggling with the standard, unforgiving grips on traditional gardening tools due to the weakening in my left hand, this modular solution sounds like a thoughtful and logical investment.",
+         "quote_source": "interview",
+         "method": "llm"
+        }
+       ],
+       "excluded_agents": [
+        {
+         "agent_id": 1,
+         "name": "gardening forums",
+         "stance": "would_sign_up",
+         "quote": "I would absolutely invest in this kit because it allows me to retain the high-quality tools I’ve spent years maintaining rather than replacing them with mass-produced, disposable alternatives.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 3,
+         "name": "left-handed gardeners",
+         "stance": "would_sign_up",
+         "quote": "I would absolutely invest in this kit because it directly addresses the systemic right-handed bias that forces many of us to endure repetitive strain or rely on inefficient workarounds.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 12,
+         "name": "local garden centers",
+         "stance": "would_sign_up",
+         "quote": "Yes. As someone who frequently assists gardeners like Samuel Bernstein who struggle with standard tool grips, I would absolutely invest in this kit to demonstrate its efficacy to our community members who face similar",
+         "quote_source": "interview",
+         "method": "fallback"
+        }
+       ],
+       "objections": [
+        {
+         "quote": "I’ll stick to my custom-fit wood grips for now; they’re solid, reliable, and I know exactly how they’re put together.",
+         "agent": "David Miller",
+         "agent_id": 10
+        },
+        {
+         "quote": "No. It’s an over-engineered solution for a problem that doesn’t exist; if your grip isn't right, just wrap the handle in some friction tape or customize the profile with a bit of file work.",
+         "agent": "Kevin Dubois",
+         "agent_id": 16
+        },
+        {
+         "quote": "No. $59 is far too expensive for most of us here in Lagos, especially when I can just wrap my existing trowel handles with some scrap rubber or durable twine to get that same ergonomic grip for free.",
+         "agent": "Amara Okafor",
+         "agent_id": 18
+        }
+       ],
+       "analyst_score": 0.45,
+       "analyst_purchase_intent": 0.25,
+       "analyst_objections": [
+        "High price point for a non-essential accessory",
+        "Habitual adaptation to existing tools",
+        "Uncertain durability for professional-grade use",
+        "Limited target demographic (left-handed gardeners only)",
+        "Lack of perceived necessity for casual gardeners"
+       ],
+       "analyst_motivations": [
+        "Physical comfort for aging gardeners",
+        "Ability to upgrade existing high-quality tools",
+        "Avoidance of replacing entire tool collections"
+       ],
+       "analyst_rationale": "The product addresses a genuine pain point for a specific, underserved demographic, but the $59 price tag is a significant barrier for a non-essential retrofit. The business model lacks recurring revenue, making it highly dependent on constant customer acquisition in a niche market that is prone to 'habitual adaptation' rather than purchasing new solutions."
+      }
+     },
+     "probability": 0.5212976682430547,
+     "delta": 0.07543567260842204,
+     "error": null
+    },
+    {
+     "label": "Left-Handed Professional Tool Marketplace",
+     "change_type": "distribution",
+     "what_changed": "Pivot from a subscription box to a curated, high-end e-commerce marketplace for professional-grade left-handed specialty tools.",
+     "addresses": [
+      "Unfavorable Unit Economics",
+      "Market Entry by Established Brands"
+     ],
+     "revised_idea": "A premium e-commerce marketplace dedicated exclusively to professional-grade, left-handed garden tools sourced from artisanal European blacksmiths. By positioning the brand as a specialist retailer rather than a subscription service, we leverage high-margin, high-ticket individual sales to offset customer acquisition costs. The inventory focuses on lifetime-guaranteed items that big-box retailers cannot replicate, targeting serious hobbyists who value craftsmanship and ergonomic precision over the convenience of a recurring box.",
+     "verdict": {
+      "adoption_score": 0.45,
+      "purchase_intent": 0.45,
+      "top_objections": [
+       "No. Honestly, paying a premium for a \"professional-grade\" trowel just because it’s left-handed sounds like exactly the kind of pretentious nonsense that keeps me away from hobby forums.",
+       "No. While I appreciate the focus on craftsmanship, I prefer to visit my local Stockholm garden center to physically handle and weigh tools before purchasing them; no online description can replace the tactile experience",
+       "No. You don't need \"ergonomic\" left-handed gear to pull a weed or prune a hedge; you just need a tool that isn't junk."
+      ],
+      "top_motivations": [
+       "Ergonomic relief from repetitive strain",
+       "Lifetime durability and craftsmanship",
+       "Specific solution for left-handed physical barriers"
+      ],
+      "herd_index": 0.286,
+      "n_actions": 35,
+      "rationale": "The product addresses a genuine, painful physical problem for a specific demographic, which provides a solid foundation for a boutique business. However, the market is severely limited by the high price point and the fact that many left-handed users have already adapted to standard tools, creating a significant barrier to switching.",
+      "details": {
+       "score_definition": "share of roster agents whose interview stance is would_sign_up",
+       "herd_measurable": true,
+       "engagement_actions": 19,
+       "counts": {
+        "would_sign_up": 9,
+        "would_not": 9,
+        "undecided": 2,
+        "total": 20,
+        "share_sign_up": 0.45
+       },
+       "per_agent": [
+        {
+         "agent_id": 0,
+         "name": "Elena Rodriguez",
+         "stance": "would_sign_up",
+         "quote": "Yes, I would absolutely be their first customer.",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 3,
+         "name": "Javier Gomez",
+         "stance": "would_not",
+         "quote": "No. While I appreciate good craftsmanship, these tools sound way out of my budget and feel like they’re being marketed more for an \"aesthetic\" lifestyle than for someone actually trying to keep a small rooftop terrace",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 4,
+         "name": "Samuel Bernstein",
+         "stance": "would_sign_up",
+         "quote": "Yes. As someone who battles arthritis in my left hand, I have found that traditional, mass-produced tools are simply not designed for the longevity or ergonomics I require for my garden.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 5,
+         "name": "Chloe Lefebvre",
+         "stance": "would_sign_up",
+         "quote": "Yes. As someone who spends so much time curating my kitchen herb garden, I truly value ergonomic precision and the beauty of artisan craftsmanship, and I would gladly invest in a high-quality, left-handed tool that lasts",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 6,
+         "name": "Liam O'Connor",
+         "stance": "would_not",
+         "quote": "No. Look, while the \"artisanal European blacksmith\" vibe sounds lovely, my current budget is literally surviving on meal deals and praying my landlord doesn't hike the rent again, so dropping serious cash on a",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 7,
+         "name": "Linda Peterson",
+         "stance": "would_sign_up",
+         "quote": "Yes, I would certainly be interested in exploring this marketplace, as finding high-quality ergonomic tools that truly suit my hands has been a long-term challenge in my gardening journey.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 8,
+         "name": "Priya Sharma",
+         "stance": "undecided",
+         "quote": "Not sure. While the promise of artisanal, ergonomic tools crafted for left-handers is incredibly tempting for someone managing a dense urban terrace, I would need to see if these tools are specifically calibrated for",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 9,
+         "name": "Thomas Wright",
+         "stance": "would_not",
+         "quote": "No. Honestly, paying a premium for a \"professional-grade\" trowel just because it’s left-handed sounds like exactly the kind of pretentious nonsense that keeps me away from hobby forums.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 10,
+         "name": "Ingrid Berg",
+         "stance": "would_not",
+         "quote": "No. While I appreciate the focus on craftsmanship, I prefer to visit my local Stockholm garden center to physically handle and weigh tools before purchasing them; no online description can replace the tactile experience",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 11,
+         "name": "Kevin Dubois",
+         "stance": "would_not",
+         "quote": "No. You don't need \"ergonomic\" left-handed gear to pull a weed or prune a hedge; you just need a tool that isn't junk.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 12,
+         "name": "Amara Okafor",
+         "stance": "would_not",
+         "quote": "No. While I truly appreciate fine craftsmanship, these European artisanal tools are far outside the budget of the families in my community, and frankly, my old, repurposed cutlass and a sturdy, locally-forged hand trowel",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 14,
+         "name": "Fatima Al-Sayed",
+         "stance": "would_sign_up",
+         "quote": "Yes. As someone who demands absolute precision in my greenhouse, I find the ergonomic limitations of standard mass-produced tools to be a constant source of frustration; investing in bespoke, professional-grade equipment",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 15,
+         "name": "David Miller",
+         "stance": "would_sign_up",
+         "quote": "Yes. I’ve spent my whole life modifying my snips and trowels to actually fit my left hand, so having something forged correctly from the start would be worth every penny.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 16,
+         "name": "Hiroshi Tanaka",
+         "stance": "would_sign_up",
+         "quote": "Yes. As someone who demands absolute ergonomic precision for long-term bonsai maintenance, I find the lack of high-quality, left-handed tools in the current market to be a significant technical limitation.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 17,
+         "name": "Arthur Penhaligon",
+         "stance": "would_not",
+         "quote": "No. While I have the utmost respect for the blacksmith’s craft, I am a right-handed gardener who has relied upon the same set of sturdy, high-quality steel tools for over forty years, which cost me only a few pounds at a",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 19,
+         "name": "Sarah Jenkins",
+         "stance": "would_not",
+         "quote": "No. While I appreciate the craftsmanship and the ergonomics sound nice for my hands after a 12-hour shift, I just can't justify the \"premium\" price tag when my current basic trowel and shears from the local hardware",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 21,
+         "name": "Marcus Thorne",
+         "stance": "undecided",
+         "quote": "I would need to see concrete evidence that these European-made items offer a functional advantage that justifies a higher price point before considering a purchase.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 22,
+         "name": "Elias Thorne",
+         "stance": "would_not",
+         "quote": "Honestly, the idea of paying a premium for \"artisanal blacksmith\" garden tools sounds like a special kind of hell for my student budget.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 23,
+         "name": "Susan Wu",
+         "stance": "would_sign_up",
+         "quote": "I would willingly pay a premium—perhaps $150 to $250 per implement—for the ergonomic precision of a tool forged specifically for my hand anatomy",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 24,
+         "name": "Beatriz Silva",
+         "stance": "would_sign_up",
+         "quote": "I would gladly pay a similar premium for specialized, high-quality, left-handed implements that prioritize both biomechanical health and artisanal durability.",
+         "quote_source": "interview",
+         "method": "llm"
+        }
+       ],
+       "excluded_agents": [
+        {
+         "agent_id": 1,
+         "name": "subscription service",
+         "stance": "would_not",
+         "quote": "No. While I appreciate the dedication to craftsmanship, this high-ticket, one-off purchase model feels quite outdated and overly burdensome for the modern consumer who values time-saving solutions.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 2,
+         "name": "artisanal European blacksmiths",
+         "stance": "would_sign_up",
+         "quote": "Yes. As an collective of practitioners, we would fully support a marketplace that prioritizes the specialized ergonomic needs of the left-handed horticulturist over the fleeting convenience of mass-market subscription",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 13,
+         "name": "local nurseries",
+         "stance": "undecided",
+         "quote": "Not sure. As a community-focused nursery, I appreciate the emphasis on ergonomics and craftsmanship, but I would first need to evaluate if these tools offer a tangible, long-term health benefit for our members compared",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 18,
+         "name": "premium e-commerce marketplace",
+         "stance": "would_sign_up",
+         "quote": "Yes. As a proponent of the \"buy once, use forever\" philosophy, I would immediately invest in a tool of this caliber, as it represents the intersection of metallurgical excellence and necessary ergonomic relief.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 20,
+         "name": "local garden centers",
+         "stance": "would_not",
+         "quote": "I would prefer to wait until these beautiful tools reach our local shelves rather than purchasing them sight-unseen online.",
+         "quote_source": "interview",
+         "method": "llm"
+        }
+       ],
+       "objections": [
+        {
+         "quote": "No. Honestly, paying a premium for a \"professional-grade\" trowel just because it’s left-handed sounds like exactly the kind of pretentious nonsense that keeps me away from hobby forums.",
+         "agent": "Thomas Wright",
+         "agent_id": 9
+        },
+        {
+         "quote": "No. While I appreciate the focus on craftsmanship, I prefer to visit my local Stockholm garden center to physically handle and weigh tools before purchasing them; no online description can replace the tactile experience",
+         "agent": "Ingrid Berg",
+         "agent_id": 10
+        },
+        {
+         "quote": "No. You don't need \"ergonomic\" left-handed gear to pull a weed or prune a hedge; you just need a tool that isn't junk.",
+         "agent": "Kevin Dubois",
+         "agent_id": 11
+        }
+       ],
+       "analyst_score": 0.4,
+       "analyst_purchase_intent": 0.25,
+       "analyst_objections": [
+        "High price point relative to utility",
+        "Long-term habituation to right-handed tools",
+        "Preference for DIY repair over replacement",
+        "Budget constraints for non-essential hobby items"
+       ],
+       "analyst_motivations": [
+        "Ergonomic relief from repetitive strain",
+        "Lifetime durability and craftsmanship",
+        "Specific solution for left-handed physical barriers"
+       ],
+       "analyst_rationale": "The product addresses a genuine, painful physical problem for a specific demographic, which provides a solid foundation for a boutique business. However, the market is severely limited by the high price point and the fact that many left-handed users have already adapted to standard tools, creating a significant barrier to switching."
+      }
+     },
+     "probability": 0.6102405344822183,
+     "delta": 0.16437853884758563,
+     "error": null
+    }
+   ],
+   "chosen": "Left-Handed Professional Tool Marketplace",
+   "outcome": "improved"
+  },
+  {
+   "index": 2,
+   "start_probability": 0.6102405344822183,
+   "failure_modes": [
+    {
+     "title": "Tactile Verification Barrier",
+     "lens": "skeptical_customer",
+     "why": "High-end tools are investments; customers refuse to commit to high-ticket items without physical handling to assess weight and grip balance.",
+     "evidence": "I prefer to visit my local Stockholm garden center to physically handle and weigh tools before purchasing them.",
+     "severity": 5,
+     "likelihood": 5,
+     "cheapest_test": "Run a pop-up booth at a high-end gardening show to track the conversion rate of people who handle vs. view the tools."
+    },
+    {
+     "title": "Perceived Utility Gap",
+     "lens": "do_nothing",
+     "why": "The target audience believes their current tools are sufficient, viewing 'left-handed' specialization as a solution in search of a problem.",
+     "evidence": "You don't need 'ergonomic' left-handed gear to pull a weed or prune a hedge; you just need a tool that isn't junk.",
+     "severity": 4,
+     "likelihood": 5,
+     "cheapest_test": "Survey 100 left-handed gardeners to ask if they feel their current tools hinder their productivity."
+    },
+    {
+     "title": "Customer Acquisition Cost (CAC) vs. LTV",
+     "lens": "economics",
+     "why": "The niche is too small to support the high CAC required to reach artisanal-tool buyers, leading to unsustainable margins.",
+     "evidence": "none",
+     "severity": 5,
+     "likelihood": 4,
+     "cheapest_test": "Run a $500 targeted social media ad campaign to measure the cost-per-click and cost-per-lead for this specific niche."
+    },
+    {
+     "title": "Inventory Moat Collapse",
+     "lens": "incumbent",
+     "why": "Large retailers can easily source similar high-end stock or white-label 'ergonomic' lines, crushing the boutique's unique value proposition.",
+     "evidence": "none",
+     "severity": 5,
+     "likelihood": 3,
+     "cheapest_test": "Search retail databases to see if major gardening brands already have 'ergonomic' or 'left-handed' variants in their catalogs."
+    },
+    {
+     "title": "Brand Elitism Alienation",
+     "lens": "skeptical_customer",
+     "why": "The premium positioning and artisanal narrative come across as pretentious, actively repelling the core hobbyist demographic.",
+     "evidence": "Paying a premium for a 'professional-grade' trowel just because it’s left-handed sounds like exactly the kind of pretentious nonsense that keeps me away.",
+     "severity": 3,
+     "likelihood": 4,
+     "cheapest_test": "A/B test two landing pages: one focused on 'Artisanal Heritage' and one on 'Functional Problem Solving'."
+    },
+    {
+     "title": "Supply Chain Fragility",
+     "lens": "economics",
+     "why": "Relying on small-scale European blacksmiths creates extreme volatility in lead times and inventory availability, preventing scale.",
+     "evidence": "none",
+     "severity": 4,
+     "likelihood": 3,
+     "cheapest_test": "Contact 10 European blacksmiths to determine their maximum production capacity and interest in wholesale agreements."
+    }
+   ],
+   "candidates": [
+    {
+     "label": "The Ergonomic Subscription Box",
+     "change_type": "distribution",
+     "what_changed": "Shifting from high-ticket individual sales to a recurring, low-risk subscription model featuring trial kits and modular tool components.",
+     "addresses": [
+      "Tactile Verification Barrier",
+      "Perceived Utility Gap",
+      "CAC vs. LTV"
+     ],
+     "revised_idea": "A recurring subscription service that provides 'starter' ergonomic tool kits for left-handed gardeners, allowing users to rent or trial high-end modular handles and blades before committing to a full purchase. By lowering the entry price point and providing a low-risk physical trial period, the model builds habitual brand engagement, solves the utility skepticism through experiential learning, and maximizes lifetime value to justify the CAC.",
+     "verdict": {
+      "adoption_score": 0.15,
+      "purchase_intent": 0.15,
+      "top_objections": [
+       "I am inherently skeptical of subscription models for physical tools, as they prioritize recurring revenue over the long-term material durability I demand.",
+       "Honestly, hearing \"high-end modular handles\" just makes me think of another expensive subscription I can’t afford while I’m barely scraping by on my student budget.",
+       "No. Frankly, the *Lebenszeit* cost of dealing with a recurring subscription service for gardening tools—which I’d likely use once every three months if I even remember to water my dying ferns—far outweighs the utility of"
+      ],
+      "top_motivations": [
+       "Physical comfort for left-handed users",
+       "Low-risk trial of expensive specialized equipment",
+       "Convenience of curated, modular delivery"
+      ],
+      "herd_index": 0.0,
+      "n_actions": 21,
+      "rationale": "The idea has a clear value proposition for a specific pain point (left-handed ergonomics), but the simulation data is heavily polluted by repetitive, bot-like responses, suggesting low organic interest. The business model faces a high hurdle in convincing experienced gardeners to abandon 'lifetime' tools for a recurring rental service, limiting the addressable market to a small segment of hobbyists.",
+      "details": {
+       "score_definition": "share of roster agents whose interview stance is would_sign_up",
+       "herd_measurable": false,
+       "engagement_actions": 5,
+       "counts": {
+        "would_sign_up": 3,
+        "would_not": 10,
+        "undecided": 7,
+        "total": 20,
+        "share_sign_up": 0.15
+       },
+       "per_agent": [
+        {
+         "agent_id": 0,
+         "name": "Chloe Lefebvre",
+         "stance": "undecided",
+         "quote": "I would need to ensure the materials are sustainable and not just another source of plastic waste before I’d commit.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 1,
+         "name": "Samuel Bernstein",
+         "stance": "would_sign_up",
+         "quote": "A rental model is perfect because I can finally test if these ergonomic handles actually make a difference before dropping serious cash.",
+         "quote_source": "action",
+         "method": "llm"
+        },
+        {
+         "agent_id": 2,
+         "name": "Susan Wu",
+         "stance": "would_not",
+         "quote": "I am inherently skeptical of subscription models for physical tools, as they prioritize recurring revenue over the long-term material durability I demand.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 3,
+         "name": "Arthur Penhaligon",
+         "stance": "would_not",
+         "quote": "No. \n\nI find the very notion of a \"subscription\" for a tool handle to be an affront to the integrity of one’s gardening kit; my father’s spade has served me faithfully for decades, and it certainly does not require a",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 4,
+         "name": "Javier Gomez",
+         "stance": "undecided",
+         "quote": "Not sure. While the idea of trying out ergonomic gear sounds nice for my wrists after a long shift at the café, I usually just stick to my beat-up trowel and a pair of scissors I found at a neighborhood thrift store.",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 5,
+         "name": "David Miller",
+         "stance": "undecided",
+         "quote": "Not sure. \n\nAs a lefty who’s spent twenty years in construction, I’ve already spent most of my career figuring out how to modify, grind down, or re-angle my own equipment to fit my grip, so a subscription service feels a",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 6,
+         "name": "Priya Sharma",
+         "stance": "undecided",
+         "quote": "I am skeptical that a subscription-based rental model could provide the precision-engineered, lifelong reliability I require for my terrace garden.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 7,
+         "name": "Thomas Wright",
+         "stance": "would_not",
+         "quote": "It sounds like another over-engineered subscription trap designed to squeeze money out of people for something as simple as moving dirt around.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 9,
+         "name": "Marcus Thorne",
+         "stance": "would_not",
+         "quote": "No. I find the concept of a subscription service for gardening tools entirely unnecessary and wasteful; a professional-grade implement should be a one-time investment that lasts a lifetime, not a recurring expense.",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 11,
+         "name": "Elena Rodriguez",
+         "stance": "would_sign_up",
+         "quote": "Yes, I would absolutely sign up for this.",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 12,
+         "name": "Fatima Al-Sayed",
+         "stance": "undecided",
+         "quote": "However, I would be interested to see how their material durability holds up against the extreme climate conditions we manage here, as that would be the true test of their utility for any serious horticulturalist.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 13,
+         "name": "Kevin Dubois",
+         "stance": "would_not",
+         "quote": "This sounds like a textbook case of over-engineering a simple problem just to squeeze more subscription fees out of people.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 14,
+         "name": "Ingrid Berg",
+         "stance": "would_not",
+         "quote": "I have no interest in a subscription model for gardening tools, as I prefer to purchase high-quality, durable implements that I can personally inspect and maintain for decades.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 16,
+         "name": "Hiroshi Tanaka",
+         "stance": "undecided",
+         "quote": "I would be skeptical of whether a modular rental service could replicate the balance and longevity of these traditional instruments, even if it does lower the barrier to entry for newcomers.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 17,
+         "name": "Liam O'Connor",
+         "stance": "would_not",
+         "quote": "Honestly, hearing \"high-end modular handles\" just makes me think of another expensive subscription I can’t afford while I’m barely scraping by on my student budget.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 18,
+         "name": "Beatriz Silva",
+         "stance": "would_sign_up",
+         "quote": "I would gladly subscribe to trial these modular ergonomic systems to ensure they meet my standards for structural integrity and material durability before committing to a full procurement.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 19,
+         "name": "Linda Peterson",
+         "stance": "undecided",
+         "quote": "Not sure. While the idea of trialing high-end, ergonomic modular tools is quite intriguing—especially given the physical strain I’ve felt in my joints after years of shelving books—I am strictly right-handed, so this",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 20,
+         "name": "Amara Okafor",
+         "stance": "would_not",
+         "quote": "No. While I appreciate the thought behind accessibility, this sounds far too expensive for my needs, and we really don’t need \"high-end modular\" equipment when a simple, sturdy trowel or a repurposed kitchen knife works",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 21,
+         "name": "Sarah Jenkins",
+         "stance": "would_not",
+         "quote": "No. Honestly, this sounds like another unnecessary subscription service designed to bleed people dry, and as someone who is constantly tracking every cent for student loans and Seattle rent, a monthly fee for gardening",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 22,
+         "name": "Elias Thorne",
+         "stance": "would_not",
+         "quote": "No. Frankly, the *Lebenszeit* cost of dealing with a recurring subscription service for gardening tools—which I’d likely use once every three months if I even remember to water my dying ferns—far outweighs the utility of",
+         "quote_source": "interview",
+         "method": "fallback"
+        }
+       ],
+       "excluded_agents": [
+        {
+         "agent_id": 8,
+         "name": "left-handed gardeners",
+         "stance": "would_sign_up",
+         "quote": "I would certainly sign up to personally stress-test our latest modular iterations.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 10,
+         "name": "Amara Okafor's community garden plot",
+         "stance": "would_not",
+         "quote": "Gardening is about our ingenuity and collective effort, and I’d rather teach a student how to modify a basic, locally-sourced trowel to fit their hand than pay a recurring fee for high-end gear.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 15,
+         "name": "local nurseries",
+         "stance": "would_sign_up",
+         "quote": "Yes. As someone who interacts with many left-handed gardeners in our community, I recognize that ergonomic struggles are a frequent barrier to enjoying long-term horticultural work, and a rental model provides a",
+         "quote_source": "interview",
+         "method": "fallback"
+        }
+       ],
+       "objections": [
+        {
+         "quote": "I am inherently skeptical of subscription models for physical tools, as they prioritize recurring revenue over the long-term material durability I demand.",
+         "agent": "Susan Wu",
+         "agent_id": 2
+        },
+        {
+         "quote": "Honestly, hearing \"high-end modular handles\" just makes me think of another expensive subscription I can’t afford while I’m barely scraping by on my student budget.",
+         "agent": "Liam O'Connor",
+         "agent_id": 17
+        },
+        {
+         "quote": "No. Frankly, the *Lebenszeit* cost of dealing with a recurring subscription service for gardening tools—which I’d likely use once every three months if I even remember to water my dying ferns—far outweighs the utility of",
+         "agent": "Elias Thorne",
+         "agent_id": 22
+        }
+       ],
+       "analyst_score": 0.35,
+       "analyst_purchase_intent": 0.25,
+       "analyst_objections": [
+        "Deep-seated habit and loyalty to existing, durable tools",
+        "Preference for physical inspection at local retail",
+        "Subscription fatigue for low-frequency gardening tasks",
+        "Skepticism regarding modular durability vs. solid-state tools"
+       ],
+       "analyst_motivations": [
+        "Physical comfort for left-handed users",
+        "Low-risk trial of expensive specialized equipment",
+        "Convenience of curated, modular delivery"
+       ],
+       "analyst_rationale": "The idea has a clear value proposition for a specific pain point (left-handed ergonomics), but the simulation data is heavily polluted by repetitive, bot-like responses, suggesting low organic interest. The business model faces a high hurdle in convincing experienced gardeners to abandon 'lifetime' tools for a recurring rental service, limiting the addressable market to a small segment of hobbyists."
+      }
+     },
+     "probability": 0.39819814999738185,
+     "delta": -0.21204238448483642,
+     "error": null
+    },
+    {
+     "label": "The B2B Specialist Agency",
+     "change_type": "segment",
+     "what_changed": "Pivoting from direct-to-consumer hobbyists to professional landscaping firms and botanical garden curators.",
+     "addresses": [
+      "Perceived Utility Gap",
+      "CAC vs. LTV",
+      "Inventory Moat Collapse"
+     ],
+     "revised_idea": "A B2B consultancy and procurement agency that outfits professional landscaping firms and municipal botanical gardens with ergonomic, left-handed tool suites designed to reduce workplace injury and worker fatigue. By shifting focus to professional utility and productivity metrics, the brand solves the utility gap as a safety requirement, secures high-volume recurring contracts, and establishes an institutional moat that generalist retailers cannot penetrate.",
+     "verdict": {
+      "adoption_score": 0.1,
+      "purchase_intent": 0.1,
+      "top_objections": [
+       "Why do we need specialized 'ergonomic' suites? It sounds like an unnecessary expense for professional firms to justify their budgets.",
+       "No. While I appreciate the focus on ergonomics, this service is far too expensive and specialized for the realities of community urban farming, where we prioritize affordability and multi-purpose utility over high-volume",
+       "No. I find the premise of this enterprise quite unnecessary, as a well-maintained, traditional spade or hoe does not require specialized \"ergonomic\" design to be effective if one simply employs proper technique and"
+      ],
+      "top_motivations": [
+       "Reduction of workplace injury and fatigue",
+       "Measurable increase in professional productivity",
+       "Safety compliance and liability mitigation"
+      ],
+      "herd_index": 0.0,
+      "n_actions": 19,
+      "rationale": "The B2B model is highly viable because it solves a concrete, high-cost problem—workplace injury—which justifies the procurement expense for institutions. While individual consumer interest is fragmented and hindered by inertia, the institutional moat is defensible and provides a stable, recurring revenue stream that does not rely on hobbyist adoption.",
+      "details": {
+       "score_definition": "share of roster agents whose interview stance is would_sign_up",
+       "herd_measurable": false,
+       "engagement_actions": 4,
+       "counts": {
+        "would_sign_up": 2,
+        "would_not": 9,
+        "undecided": 9,
+        "total": 20,
+        "share_sign_up": 0.1
+       },
+       "per_agent": [
+        {
+         "agent_id": 0,
+         "name": "Marcus Thorne",
+         "stance": "would_not",
+         "quote": "Why do we need specialized 'ergonomic' suites? It sounds like an unnecessary expense for professional firms to justify their budgets.",
+         "quote_source": "action",
+         "method": "llm"
+        },
+        {
+         "agent_id": 2,
+         "name": "Elena Rodriguez",
+         "stance": "undecided",
+         "quote": "Not sure. While I am incredibly passionate about ergonomic, left-handed gardening tools, this service seems specifically tailored for large-scale professional firms and municipal botanical projects rather than individual",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 4,
+         "name": "Priya Sharma",
+         "stance": "undecided",
+         "quote": "Not sure. While I deeply value ergonomic design and the physical well-being of those working in horticulture, this service appears hyper-focused on high-volume municipal or professional landscaping contracts rather than",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 5,
+         "name": "Ingrid Berg",
+         "stance": "undecided",
+         "quote": "Not sure. While I appreciate the focus on ergonomics—as a 55-year-old who values long-term physical health, I understand the importance of quality tool design—this is a B2B consultancy, and my garden is a personal space",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 6,
+         "name": "Kevin Dubois",
+         "stance": "would_not",
+         "quote": "No. This is just an expensive way to sell the same gear to people who haven't learned how to adapt their technique to the job at hand.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 7,
+         "name": "Sarah Jenkins",
+         "stance": "would_not",
+         "quote": "No. While I appreciate anything that promotes safety and ergonomics, this service is aimed at large-scale municipal landscaping firms, and as a nurse living in a small apartment, I don't have a landscaping business or",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 8,
+         "name": "Linda Peterson",
+         "stance": "undecided",
+         "quote": "Not sure. While I deeply appreciate the focus on ergonomics—especially as someone who understands the physical toll of long hours of gardening—this service seems specifically tailored for large-scale municipal operations",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 9,
+         "name": "Samuel Bernstein",
+         "stance": "undecided",
+         "quote": "Not sure. While I deeply appreciate the focus on ergonomic, left-handed tool suites, this agency appears to target large-scale professional contracts rather than individual hobbyists like myself, which likely makes their",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 10,
+         "name": "David Miller",
+         "stance": "undecided",
+         "quote": "If the prices were reasonable and the steel was actually high-grade, I’d take a look, but most of these \"ergonomic\" kits are just overpriced plastic that won't hold up on a real job site.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 13,
+         "name": "Javier Gomez",
+         "stance": "would_not",
+         "quote": "No. Honestly, that sounds way too \"corporate\" for what I’m doing up here on my little Mexico City rooftop; I’m just trying to keep my tomatoes alive in old yogurt containers and repurposed plastic bottles, not manage a",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 14,
+         "name": "Chloe Lefebvre",
+         "stance": "undecided",
+         "quote": "Not sure. \n\nWhile I deeply admire the commitment to worker ergonomics and the thoughtful, specialized approach to professional landscaping tools, it doesn't align with my current needs as a freelance writer and home",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 15,
+         "name": "Elias Thorne",
+         "stance": "would_not",
+         "quote": "I fail to see why I would engage with a B2B procurement agency for professional-grade landscaping tools when I am a graduate student living in a Berlin apartment, not a municipal groundskeeper.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 16,
+         "name": "Liam O'Connor",
+         "stance": "would_not",
+         "quote": "It sounds like a deadly expensive bit of kit that’s clearly aimed at big-budget botanical firms, not a student in a drafty Dublin studio trying to keep a few succulents alive on a window sill.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 17,
+         "name": "Fatima Al-Sayed",
+         "stance": "undecided",
+         "quote": "Not sure. While I deeply appreciate the focus on ergonomic innovation for professional horticulturalists, my current garden is a private, bespoke sanctuary where I personally curate and maintain each specimen using",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 18,
+         "name": "Susan Wu",
+         "stance": "would_sign_up",
+         "quote": "I would gladly invest in this service to secure a standardized, medically-vetted, left-handed suite that addresses these physiological stressors at a systemic, professional scale.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 19,
+         "name": "Thomas Wright",
+         "stance": "would_not",
+         "quote": "A B2B procurement agency for ergonomic tools is way too heavy-duty for my \"try not to kill the greenery\" lifestyle.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 21,
+         "name": "Amara Okafor",
+         "stance": "would_not",
+         "quote": "No. While I appreciate the focus on ergonomics, this service is far too expensive and specialized for the realities of community urban farming, where we prioritize affordability and multi-purpose utility over high-volume",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 22,
+         "name": "Beatriz Silva",
+         "stance": "would_sign_up",
+         "quote": "Yes. This initiative aligns perfectly with my professional philosophy regarding equipment longevity and the mitigation of repetitive strain injuries, which are often overlooked in our field.",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 23,
+         "name": "Arthur Penhaligon",
+         "stance": "would_not",
+         "quote": "No. I find the premise of this enterprise quite unnecessary, as a well-maintained, traditional spade or hoe does not require specialized \"ergonomic\" design to be effective if one simply employs proper technique and",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 24,
+         "name": "Hiroshi Tanaka",
+         "stance": "undecided",
+         "quote": "Not sure. \n\nWhile the initiative to prioritize ergonomic health for left-handed professionals is technically commendable, my current practice relies heavily on bespoke tools forged by master blacksmiths in Sanjo, which",
+         "quote_source": "interview",
+         "method": "fallback"
+        }
+       ],
+       "excluded_agents": [
+        {
+         "agent_id": 1,
+         "name": "municipal botanical gardens",
+         "stance": "would_sign_up",
+         "quote": "Yes, as an institution, we would absolutely utilize this service.",
+         "quote_source": "interview",
+         "method": "llm"
+        },
+        {
+         "agent_id": 3,
+         "name": "generalist retailers",
+         "stance": "undecided",
+         "quote": "Not sure. While I respect the emphasis on workplace safety and ergonomic innovation for professional municipal projects, my focus remains on the everyday household gardener who finds joy in accessible, affordable, and",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 11,
+         "name": "B2B consultancy and procurement agency",
+         "stance": "would_sign_up",
+         "quote": "Yes. As a consultancy specializing in biomechanical risk mitigation and institutional procurement, we would partner with an entity that bridges the gap between specialized ergonomic manufacturing and large-scale",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 12,
+         "name": "local nurseries",
+         "stance": "undecided",
+         "quote": "Not sure. While I deeply appreciate the focus on ergonomic safety for professional landscapers, our model at Local Nurseries is primarily centered on supporting the retail needs of individual hobbyists and home gardeners",
+         "quote_source": "interview",
+         "method": "fallback"
+        },
+        {
+         "agent_id": 20,
+         "name": "professional landscaping firms",
+         "stance": "would_sign_up",
+         "quote": "Yes. This agency provides a direct solution to the \"utility gap\" that currently compromises both our operational safety metrics and long-term labor retention.",
+         "quote_source": "interview",
+         "method": "fallback"
+        }
+       ],
+       "objections": [
+        {
+         "quote": "Why do we need specialized 'ergonomic' suites? It sounds like an unnecessary expense for professional firms to justify their budgets.",
+         "agent": "Marcus Thorne",
+         "agent_id": 0
+        },
+        {
+         "quote": "No. While I appreciate the focus on ergonomics, this service is far too expensive and specialized for the realities of community urban farming, where we prioritize affordability and multi-purpose utility over high-volume",
+         "agent": "Amara Okafor",
+         "agent_id": 21
+        },
+        {
+         "quote": "No. I find the premise of this enterprise quite unnecessary, as a well-maintained, traditional spade or hoe does not require specialized \"ergonomic\" design to be effective if one simply employs proper technique and",
+         "agent": "Arthur Penhaligon",
+         "agent_id": 23
+        }
+       ],
+       "analyst_score": 0.85,
+       "analyst_purchase_intent": 0.35,
+       "analyst_objections": [
+        "Deep-seated habit and preference for legacy tools",
+        "Perception of ergonomic tools as unnecessary expenses",
+        "Preference for DIY repair over new procurement",
+        "Lack of accessibility for individual hobbyists"
+       ],
+       "analyst_motivations": [
+        "Reduction of workplace injury and fatigue",
+        "Measurable increase in professional productivity",
+        "Safety compliance and liability mitigation"
+       ],
+       "analyst_rationale": "The B2B model is highly viable because it solves a concrete, high-cost problem—workplace injury—which justifies the procurement expense for institutions. While individual consumer interest is fragmented and hindered by inertia, the institutional moat is defensible and provides a stable, recurring revenue stream that does not rely on hobbyist adoption."
+      }
+     },
+     "probability": 0.33788322273260857,
+     "delta": -0.2723573117496097,
+     "error": null
+    }
+   ],
+   "chosen": null,
+   "outcome": "worse"
+  }
+ ],
+ "kill_tests": [
+  {
+   "failure_mode": "Low Perceived Value vs. Existing Tools",
+   "test": "Run a survey asking left-handed gardeners to rank their satisfaction with their current tools on a scale of 1-10.",
+   "risk": "25"
+  },
+  {
+   "failure_mode": "Inertia and Habitual Behavior",
+   "test": "Track the conversion rate of a landing page offering a 'one-time purchase' versus a 'monthly subscription' for the same kit.",
+   "risk": "20"
+  },
+  {
+   "failure_mode": "Unfavorable Unit Economics",
+   "test": "Calculate the projected CAC using Facebook Ad Manager targeting 'left-handed' and 'gardening' interests.",
+   "risk": "20"
+  },
+  {
+   "failure_mode": "Market Entry by Established Brands",
+   "test": "Search e-commerce platforms for existing 'left-handed' tool availability from major brands like Fiskars or Felco.",
+   "risk": "16"
+  },
+  {
+   "failure_mode": "Lack of Professional-Grade Quality",
+   "test": "Send a prototype tool to a professional gardener and ask for a durability review.",
+   "risk": "12"
+  }
+ ],
+ "summary": "The revised idea moved from 0.45 to 0.61 (+0.16, calibrated odds), beyond the 0.08 noise margin.",
+ "fix_runs": [
+  {
+   "title": "premortem-r1-c1",
+   "simulation_id": "sim_7c51470117c0",
+   "wall_seconds": 184.1
+  },
+  {
+   "title": "premortem-r1-c2",
+   "simulation_id": "sim_313438915fe8",
+   "wall_seconds": 318.4
+  },
+  {
+   "title": "premortem-r2-c1",
+   "simulation_id": "sim_c4d54f1c6670",
+   "wall_seconds": 253.5
+  },
+  {
+   "title": "premortem-r2-c2",
+   "simulation_id": "sim_9cc01ec0388a",
+   "wall_seconds": 279.2
+  }
+ ],
+ "roster_pinned": true
+}

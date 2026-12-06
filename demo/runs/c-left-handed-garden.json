@@ -452,6 +452,6 @@
     ]
   },
   "data_flow_note": "When a run is made, the pitch and a crowd roster written from it are sent to Google Vertex AI (the AI model) and to Zep Cloud (a memory database the simulation builds from the text). Opening a saved run on this page sends nothing.",
-  "generated_at": "2026-12-06T02:46:02Z",
+  "generated_at": "2026-12-06T02:57:24Z",
   "source_folder": "docs/simulations/03-left-handed-garden"
 }

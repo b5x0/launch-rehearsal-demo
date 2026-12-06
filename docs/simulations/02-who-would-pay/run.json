@@ -29,10 +29,10 @@
   "total_tokens": 340913
  },
  "estimated_cost_usd": 0.14197,
- "git_commit": "e738a4cf267d6c5f162107c77756ead77b3389db",
+ "git_commit": "20f9af7aa7992d16dc12c85b2d0307513c0136af",
  "simulation_ids": {
   "baseline": "sim_9418239c2cbf",
   "fix_runs": []
  },
- "exported_utc": "2026-12-06T02:52:23Z"
+ "exported_utc": "2026-12-06T02:57:28Z"
 }

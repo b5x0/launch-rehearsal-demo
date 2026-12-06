@@ -1,0 +1,217 @@
+{
+ "fingerprint": {
+  "model": "google/gemini-3.1-flash-lite",
+  "max_rounds": 3,
+  "crowd_size": 20,
+  "sim_start_hour": 12,
+  "interview_platform": "reddit",
+  "score": "share_of_roster_would_sign_up/v1",
+  "roster_prompt": "5dd7735234",
+  "interview_prompt": "5da7936435"
+ },
+ "report": {
+  "n_cases": 14,
+  "base_rate": 0.5,
+  "auc": 0.745,
+  "auc_ci90": [
+   0.51,
+   0.956
+  ],
+  "brier_raw": 0.2143,
+  "brier_loo_calibrated": 0.2558,
+  "brier_baseline": 0.25,
+  "brier_skill": -0.0232,
+  "platt_a": 0.5615,
+  "platt_b": 0.561,
+  "grade": "C",
+  "verdict_text": "Weak signal. The engine is only slightly better than a coin flip on past launches. Trust the objections it surfaces more than its score.",
+  "reliability": [
+   {
+    "range": [
+     0.0,
+     0.2
+    ],
+    "n": 2,
+    "mean_predicted": 0.001,
+    "observed_rate": 0.0
+   },
+   {
+    "range": [
+     0.2,
+     0.4
+    ],
+    "n": 1,
+    "mean_predicted": 0.216,
+    "observed_rate": 1.0
+   },
+   {
+    "range": [
+     0.4,
+     0.6
+    ],
+    "n": 6,
+    "mean_predicted": 0.537,
+    "observed_rate": 0.667
+   },
+   {
+    "range": [
+     0.6,
+     0.8
+    ],
+    "n": 5,
+    "mean_predicted": 0.692,
+    "observed_rate": 0.4
+   }
+  ]
+ },
+ "cases": [
+  {
+   "case_id": "c01",
+   "name": "Buffer (2010)",
+   "outcome": 1,
+   "raw_score": 0.45,
+   "herd_index": 0.257,
+   "simulation_id": "sim_0fdc22c4dee2",
+   "error": null
+  },
+  {
+   "case_id": "c02",
+   "name": "Juicero (2016)",
+   "outcome": 0,
+   "raw_score": 0.4,
+   "herd_index": 0.0,
+   "simulation_id": "sim_acd2f92b9616",
+   "error": null
+  },
+  {
+   "case_id": "c03",
+   "name": "Zune (2006)",
+   "outcome": 0,
+   "raw_score": 0.0,
+   "herd_index": 0.0,
+   "simulation_id": "sim_939767e5848c",
+   "error": null
+  },
+  {
+   "case_id": "c04",
+   "name": "Warby Parker (2010)",
+   "outcome": 1,
+   "raw_score": 0.5,
+   "herd_index": 0.312,
+   "simulation_id": "sim_6e911ab33b1e",
+   "error": null
+  },
+  {
+   "case_id": "c05",
+   "name": "Reverb (2013)",
+   "outcome": 1,
+   "raw_score": 0.6842105263157895,
+   "herd_index": 0.294,
+   "simulation_id": "sim_e364ca0f3360",
+   "error": null
+  },
+  {
+   "case_id": "c06",
+   "name": "Google Wave (2009)",
+   "outcome": 0,
+   "raw_score": 0.5,
+   "herd_index": 0.273,
+   "simulation_id": "sim_a8cb1871eb0b",
+   "error": null
+  },
+  {
+   "case_id": "c07",
+   "name": "Lytro (2012)",
+   "outcome": 0,
+   "raw_score": 0.3,
+   "herd_index": 0.0,
+   "simulation_id": "sim_bcfecbe1f5a3",
+   "error": null
+  },
+  {
+   "case_id": "c08",
+   "name": "Oura Ring (2015)",
+   "outcome": 1,
+   "raw_score": 0.15,
+   "herd_index": 0.0,
+   "simulation_id": "sim_d906b8c2d533",
+   "error": null
+  },
+  {
+   "case_id": "c09",
+   "name": "Vessel (2015)",
+   "outcome": 0,
+   "raw_score": 0.1,
+   "herd_index": 0.263,
+   "simulation_id": "sim_13ab352683c6",
+   "error": null
+  },
+  {
+   "case_id": "c10",
+   "name": "Dollar Shave Club (2012)",
+   "outcome": 1,
+   "raw_score": 0.3,
+   "herd_index": 0.3,
+   "simulation_id": "sim_3b73a6055290",
+   "error": null
+  },
+  {
+   "case_id": "c11",
+   "name": "Trello (2011)",
+   "outcome": 1,
+   "raw_score": 0.42105263157894735,
+   "herd_index": 0.0,
+   "simulation_id": "sim_acbbbff1c969",
+   "error": null
+  },
+  {
+   "case_id": "c12",
+   "name": "Amazon Fire Phone (2014)",
+   "outcome": 0,
+   "raw_score": 0.0,
+   "herd_index": 0.273,
+   "simulation_id": "sim_6435707cf98b",
+   "error": null
+  },
+  {
+   "case_id": "c13",
+   "name": "Duolingo (2012)",
+   "outcome": 1,
+   "raw_score": 0.8,
+   "herd_index": 0.455,
+   "simulation_id": "sim_0d71e55a6aef",
+   "error": null
+  },
+  {
+   "case_id": "c14",
+   "name": "Munchery (2010)",
+   "outcome": 0,
+   "raw_score": 0.5,
+   "herd_index": 0.529,
+   "simulation_id": "sim_33fd2c0e6893",
+   "error": null
+  }
+ ],
+ "failed_cases": [],
+ "contamination_note": "Models may recognise well-known launches, which can inflate backtest accuracy. Cases were sent under opaque titles; add private or obscure cases for a stricter test.",
+ "fingerprint_id": "68c05ee356",
+ "herd_index_mean": 0.211,
+ "generated_at": "2026-12-06T01:50:15Z",
+ "wall_seconds_this_invocation": 3533.8,
+ "case_ids": [
+  "c01",
+  "c02",
+  "c03",
+  "c04",
+  "c05",
+  "c06",
+  "c07",
+  "c08",
+  "c09",
+  "c10",
+  "c11",
+  "c12",
+  "c13",
+  "c14"
+ ]
+}

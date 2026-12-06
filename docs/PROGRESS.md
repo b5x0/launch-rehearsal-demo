@@ -70,3 +70,16 @@ Running log of what is done. Newest at the bottom of each phase.
 - Real-run fixture `backend/tests/fixtures/real_run_p1c.json` + `test_real_fixture.py`.
 - OASIS downloads `Twitter/twhin-bert-base` (~1.1 GB) from Hugging Face on the first run; cached in
   `backend/.hf-cache` (mounted by `scripts/dev_up.sh`).
+
+## Overnight batch (6 Dec, 01:29–03:15 UTC)
+
+- `backend/scripts/overnight.sh`, sequential, spend check after each step (stop at $12). All steps finished first
+  time, 0 failed model calls.
+- Reality check: 14/14 cases, grade C, AUC 0.745 [0.51, 0.956]. Run A: 35% → fix adopted (+0.14) → 61%. Run C: 10% →
+  fix adopted (+0.30) → 50%, one fix rejected (+0.06). Run B: 45%, segment analysis by hand. Run C repeat: 20% → fix
+  adopted (+0.16) → 45%.
+- Exported with `export_run.py` (verbatim check before writing). Added afterwards: "every fix tried" list on the page,
+  segment table for B (`segments.json`), long-pitch folding, wrapped SVG titles, re-exports keep hand-edited READMEs
+  (draft goes to `README.draft.md`) and the run order on the page.
+- Docs: `docs/simulations/INDEX.md` (comparison + variation check), a `LOG.md` per run, `docs/NUMBERS_WE_CAN_SAY.md`,
+  presentation assets in `docs/assets/` (slide 5 SVGs, slide 6 texts, 20 s video, QR code).

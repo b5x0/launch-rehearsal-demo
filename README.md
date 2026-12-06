@@ -6,7 +6,8 @@ pre-mortem names the likeliest reasons customers stay away, each with the cheape
 fix against a noise margin.
 
 - **Live page (static, saved runs):** https://b5x0.github.io/launch-rehearsal-demo/
-- **The three documented simulations:** [`docs/simulations/INDEX.md`](docs/simulations/INDEX.md)
+- **The documented simulations (A, B, C, the repeat of C and the reality check):** [`docs/simulations/INDEX.md`](docs/simulations/INDEX.md)
+- **Presentation assets** (slide 5 SVGs, slide 6 texts, 20 s video, QR code): [`docs/assets/`](docs/assets/)
 - **Numbers we can say:** [`docs/NUMBERS_WE_CAN_SAY.md`](docs/NUMBERS_WE_CAN_SAY.md) · progress log:
   [`docs/PROGRESS.md`](docs/PROGRESS.md) · spend log: [`docs/SPEND.md`](docs/SPEND.md)
 

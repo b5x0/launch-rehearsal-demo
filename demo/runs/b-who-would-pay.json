@@ -164,7 +164,7 @@
     "tried": []
   },
   "data_flow_note": "When a run is made, the pitch and a crowd roster written from it are sent to Google Vertex AI (the AI model) and to Zep Cloud (a memory database the simulation builds from the text). Opening a saved run on this page sends nothing.",
-  "generated_at": "2026-12-06T02:52:23Z",
+  "generated_at": "2026-12-06T02:57:28Z",
   "source_folder": "docs/simulations/02-who-would-pay",
   "segments": {
     "title": "Who would pay, by segment",

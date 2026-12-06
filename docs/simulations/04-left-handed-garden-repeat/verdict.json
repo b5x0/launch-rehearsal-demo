@@ -1,0 +1,241 @@
+{
+ "adoption_score": 0.2,
+ "purchase_intent": 0.2,
+ "top_objections": [
+  "I've been using the same heavy-duty tools for forty years. A $39 monthly subscription for a few tools and seeds seems like an unnecessary luxury.",
+  "No. While I appreciate the inclusivity for left-handed gardeners, my professional practice requires heavy-duty, ergonomic tools built for rigorous, daily site use that far exceed the quality typically found in",
+  "Paying $39 a month for potentially mass-produced, flimsy tools that lack clinical validation is an inefficient use of resources; if it isn't anatomically sound, it isn't worth planting with."
+ ],
+ "top_motivations": [
+  "Physical accessibility and ergonomic relief for left-handed users",
+  "Curated convenience for hobbyists",
+  "Desire to maintain gardening activity despite physical limitations"
+ ],
+ "herd_index": 0.0,
+ "n_actions": 31,
+ "rationale": "While the product addresses a genuine pain point for left-handed gardeners, the $39 monthly price point is a significant barrier for a category where tools are typically durable, one-time purchases. The business model struggles to justify recurring costs, as most serious gardeners prioritize professional-grade durability over the novelty of a subscription box.",
+ "details": {
+  "score_definition": "share of roster agents whose interview stance is would_sign_up",
+  "herd_measurable": false,
+  "engagement_actions": 10,
+  "counts": {
+   "would_sign_up": 4,
+   "would_not": 14,
+   "undecided": 2,
+   "total": 20,
+   "share_sign_up": 0.2
+  },
+  "per_agent": [
+   {
+    "agent_id": 0,
+    "name": "Fatima Al-Sayed",
+    "stance": "would_sign_up",
+    "quote": "My left hand doesn't grip standard tools like it used to. If this subscription really provides better ergonomics, it might be worth the price to keep me active in the garden. I'll give it a try.",
+    "quote_source": "action",
+    "method": "llm"
+   },
+   {
+    "agent_id": 1,
+    "name": "Liam O'Connor",
+    "stance": "would_sign_up",
+    "quote": "Finally, a subscription box that understands the struggle of being left-handed in a right-handed world! Can't wait to see if these ergonomic pruners help with my balcony garden.",
+    "quote_source": "action",
+    "method": "llm"
+   },
+   {
+    "agent_id": 2,
+    "name": "Marcus Thorne",
+    "stance": "would_not",
+    "quote": "I've been using the same heavy-duty tools for forty years. A $39 monthly subscription for a few tools and seeds seems like an unnecessary luxury.",
+    "quote_source": "action",
+    "method": "llm"
+   },
+   {
+    "agent_id": 3,
+    "name": "Elena Rodriguez",
+    "stance": "would_sign_up",
+    "quote": "Yes, I would absolutely sign up for this.",
+    "quote_source": "interview",
+    "method": "fallback"
+   },
+   {
+    "agent_id": 4,
+    "name": "Linda Peterson",
+    "stance": "undecided",
+    "quote": "If the pruners were specifically high-grade, forged steel, I might consider it for a month or two, but I am generally hesitant to replace the reliable gear I've already spent years perfecting.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 5,
+    "name": "Amara Okafor",
+    "stance": "would_not",
+    "quote": "While the idea of a left-handed tool set is interesting, I need to see the material specifications before I commit to a recurring monthly cost.",
+    "quote_source": "action",
+    "method": "llm"
+   },
+   {
+    "agent_id": 7,
+    "name": "Chloe Lefebvre",
+    "stance": "undecided",
+    "quote": "Not sure. While I deeply appreciate the intentionality behind a curated gardening subscription, I am right-handed, so these specific tools wouldn't serve my own sanctuary in Lyon.",
+    "quote_source": "interview",
+    "method": "fallback"
+   },
+   {
+    "agent_id": 8,
+    "name": "Thomas Wright",
+    "stance": "would_not",
+    "quote": "No. I’m a righty, but even if I were left-handed, spending £30 a month on a subscription box feels like peak consumerist nonsense—I’d much rather just buy one decent trowel from a hardware store whenever my current one",
+    "quote_source": "interview",
+    "method": "fallback"
+   },
+   {
+    "agent_id": 9,
+    "name": "Arthur Penhaligon",
+    "stance": "would_not",
+    "quote": "No. While I appreciate the sentiment behind catering to different needs, my set of heavy-duty, right-handed tools has served me faithfully for over forty years, and I see little reason to replace such reliable",
+    "quote_source": "interview",
+    "method": "fallback"
+   },
+   {
+    "agent_id": 10,
+    "name": "Beatriz Silva",
+    "stance": "would_not",
+    "quote": "No. While I appreciate the inclusivity for left-handed gardeners, my professional practice requires heavy-duty, ergonomic tools built for rigorous, daily site use that far exceed the quality typically found in",
+    "quote_source": "interview",
+    "method": "fallback"
+   },
+   {
+    "agent_id": 11,
+    "name": "Javier Gomez",
+    "stance": "would_not",
+    "quote": "No. Aunque me parece un detalle súper considerado para los zurdos, $39 dólares al mes es una lana que ahorita no me sobra con lo caro que se ha puesto vivir aquí en la Roma.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 12,
+    "name": "Kevin Dubois",
+    "stance": "would_not",
+    "quote": "It’s a waste of money to pay a monthly subscription for specialized tools when a standard set works just fine if you know how to handle them.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 13,
+    "name": "Susan Wu",
+    "stance": "would_not",
+    "quote": "Paying $39 a month for potentially mass-produced, flimsy tools that lack clinical validation is an inefficient use of resources; if it isn't anatomically sound, it isn't worth planting with.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 14,
+    "name": "Samuel Bernstein",
+    "stance": "would_sign_up",
+    "quote": "Yes. As someone who has spent years navigating the limitations of standard tools with my left hand, I find the concept of a subscription box dedicated to ergonomic, left-handed implements quite practical, provided the",
+    "quote_source": "interview",
+    "method": "fallback"
+   },
+   {
+    "agent_id": 15,
+    "name": "Priya Sharma",
+    "stance": "would_not",
+    "quote": "No. While I appreciate the initiative to cater to a niche market, the ergonomic needs of left-handed gardeners are not a pain point for me, and my garden’s growth mindset relies on highly specific, researched plant",
+    "quote_source": "interview",
+    "method": "fallback"
+   },
+   {
+    "agent_id": 16,
+    "name": "David Miller",
+    "stance": "would_not",
+    "quote": "No. Forty bucks a month for a box of mass-produced tools doesn't make sense when I can just modify my own gear to fit my grip; it takes me an hour with a grinder or a file to swap a handle or adjust the tension on a pair",
+    "quote_source": "interview",
+    "method": "fallback"
+   },
+   {
+    "agent_id": 17,
+    "name": "Hiroshi Tanaka",
+    "stance": "would_not",
+    "quote": "I find the concept of a \"subscription box\" to be inherently incompatible with the precision required for fine horticultural work.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 18,
+    "name": "Ingrid Berg",
+    "stance": "would_not",
+    "quote": "I cannot justify a subscription that sends me items I haven't been able to inspect for weight, balance, and material quality in person.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 20,
+    "name": "Sarah Jenkins",
+    "stance": "would_not",
+    "quote": "No. While it’s a sweet idea, $39 a month is honestly way too much for my budget right now, especially when I’m still chipping away at those nursing school loans.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 21,
+    "name": "Elias Thorne",
+    "stance": "would_not",
+    "quote": "No. A $39 monthly subscription for specialized gardening tools is an inefficient use of a graduate student’s limited stipend and would be an unnecessary addition to my already minimalist living space.",
+    "quote_source": "interview",
+    "method": "llm"
+   }
+  ],
+  "excluded_agents": [
+   {
+    "agent_id": 6,
+    "name": "local nurseries",
+    "stance": "undecided",
+    "quote": "Not sure. While I appreciate the focus on ergonomics for specialized needs, as an expert consultant, I prefer to personally verify the material specifications and the quality of the seeds before committing to a recurring",
+    "quote_source": "interview",
+    "method": "fallback"
+   },
+   {
+    "agent_id": 19,
+    "name": "left-handed gardeners subscription box",
+    "stance": "would_sign_up",
+    "quote": "Yes, I would absolutely sign up for this subscription box.",
+    "quote_source": "interview",
+    "method": "fallback"
+   }
+  ],
+  "objections": [
+   {
+    "quote": "I've been using the same heavy-duty tools for forty years. A $39 monthly subscription for a few tools and seeds seems like an unnecessary luxury.",
+    "agent": "Marcus Thorne",
+    "agent_id": 2
+   },
+   {
+    "quote": "No. While I appreciate the inclusivity for left-handed gardeners, my professional practice requires heavy-duty, ergonomic tools built for rigorous, daily site use that far exceed the quality typically found in",
+    "agent": "Beatriz Silva",
+    "agent_id": 10
+   },
+   {
+    "quote": "Paying $39 a month for potentially mass-produced, flimsy tools that lack clinical validation is an inefficient use of resources; if it isn't anatomically sound, it isn't worth planting with.",
+    "agent": "Susan Wu",
+    "agent_id": 13
+   }
+  ],
+  "analyst_score": 0.35,
+  "analyst_purchase_intent": 0.2,
+  "analyst_objections": [
+   "High recurring cost for non-essential items",
+   "Lack of transparency regarding material quality and durability",
+   "Preference for physical inspection before purchase",
+   "Strong loyalty to existing, long-term tools",
+   "DIY ethos and preference for tool repair over replacement"
+  ],
+  "analyst_motivations": [
+   "Physical accessibility and ergonomic relief for left-handed users",
+   "Curated convenience for hobbyists",
+   "Desire to maintain gardening activity despite physical limitations"
+  ],
+  "analyst_rationale": "While the product addresses a genuine pain point for left-handed gardeners, the $39 monthly price point is a significant barrier for a category where tools are typically durable, one-time purchases. The business model struggles to justify recurring costs, as most serious gardeners prioritize professional-grade durability over the novelty of a subscription box."
+ }
+}

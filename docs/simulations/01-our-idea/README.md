@@ -57,6 +57,37 @@ Before: 35% would sign up. After: 61%. Gain +0.14 against a noise margin of 0.08
 
 See `crowd-before.svg` and `crowd-after.svg` (same people, matched by name).
 
+### Every fix tried (2 rounds × 2 candidates, same 20 people pinned)
+
+| Round | Candidate fix | Would sign up | Gain (calibrated) | Decision |
+|---|---|---|---|---|
+| 1 | B2B Enterprise Validation Suite | 3 of 20 | −0.16 | rejected |
+| 1 | The "Real-World Friction" Laboratory (live smoke tests instead of the AI crowd) | 11 of 18 | +0.14 | **adopted** |
+| 2 | Agency-in-a-Box for VCs | 1 of 20 | −0.44 | rejected |
+| 2 | Integrated Marketplace API | 5 of 18 | −0.19 | rejected |
+
+Round 2 starts from the adopted round-1 fix, so its gains are measured against 61%, not 35%. Both round-2 ideas
+did worse and were rejected. Full text of each fix pitch: `premortem.json` (and the run folder's `fixes/`).
+
+**The honest twist:** the fix that won moves *away* from the AI simulation, toward a tool that puts live landing
+pages and ads in front of real people and measures sign-ups. The crowd's own advice, in effect, was "test with real
+people". That is consistent with the grade C below and with the main limit of this tool.
+
+## What the presentation can and cannot say
+
+- **Can:** "We rehearsed our own idea: 7 of 20 AI personas would sign up (35%), 12 were undecided. The loudest
+  objection was that only a real prototype tells you anything. The pre-mortem's winning fix was to add real-world smoke
+  tests, which lifted sign-ups to 11 of 18 in a re-run on the same people."
+- **Can:** "Grade C: on 14 past startups it was weak at telling winners from losers (AUC 0.74, interval 0.51–0.96),
+  and its probabilities did not beat a coin-flip baseline."
+- **Cannot:** say that founders want the tool, that 35% of a market would sign up, or that the fix is proven. The
+  crowd is model-written personas, not a sample of founders.
+
+## Cost and time
+
+29 min wall time (baseline crowd 4.8 min, verdict 11 s, pre-mortem with 4 fix re-runs 23.7 min); 522 model calls;
+about $0.58 on `gemini-3.1-flash-lite` (proxy usage log, tag `sim-a`). Zep Cloud billed separately.
+
 ## Limits
 
 - A simulation is not real customers.

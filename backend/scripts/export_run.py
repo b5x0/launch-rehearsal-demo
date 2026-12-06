@@ -202,18 +202,30 @@ def crowd_svg(title: str, stances: List[str], share: float, counts: Dict[str, in
     pad = 36
     width = pad * 2 + cols * step - gap
     rows = max(1, -(-len(stances) // cols))
-    gy = 150
+    # Wrap the title to the width (about 11 px per character at 22 px bold), at most 3 lines.
+    max_chars = (width - 2 * pad) // 11
+    lines, cur = [], ""
+    for w in title.split():
+        if cur and len(cur) + 1 + len(w) > max_chars:
+            lines.append(cur)
+            cur = w
+        else:
+            cur = f"{cur} {w}".strip()
+    lines.append(cur)
+    lines = lines[:3]
+    shift = (len(lines) - 1) * 28
+    gy = 150 + shift
     legend_y = gy + rows * step - gap + 44
     height = legend_y + 3 * 34 + 20
     font = "'DM Sans', 'Helvetica Neue', Arial, sans-serif"
+    title_el = "".join(f'<tspan x="{pad}" dy="{0 if i == 0 else 28}">{html.escape(l)}</tspan>' for i, l in enumerate(lines))
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" '
              f'role="img" aria-label="{html.escape(title)}: {pct(share)} would sign up">',
              f'<rect width="{width}" height="{height}" fill="{BG}"/>',
-             f'<text x="{pad}" y="52" font-family="{font}" font-size="22" font-weight="700" fill="{INK}">'
-             f'{html.escape(title)}</text>',
-             f'<text x="{pad}" y="118" font-family="{font}" font-size="60" font-weight="800" fill="{INK}">'
+             f'<text x="{pad}" y="52" font-family="{font}" font-size="22" font-weight="700" fill="{INK}">{title_el}</text>',
+             f'<text x="{pad}" y="{118 + shift}" font-family="{font}" font-size="60" font-weight="800" fill="{INK}">'
              f'{pct(share)}</text>',
-             f'<text x="{pad + 150}" y="116" font-family="{font}" font-size="18" fill="{INK}">would sign up</text>',
+             f'<text x="{pad + 150}" y="{116 + shift}" font-family="{font}" font-size="18" fill="{INK}">would sign up</text>',
              dot_elements(stances, cols, r, gap, pad, gy)]
     for i, s in enumerate(STANCE_ORDER):
         y = legend_y + i * 34
@@ -550,7 +562,9 @@ def main() -> int:
         print("warning: result-card.png was not produced (result-card.html is written)", file=sys.stderr)
 
     # ---- README draft
-    (doc / "README.md").write_text(readme(a, pitch, counts, share, crowd_pa, objections, trust, gk, meaning, herd_val,
+    # A README already in the folder has been edited by hand: never overwrite it; write the fresh draft next to it.
+    readme_path = doc / ("README.draft.md" if (doc / "README.md").exists() else "README.md")
+    readme_path.write_text(readme(a, pitch, counts, share, crowd_pa, objections, trust, gk, meaning, herd_val,
                                           modes, fix, best, pm, run_json, det), encoding="utf-8")
 
     # ---- demo JSON
@@ -583,9 +597,14 @@ def main() -> int:
         (demo_dir / f"{a.slug}.json").write_text(json.dumps(demo, ensure_ascii=False, indent=2), encoding="utf-8")
         idx_path = demo_dir / "index.json"
         idx = jload(idx_path) if idx_path.exists() else {"runs": []}
-        runs_l = [r for r in idx.get("runs", []) if r.get("slug") != a.slug and not str(r.get("slug", "")).startswith("_fixture")]
+        runs_l = [r for r in idx.get("runs", []) if not str(r.get("slug", "")).startswith("_fixture")]
         if not a.slug.startswith("_fixture"):
-            runs_l.append({"slug": a.slug, "title": a.title, "one_line": a.one_line})
+            entry = {"slug": a.slug, "title": a.title, "one_line": a.one_line}
+            pos = next((i for i, r in enumerate(runs_l) if r.get("slug") == a.slug), None)
+            if pos is None:
+                runs_l.append(entry)
+            else:
+                runs_l[pos] = entry  # a re-export keeps the run's place on the page
         idx["runs"] = runs_l
         idx_path.write_text(json.dumps(idx, ensure_ascii=False, indent=2), encoding="utf-8")
         print(f"wrote {demo_dir / (a.slug + '.json')}"

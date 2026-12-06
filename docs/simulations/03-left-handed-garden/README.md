@@ -55,6 +55,34 @@ Before: 10% would sign up. After: 50%. Gain +0.30 against a noise margin of 0.08
 
 See `crowd-before.svg` and `crowd-after.svg` (same people, matched by name).
 
+### Every fix tried (2 rounds × 2 candidates, same 20 people pinned)
+
+| Round | Candidate fix | Would sign up | Gain (calibrated) | Decision |
+|---|---|---|---|---|
+| 1 | Ergonomic Garden Tool Marketplace (for everyone, not only left-handers) | 10 of 20 | +0.30 | **adopted** |
+| 1 | Annual "Master Gardener" Seasonal Kit | 3 of 20 | +0.06 | **rejected** (gain below the 0.08 margin) |
+| 2 | Professional Ergonomic Certification Platform | 1 of 20 | −0.39 | rejected |
+| 2 | Industrial Strength "Heavy-Ergo" Modular Tooling | 6 of 20 | −0.12 | rejected |
+
+The rejected annual kit is the useful counter-example for slide 5: one more person said yes (3 instead of 2), but a
+gain of +0.06 is inside the noise margin, so the loop refused to call it an improvement. Round 2 starts from the
+adopted marketplace (50%), and both round-2 ideas did worse.
+
+## What the presentation can and cannot say
+
+- **Can (slide 5, replacing the invented before/after):** "Left-handed gardening box at $39 a month: 2 of 20 AI
+  personas would subscribe. The top objection was the price (over $460 a year). The pre-mortem's fix, an ergonomic
+  tool marketplace for everyone, got 10 of 20 on the same people; gain +0.30 against a noise margin of 0.08, so it was
+  adopted. A second fix, an annual kit, got 3 of 20 and was rejected as noise." Use `crowd-before.svg` and
+  `crowd-after.svg`.
+- **Can:** show how stable it is, using the repeat in `../04-left-handed-garden-repeat/` (see `../INDEX.md`).
+- **Cannot:** claim real gardeners were asked, or that 50% would subscribe. Grade C applies.
+
+## Cost and time
+
+26 min wall time (baseline crowd 4.3 min, verdict 15 s, pre-mortem with 4 fix re-runs 21.4 min); 432 model calls;
+about $0.50 (tag `sim-c`). One pre-mortem step returned unusable JSON once and was retried automatically.
+
 ## Limits
 
 - A simulation is not real customers.

@@ -99,6 +99,11 @@ AUC 0.74 (90% interval 0.51 to 0.96); 0.50 is a coin flip and 1.00 is perfect.
 Reality-check message: Weak signal. The engine is only slightly better than a coin flip on past launches. Trust the objections it surfaces more than its score.
 Herding index 0.46 (higher means the crowd copied each other more).
 
+## Cost and time
+
+6.8 min wall time (crowd 6.6 min, verdict 14 s); 126 model calls; about $0.14 (tag `sim-b`). No pre-mortem was run:
+this simulation asks who would pay and at what price.
+
 ## Limits
 
 - A simulation is not real customers.

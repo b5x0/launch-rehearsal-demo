@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "mkdir -p public && cp demo/index.html demo/styles.css demo/app.js public/ && mkdir -p public/runs && cp demo/runs/*.json public/runs/ && rm -f public/runs/_fixture-*.json && ([ -d demo/assets ] && cp -r demo/assets public/ || true)",
+  "outputDirectory": "public",
+  "framework": null
+}

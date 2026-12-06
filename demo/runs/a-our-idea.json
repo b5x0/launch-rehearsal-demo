@@ -375,9 +375,55 @@
       "noise_margin": 0.08,
       "adopted": true,
       "reason": "Would sign up: 35% before (7 of 20), 61% after (11 of 18). The decision uses the gain on the calibrated scale: +0.14, above the noise margin 0.08, so the fix was adopted. 2 people from the original crowd were not rebuilt in the fix run, so the dots compare the 18 people present in both."
-    }
+    },
+    "tried": [
+      {
+        "round": 1,
+        "label": "B2B Enterprise Validation Suite",
+        "what_changed": "Shifting the target segment from individual first-time founders to corporate innovation teams and venture studios.",
+        "would_sign_up": 3,
+        "total": 20,
+        "share_sign_up": 0.15,
+        "gain": -0.155,
+        "adopted": false,
+        "error": null
+      },
+      {
+        "round": 1,
+        "label": "The 'Real-World Friction' Laboratory",
+        "what_changed": "Replacing the AI simulation engine with a mandatory automated deployment of 'smoke tests' to verify actual market behavior.",
+        "would_sign_up": 11,
+        "total": 18,
+        "share_sign_up": 0.6111,
+        "gain": 0.14,
+        "adopted": true,
+        "error": null
+      },
+      {
+        "round": 2,
+        "label": "Agency-in-a-Box for VCs",
+        "what_changed": "Shifted the target from individual founders to venture capital firms and incubators needing to validate portfolio ideas at scale.",
+        "would_sign_up": 1,
+        "total": 20,
+        "share_sign_up": 0.05,
+        "gain": -0.4419,
+        "adopted": false,
+        "error": null
+      },
+      {
+        "round": 2,
+        "label": "Integrated Marketplace API",
+        "what_changed": "Pivot from a standalone tool to a headless plugin/API integrated directly into existing website builders and ad management dashboards.",
+        "would_sign_up": 5,
+        "total": 18,
+        "share_sign_up": 0.2778,
+        "gain": -0.187,
+        "adopted": false,
+        "error": null
+      }
+    ]
   },
   "data_flow_note": "When a run is made, the pitch and a crowd roster written from it are sent to Google Vertex AI (the AI model) and to Zep Cloud (a memory database the simulation builds from the text). Opening a saved run on this page sends nothing.",
-  "generated_at": "2026-12-06T02:21:32Z",
+  "generated_at": "2026-12-06T02:45:59Z",
   "source_folder": "docs/simulations/01-our-idea"
 }

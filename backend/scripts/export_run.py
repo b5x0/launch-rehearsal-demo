@@ -459,6 +459,17 @@ def main() -> int:
                       "share_sign_up": round(float(ac["share_sign_up"]), 4)},
             "gain": round(gain, 4), "noise_margin": round(margin, 4), "adopted": adopted, "reason": reason,
         }
+    tried = []
+    for it in (pm or {}).get("iterations") or []:
+        for c in it.get("candidates") or []:
+            cc = counts_of(c["verdict"]) if c.get("verdict") else None
+            tried.append({
+                "round": it.get("index"), "label": c.get("label"), "what_changed": c.get("what_changed"),
+                "would_sign_up": cc.get("would_sign_up") if cc else None, "total": cc.get("total") if cc else None,
+                "share_sign_up": round(float(cc["share_sign_up"]), 4) if cc else None,
+                "gain": round(float(c["delta"]), 4) if c.get("delta") is not None else None,
+                "adopted": it.get("chosen") == c.get("label"), "error": c.get("error"),
+            })
 
     now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     try:
@@ -563,9 +574,12 @@ def main() -> int:
                       "auc_ci": list(auc_ci) if isinstance(auc_ci, (list, tuple)) and len(auc_ci) == 2 else None,
                       "herd_index": herd_val, "stale": bool(trust.get("stale")),
                       "stale_reason": (trust.get("message") if trust.get("stale") else None)},
-            "premortem": {"failure_modes": modes, "fix": fix},
+            "premortem": {"failure_modes": modes, "fix": fix, "tried": tried},
             "data_flow_note": DATA_FLOW_NOTE, "generated_at": now, "source_folder": src_folder,
         }
+        seg_path = doc / "segments.json"  # optional hand analysis, written by a person, shown as is
+        if seg_path.exists():
+            demo["segments"] = jload(seg_path)
         (demo_dir / f"{a.slug}.json").write_text(json.dumps(demo, ensure_ascii=False, indent=2), encoding="utf-8")
         idx_path = demo_dir / "index.json"
         idx = jload(idx_path) if idx_path.exists() else {"runs": []}

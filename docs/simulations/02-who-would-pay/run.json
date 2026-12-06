@@ -1,0 +1,38 @@
+{
+ "model": "google/gemini-3.1-flash-lite",
+ "llm_endpoint": "Vertex AI OpenAI-compatible endpoint (aiplatform.googleapis.com, location global) via a local header proxy",
+ "settings_fingerprint": {
+  "model": "google/gemini-3.1-flash-lite",
+  "max_rounds": 3,
+  "crowd_size": 20,
+  "sim_start_hour": 12,
+  "interview_platform": "reddit",
+  "score": "share_of_roster_would_sign_up/v1",
+  "roster_prompt": "5dd7735234",
+  "interview_prompt": "5da7936435"
+ },
+ "settings_fingerprint_id": "68c05ee356",
+ "agents": 20,
+ "rounds": 3,
+ "repeat_label": "1",
+ "started_utc": "2026-12-06T02:44:59Z",
+ "finished_utc": "2026-12-06T02:51:48Z",
+ "wall_seconds": 408.7,
+ "step_seconds": {
+  "baseline_simulation_s": 394.2,
+  "verdict_s": 14.4
+ },
+ "usage": {
+  "calls": 126,
+  "prompt_tokens": 295517,
+  "completion_tokens": 45396,
+  "total_tokens": 340913
+ },
+ "estimated_cost_usd": 0.14197,
+ "git_commit": "e738a4cf267d6c5f162107c77756ead77b3389db",
+ "simulation_ids": {
+  "baseline": "sim_9418239c2cbf",
+  "fix_runs": []
+ },
+ "exported_utc": "2026-12-06T02:52:23Z"
+}

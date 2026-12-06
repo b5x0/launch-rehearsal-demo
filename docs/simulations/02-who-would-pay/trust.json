@@ -1,0 +1,20 @@
+{
+ "raw_score": 0.45,
+ "calibrated_probability": 0.61,
+ "indicative_probability": 0.61,
+ "grade": "C",
+ "auc": 0.745,
+ "auc_ci90": [
+  0.51,
+  0.956
+ ],
+ "n_cases": 14,
+ "base_rate": 0.5,
+ "stale": false,
+ "message": "Weak signal. The engine is only slightly better than a coin flip on past launches. Trust the objections it surfaces more than its score.",
+ "contamination_note": "Models may recognise well-known launches, which can inflate backtest accuracy. Cases were sent under opaque titles; add private or obscure cases for a stricter test.",
+ "herd_index": 0.462,
+ "herd_measurable": true,
+ "backtest_herd_index_mean": 0.211,
+ "profile_generated_at": "2026-12-06T01:50:15Z"
+}

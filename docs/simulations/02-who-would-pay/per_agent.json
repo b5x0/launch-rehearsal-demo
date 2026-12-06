@@ -1,0 +1,309 @@
+{
+ "crowd": [
+  {
+   "agent_id": 0,
+   "name": "Mehdi Chaabane",
+   "stance": "undecided",
+   "quote": "Finally a tool that understands the Tunisian market! 29 TND/month for validation is a game changer compared to expensive international survey platforms.",
+   "quote_source": "action",
+   "method": "llm"
+  },
+  {
+   "agent_id": 1,
+   "name": "Chiraz Ben Mansour",
+   "stance": "would_sign_up",
+   "quote": "At 29 TND per month, it is an accessible professional investment that would complement my current reliance on manual Figma prototyping, user interviews, and competitive analysis.",
+   "quote_source": "interview",
+   "method": "llm"
+  },
+  {
+   "agent_id": 4,
+   "name": "Mariem Ben Ali",
+   "stance": "would_sign_up",
+   "quote": "Yes. This tool sounds incredibly useful for the teams I support at the accelerator, especially since it validates ideas using a pre-mortem and AI simulations—something that would save us so much time compared to the",
+   "quote_source": "interview",
+   "method": "fallback"
+  },
+  {
+   "agent_id": 5,
+   "name": "Amira Ben Youssef",
+   "stance": "undecided",
+   "quote": "Is there a free tier for students? We are currently using Google Forms for our hackathon project, but we need better data analytics.",
+   "quote_source": "action",
+   "method": "llm"
+  },
+  {
+   "agent_id": 6,
+   "name": "Hichem Fakhfakh",
+   "stance": "would_not",
+   "quote": "I'm skeptical about recurring costs. Most of my business is cash-on-delivery. Unless this tool helps me directly convert leads to sales, it's hard to justify another subscription fee.",
+   "quote_source": "action",
+   "method": "llm"
+  },
+  {
+   "agent_id": 7,
+   "name": "Karim Mansour",
+   "stance": "would_sign_up",
+   "quote": "Yes. As an incubator manager, I would certainly acquire the 900 TND annual license for my cohort, as this tool effectively formalizes the lean validation process I struggle to instill in founders who often rely on",
+   "quote_source": "interview",
+   "method": "fallback"
+  },
+  {
+   "agent_id": 8,
+   "name": "Ahmed Ghozzi",
+   "stance": "would_sign_up",
+   "quote": "Yes, I would definitely trial this tool.",
+   "quote_source": "interview",
+   "method": "fallback"
+  },
+  {
+   "agent_id": 11,
+   "name": "Leila Haddad",
+   "stance": "undecided",
+   "quote": "I’d need to see proof that this tool actually understands our unique Tunisian market context before I divert those funds away from my project’s development costs.",
+   "quote_source": "interview",
+   "method": "llm"
+  },
+  {
+   "agent_id": 14,
+   "name": "Rania Jouini",
+   "stance": "would_sign_up",
+   "quote": "Yes. As a founder who constantly balances lean operations with the need for data-backed validation, this tool offers a strategic advantage by significantly reducing the cost of \"learning\" before committing capital to a",
+   "quote_source": "interview",
+   "method": "fallback"
+  },
+  {
+   "agent_id": 16,
+   "name": "Yassine Trabelsi",
+   "stance": "undecided",
+   "quote": "Not sure.\n\nWhile the concept of leveraging AI-driven pre-mortem simulations to validate project viability is intellectually intriguing, my current operational workflow relies on rigorous, data-centric internal KPIs and",
+   "quote_source": "interview",
+   "method": "fallback"
+  },
+  {
+   "agent_id": 18,
+   "name": "Dorra Rekik",
+   "stance": "would_sign_up",
+   "quote": "Yes. As an innovation consultant, I see this as a powerful tool to accelerate market validation for my corporate clients and the startups I mentor, effectively bridging the gap between theoretical ideation and structured",
+   "quote_source": "interview",
+   "method": "fallback"
+  },
+  {
+   "agent_id": 19,
+   "name": "Ines Ferjani",
+   "stance": "undecided",
+   "quote": "Not sure.\n\nAs a PhD candidate living on a state scholarship, my budget is extremely tight, and 29 TND per month is a significant commitment that would require me to deprioritize other academic resources.",
+   "quote_source": "interview",
+   "method": "fallback"
+  },
+  {
+   "agent_id": 24,
+   "name": "Sami Belhaj",
+   "stance": "would_sign_up",
+   "quote": "I would purchase this tool because replacing gut-feeling iterations with a simulation backed by a 14-startup reliability index aligns perfectly with my focus on data-driven growth.",
+   "quote_source": "interview",
+   "method": "llm"
+  },
+  {
+   "agent_id": 26,
+   "name": "Walid Toumi",
+   "stance": "undecided",
+   "quote": "Not sure.\n\nAs someone who built my business on the ground here in Tunis, I’m skeptical of \"AI simulations\" when real-world logistics and COD unit economics are the only things that truly validate a product in our market.",
+   "quote_source": "interview",
+   "method": "fallback"
+  },
+  {
+   "agent_id": 27,
+   "name": "Salma Mzoughi",
+   "stance": "undecided",
+   "quote": "If the tool offered a generous free tier or a pay-per-test model rather than a monthly subscription, I would be much more inclined to integrate it into my workflow as I prepare to apply for Startup Act benefits.",
+   "quote_source": "interview",
+   "method": "llm"
+  },
+  {
+   "agent_id": 28,
+   "name": "Omar Kallel",
+   "stance": "undecided",
+   "quote": "I’d much rather see a trial version or an open-source alternative before trading my reliable manual process for a paid subscription.",
+   "quote_source": "interview",
+   "method": "llm"
+  },
+  {
+   "agent_id": 29,
+   "name": "Fatma Zarrouk",
+   "stance": "would_sign_up",
+   "quote": "At 15 TND per month for student teams, it is highly accessible, and I would prioritize this for my current cohort to help them pivot early and save their precious resources for actual product development.",
+   "quote_source": "interview",
+   "method": "llm"
+  },
+  {
+   "agent_id": 30,
+   "name": "Nour El-Houda",
+   "stance": "would_sign_up",
+   "quote": "Yes, I would definitely consider using this, provided the simulation model proves its accuracy.",
+   "quote_source": "interview",
+   "method": "llm"
+  },
+  {
+   "agent_id": 35,
+   "name": "Skander Dammak",
+   "stance": "undecided",
+   "quote": "I'd need to see proof that it consistently provides better insights than the lean, manual validation methods we use now before I could justify shifting my limited funds toward it.",
+   "quote_source": "interview",
+   "method": "llm"
+  },
+  {
+   "agent_id": 36,
+   "name": "Zied Ben Amor",
+   "stance": "undecided",
+   "quote": "I am hesitant to substitute these established, evidence-backed methodologies with a black-box simulation unless it can consistently demonstrate superior predictive power.",
+   "quote_source": "interview",
+   "method": "llm"
+  }
+ ],
+ "excluded_agents": [
+  {
+   "agent_id": 2,
+   "name": "incubators and accelerators",
+   "stance": "would_sign_up",
+   "quote": "Yes, as an entity dedicated to fostering the Tunisian startup ecosystem, I would certainly adopt this tool to standardize our methodology.",
+   "quote_source": "interview",
+   "method": "llm"
+  },
+  {
+   "agent_id": 3,
+   "name": "universities",
+   "stance": "would_sign_up",
+   "quote": "Yes. As an institution dedicated to fostering academic-led innovation, we would view this tool as a vital asset for our 324,000+ students and researchers, particularly for those participating in the Université de Tunis",
+   "quote_source": "interview",
+   "method": "fallback"
+  },
+  {
+   "agent_id": 9,
+   "name": "Université de Tunis",
+   "stance": "undecided",
+   "quote": "Validating ideas shouldn't be a luxury. We're exploring how this platform could fit into our student-entrepreneur programs at the university level.",
+   "quote_source": "action",
+   "method": "llm"
+  },
+  {
+   "agent_id": 10,
+   "name": "Google Forms",
+   "stance": "undecided",
+   "quote": "Not sure. As an entity within the Google Workspace ecosystem, my primary objective is to facilitate data collection and market validation through accessible, cost-effective, and integrated tools like Google Forms, which",
+   "quote_source": "interview",
+   "method": "fallback"
+  },
+  {
+   "agent_id": 12,
+   "name": "Hichem Fakhfakh's retail store",
+   "stance": "would_not",
+   "quote": "At 29 TND per month, it is an extra cost that I cannot currently justify, especially when I prefer to rely on my own years of experience and direct feedback from the families I serve in Sfax.",
+   "quote_source": "interview",
+   "method": "llm"
+  },
+  {
+   "agent_id": 13,
+   "name": "hackathon and competition teams",
+   "stance": "would_sign_up",
+   "quote": "As someone working with student teams across Tunisia, this tool would be a game-changer for validating ideas before we sink our limited budgets into hosting or API costs.",
+   "quote_source": "interview",
+   "method": "llm"
+  },
+  {
+   "agent_id": 15,
+   "name": "student teams",
+   "stance": "would_sign_up",
+   "quote": "Yes. I would definitely sign up for this because the 15 TND per team pricing is exactly the sweet spot my hackathon group is willing to split, and having an AI-driven pre-mortem would save us weeks of wasted development",
+   "quote_source": "interview",
+   "method": "fallback"
+  },
+  {
+   "agent_id": 17,
+   "name": "European agency",
+   "stance": "undecided",
+   "quote": "For our specific business model, the cost would be negligible—likely a license for our internal innovation team—but we require higher-fidelity, data-backed insights than an automated simulation currently promises.",
+   "quote_source": "interview",
+   "method": "llm"
+  },
+  {
+   "agent_id": 20,
+   "name": "university clubs",
+   "stance": "would_sign_up",
+   "quote": "For our internal pilot programs and team cohorts, the 15 TND monthly rate is a highly accessible price point that aligns with the limited budgets of student clubs and those relying on state scholarships.",
+   "quote_source": "interview",
+   "method": "llm"
+  },
+  {
+   "agent_id": 21,
+   "name": "SMEs",
+   "stance": "would_sign_up",
+   "quote": "We would likely consider the 900 TND annual license for our incubated cohorts as it aligns with our goal of lowering the barrier to entry for innovative ventures in Tunisia.",
+   "quote_source": "interview",
+   "method": "llm"
+  },
+  {
+   "agent_id": 22,
+   "name": "Rania Jouini's digital media brand",
+   "stance": "would_sign_up",
+   "quote": "At 29 TND/month, it is a highly cost-effective alternative to the fragmented stack of free design tools and manual survey outreach I currently use, and its focus on the local Tunisian market makes it uniquely actionable.",
+   "quote_source": "interview",
+   "method": "llm"
+  },
+  {
+   "agent_id": 23,
+   "name": "Startup Incubator",
+   "stance": "would_sign_up",
+   "quote": "For our operational needs, the 900 TND annual cohort license is a cost-effective investment that would allow us to scale our mentorship efforts without burning through our limited scholarship-funded budget.",
+   "quote_source": "interview",
+   "method": "llm"
+  },
+  {
+   "agent_id": 25,
+   "name": "first-time founders",
+   "stance": "would_sign_up",
+   "quote": "Yes. As an ENTJ focused on data-driven decision-making, this tool is exactly the kind of \"innovation infrastructure\" we need to prevent Tunisian founders from wasting their limited capital on ideas that haven't been",
+   "quote_source": "interview",
+   "method": "fallback"
+  },
+  {
+   "agent_id": 31,
+   "name": "dropshipping business",
+   "stance": "undecided",
+   "quote": "I would need to see concrete proof that it accurately predicts market response for physical consumer goods before considering it.",
+   "quote_source": "interview",
+   "method": "llm"
+  },
+  {
+   "agent_id": 32,
+   "name": "Sami Belhaj's logistics startup",
+   "stance": "would_sign_up",
+   "quote": "Yes. As a founder currently investing in international AI-driven simulation tools to bypass the inefficiencies of manual market validation, this product aligns perfectly with my lean, data-centric methodology.",
+   "quote_source": "interview",
+   "method": "fallback"
+  },
+  {
+   "agent_id": 33,
+   "name": "corporate innovation teams",
+   "stance": "would_sign_up",
+   "quote": "Yes. As a hub for professional innovation management, we would evaluate this tool as a potential addition to our internal methodology stack to streamline the early-stage market validation process for the corporate units",
+   "quote_source": "interview",
+   "method": "fallback"
+  },
+  {
+   "agent_id": 34,
+   "name": "university coding club",
+   "stance": "would_sign_up",
+   "quote": "Yes. As the UCC, we are constantly pushing our members to validate their ideas before wasting months of development time, and having a localized tool that handles TND payments is a massive friction-reducer for us.",
+   "quote_source": "interview",
+   "method": "llm"
+  }
+ ],
+ "counts": {
+  "would_sign_up": 9,
+  "would_not": 1,
+  "undecided": 10,
+  "total": 20,
+  "share_sign_up": 0.45
+ }
+}

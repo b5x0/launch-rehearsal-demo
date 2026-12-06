@@ -103,8 +103,33 @@ function trustSection(t) {
   return s;
 }
 
+function segmentSection(sg) {
+  const s = section(sg.title || "By segment", "h-seg");
+  const tb = el("tbody");
+  for (const r of sg.rows) {
+    tb.append(el("tr", {}, el("th", { scope: "row", text: r.segment }),
+      el("td", { text: `${r.sign_up} of ${r.total}` }), el("td", { text: r.price })));
+  }
+  s.append(el("table", { class: "seg" },
+    el("thead", {}, el("tr", {}, el("th", { scope: "col", text: "Segment" }),
+      el("th", { scope: "col", text: "Would sign up" }), el("th", { scope: "col", text: "What they said about price" }))), tb));
+  if (sg.takeaway) s.append(el("p", { class: "strong", text: sg.takeaway }));
+  if (sg.note) s.append(el("p", { class: "muted", text: sg.note }));
+  return s;
+}
+
+function pitchBlock(text) {
+  const p = el("p", { class: "muted pitch", text });
+  if (text.length <= 700) return p;
+  return el("details", { class: "pitch-more" }, el("summary", { text: "The full pitch, as given to the simulation" }), p);
+}
+
 function failSection(pm) {
   const s = section("Why it fails", "h-fail");
+  if (!pm.failure_modes.length && !pm.fix) {
+    s.append(el("p", { text: "No pre-mortem was run for this simulation: it tests who would pay, not how to fix the idea." }));
+    return s;
+  }
   const ol = el("ol");
   for (const f of [...pm.failure_modes].sort((a, b) => a.rank - b.rank)) {
     ol.append(el("li", {}, el("strong", { text: f.title }), el("p", { text: f.why }),
@@ -118,6 +143,18 @@ function failSection(pm) {
     el("div", { class: "compare" }, side("Before", fx.before), side("After", fx.after)),
     el("p", { text: `Gain ${fx.gain >= 0 ? "+" : ""}${fx.gain.toFixed(2)} against a noise margin of ${fx.noise_margin.toFixed(2)}.` }),
     el("p", {}, el("span", { class: "badge" + (fx.adopted ? "" : " no"), text: fx.adopted ? "Adopted" : "Rejected" }), " " + fx.reason));
+  if (Array.isArray(pm.tried) && pm.tried.length > 1) {
+    const ul = el("ul", { class: "tried" });
+    for (const t of pm.tried) {
+      const res = t.error ? "could not be tested"
+        : `${t.would_sign_up} of ${t.total} would sign up, gain ${t.gain >= 0 ? "+" : ""}${t.gain.toFixed(2)}`;
+      ul.append(el("li", {},
+        el("span", { class: "badge" + (t.adopted ? "" : " no"), text: t.adopted ? "Adopted" : "Rejected" }),
+        ` Round ${t.round}: ${t.label}. ${res}.`));
+    }
+    s.append(el("h3", { text: "Every fix tried" }), ul,
+      el("p", { class: "muted", text: `A fix is adopted only if its gain beats the noise margin of ${fx.noise_margin.toFixed(2)}. Round 2 starts from the adopted fix, if any.` }));
+  }
   return s;
 }
 
@@ -126,8 +163,9 @@ function renderRun(run) {
   const st = run.settings || {};
   r.replaceChildren(
     el("h2", { text: run.title, class: "big" }),
-    el("p", { class: "muted", text: run.pitch }),
-    crowdSection(run), trustSection(run.trust), failSection(run.premortem),
+    pitchBlock(run.pitch),
+    crowdSection(run), ...(run.segments ? [segmentSection(run.segments)] : []),
+    trustSection(run.trust), failSection(run.premortem),
     el("footer", { class: "sec" },
       el("p", { text: "A simulation is not real customers. Use the tests above with real people." }),
       el("p", { class: "muted", text: run.data_flow_note }),

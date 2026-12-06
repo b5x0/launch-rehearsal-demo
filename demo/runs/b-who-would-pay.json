@@ -1,0 +1,216 @@
+{
+  "slug": "b-who-would-pay",
+  "title": "Who would pay, and at what price?",
+  "pitch": "A paid web tool that lets a founder rehearse a launch before building. You describe your idea in a few sentences; it simulates a crowd of AI customers who each decide whether they would sign up, grades its own reliability on 14 past startups with known outcomes, and runs a pre-mortem that names the likeliest reasons customers stay away, each with the cheapest real-world test.\n\nWho it is sold to, and the draft prices being considered (draft prices are assumptions, not decided):\n- First-time founders: 29 TND (about 9.5 USD) per month, cancel any time.\n- Student teams (university clubs, hackathon and competition teams): 15 TND per month per team.\n- Incubators and accelerators: 900 TND per year per cohort, unlimited ideas for the cohort's teams.\n- Universities and corporate innovation teams: a yearly licence, priced on request.\nIt launches first in Tunisia, priced in Tunisian dinars and payable with local online payment options, then in other countries.\n\nFacts about the Tunisian market (sources are listed in sources.md):\n- Tunisian bank cards are approved only for transactions in dinars, on domestic websites. A \"technology card\" lets individuals with a college degree pay foreign online services up to 1,000 TND per year. More than 80% of online transactions in Tunisia are paid cash on delivery.\n- In 2024-2025 Tunisia had 272,884 students in public and 51,680 in private higher education; about 104,000 students received a state scholarship, with total scholarship spending of more than 150 million TND (on average roughly 1,460 TND per year per scholarship holder).\n- The monthly minimum wage (SMIG, 48-hour week) is 554.736 TND in 2026. One US dollar was about 3.05 TND in November 2026.\n- Tunisia has about 1,300 labelled startups under its 2018 Startup Act; they raised about 42 million USD in 2025. Financing and market access are commonly cited gaps.\n- Universities run student-entrepreneur programmes, for example the Université de Tunis student-entrepreneur cohorts.\n- Comparable international tools are priced in US dollars: survey tools around 28 to 39 USD per month, simple landing-page builders 9 to 49 USD per year.",
+  "crowd_description": "20 AI personas written from the pitch: Tunisian students, founders, incubator and university staff, consultants and small-business owners.",
+  "settings": {
+    "model": "google/gemini-3.1-flash-lite",
+    "agents": 20,
+    "rounds": 3,
+    "seed": "1"
+  },
+  "crowd": {
+    "agents": [
+      {
+        "id": 0,
+        "name": "Mehdi Chaabane",
+        "stance": "undecided",
+        "quote": "Finally a tool that understands the Tunisian market! 29 TND/month for validation is a game changer compared to expensive international survey platforms."
+      },
+      {
+        "id": 1,
+        "name": "Chiraz Ben Mansour",
+        "stance": "would_sign_up",
+        "quote": "At 29 TND per month, it is an accessible professional investment that would complement my current reliance on manual Figma prototyping, user interviews, and competitive analysis."
+      },
+      {
+        "id": 4,
+        "name": "Mariem Ben Ali",
+        "stance": "would_sign_up",
+        "quote": "Yes. This tool sounds incredibly useful for the teams I support at the accelerator, especially since it validates ideas using a pre-mortem and AI simulations—something that would save us so much time compared to the"
+      },
+      {
+        "id": 5,
+        "name": "Amira Ben Youssef",
+        "stance": "undecided",
+        "quote": "Is there a free tier for students? We are currently using Google Forms for our hackathon project, but we need better data analytics."
+      },
+      {
+        "id": 6,
+        "name": "Hichem Fakhfakh",
+        "stance": "would_not",
+        "quote": "I'm skeptical about recurring costs. Most of my business is cash-on-delivery. Unless this tool helps me directly convert leads to sales, it's hard to justify another subscription fee."
+      },
+      {
+        "id": 7,
+        "name": "Karim Mansour",
+        "stance": "would_sign_up",
+        "quote": "Yes. As an incubator manager, I would certainly acquire the 900 TND annual license for my cohort, as this tool effectively formalizes the lean validation process I struggle to instill in founders who often rely on"
+      },
+      {
+        "id": 8,
+        "name": "Ahmed Ghozzi",
+        "stance": "would_sign_up",
+        "quote": "Yes, I would definitely trial this tool."
+      },
+      {
+        "id": 11,
+        "name": "Leila Haddad",
+        "stance": "undecided",
+        "quote": "I’d need to see proof that this tool actually understands our unique Tunisian market context before I divert those funds away from my project’s development costs."
+      },
+      {
+        "id": 14,
+        "name": "Rania Jouini",
+        "stance": "would_sign_up",
+        "quote": "Yes. As a founder who constantly balances lean operations with the need for data-backed validation, this tool offers a strategic advantage by significantly reducing the cost of \"learning\" before committing capital to a"
+      },
+      {
+        "id": 16,
+        "name": "Yassine Trabelsi",
+        "stance": "undecided",
+        "quote": "Not sure.\n\nWhile the concept of leveraging AI-driven pre-mortem simulations to validate project viability is intellectually intriguing, my current operational workflow relies on rigorous, data-centric internal KPIs and"
+      },
+      {
+        "id": 18,
+        "name": "Dorra Rekik",
+        "stance": "would_sign_up",
+        "quote": "Yes. As an innovation consultant, I see this as a powerful tool to accelerate market validation for my corporate clients and the startups I mentor, effectively bridging the gap between theoretical ideation and structured"
+      },
+      {
+        "id": 19,
+        "name": "Ines Ferjani",
+        "stance": "undecided",
+        "quote": "Not sure.\n\nAs a PhD candidate living on a state scholarship, my budget is extremely tight, and 29 TND per month is a significant commitment that would require me to deprioritize other academic resources."
+      },
+      {
+        "id": 24,
+        "name": "Sami Belhaj",
+        "stance": "would_sign_up",
+        "quote": "I would purchase this tool because replacing gut-feeling iterations with a simulation backed by a 14-startup reliability index aligns perfectly with my focus on data-driven growth."
+      },
+      {
+        "id": 26,
+        "name": "Walid Toumi",
+        "stance": "undecided",
+        "quote": "Not sure.\n\nAs someone who built my business on the ground here in Tunis, I’m skeptical of \"AI simulations\" when real-world logistics and COD unit economics are the only things that truly validate a product in our market."
+      },
+      {
+        "id": 27,
+        "name": "Salma Mzoughi",
+        "stance": "undecided",
+        "quote": "If the tool offered a generous free tier or a pay-per-test model rather than a monthly subscription, I would be much more inclined to integrate it into my workflow as I prepare to apply for Startup Act benefits."
+      },
+      {
+        "id": 28,
+        "name": "Omar Kallel",
+        "stance": "undecided",
+        "quote": "I’d much rather see a trial version or an open-source alternative before trading my reliable manual process for a paid subscription."
+      },
+      {
+        "id": 29,
+        "name": "Fatma Zarrouk",
+        "stance": "would_sign_up",
+        "quote": "At 15 TND per month for student teams, it is highly accessible, and I would prioritize this for my current cohort to help them pivot early and save their precious resources for actual product development."
+      },
+      {
+        "id": 30,
+        "name": "Nour El-Houda",
+        "stance": "would_sign_up",
+        "quote": "Yes, I would definitely consider using this, provided the simulation model proves its accuracy."
+      },
+      {
+        "id": 35,
+        "name": "Skander Dammak",
+        "stance": "undecided",
+        "quote": "I'd need to see proof that it consistently provides better insights than the lean, manual validation methods we use now before I could justify shifting my limited funds toward it."
+      },
+      {
+        "id": 36,
+        "name": "Zied Ben Amor",
+        "stance": "undecided",
+        "quote": "I am hesitant to substitute these established, evidence-backed methodologies with a black-box simulation unless it can consistently demonstrate superior predictive power."
+      }
+    ],
+    "counts": {
+      "would_sign_up": 9,
+      "would_not": 1,
+      "undecided": 10
+    },
+    "share_sign_up": 0.45
+  },
+  "objections": [
+    {
+      "quote": "I'm skeptical about recurring costs. Most of my business is cash-on-delivery. Unless this tool helps me directly convert leads to sales, it's hard to justify another subscription fee.",
+      "agent": "Hichem Fakhfakh"
+    }
+  ],
+  "trust": {
+    "grade": "C",
+    "meaning": "It was weak at telling past winners from losers. Treat the result as a rough hint.",
+    "n_cases": 14,
+    "auc": 0.745,
+    "auc_ci": [
+      0.51,
+      0.956
+    ],
+    "herd_index": 0.462,
+    "stale": false,
+    "stale_reason": null
+  },
+  "premortem": {
+    "failure_modes": [],
+    "fix": null,
+    "tried": []
+  },
+  "data_flow_note": "When a run is made, the pitch and a crowd roster written from it are sent to Google Vertex AI (the AI model) and to Zep Cloud (a memory database the simulation builds from the text). Opening a saved run on this page sends nothing.",
+  "generated_at": "2026-12-06T02:52:23Z",
+  "source_folder": "docs/simulations/02-who-would-pay",
+  "segments": {
+    "title": "Who would pay, by segment",
+    "note": "Grouped by hand from each persona's occupation and budget. A simulation, not evidence: the personas' budgets were written by the model.",
+    "rows": [
+      {
+        "segment": "Incubator, accelerator and university staff",
+        "sign_up": 3,
+        "undecided": 0,
+        "would_not": 0,
+        "total": 3,
+        "price": "900 TND a year per cohort; 15 TND a month per student team"
+      },
+      {
+        "segment": "Professionals with funded or high budgets",
+        "sign_up": 4,
+        "undecided": 2,
+        "would_not": 0,
+        "total": 6,
+        "price": "29 TND a month called accessible; the undecided want proof first"
+      },
+      {
+        "segment": "Self-funded freelancers, creators and engineers",
+        "sign_up": 1,
+        "undecided": 3,
+        "would_not": 0,
+        "total": 4,
+        "price": "29 TND a month called significant by three of four"
+      },
+      {
+        "segment": "Students and graduates without income",
+        "sign_up": 1,
+        "undecided": 4,
+        "would_not": 0,
+        "total": 5,
+        "price": "Even 15 TND a month per team called a significant commitment; asked for a free tier or pay-per-test"
+      },
+      {
+        "segment": "Cash-on-delivery small businesses",
+        "sign_up": 0,
+        "undecided": 1,
+        "would_not": 1,
+        "total": 2,
+        "price": "29 TND a month seen as a recurring cost that eats into margins"
+      }
+    ],
+    "takeaway": "In this crowd, the people who would pay are those paying from an organisation's budget, not individuals paying from their own pocket."
+  }
+}

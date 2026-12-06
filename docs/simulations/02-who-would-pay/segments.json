@@ -1,0 +1,12 @@
+{
+ "title": "Who would pay, by segment",
+ "note": "Grouped by hand from each persona's occupation and budget. A simulation, not evidence: the personas' budgets were written by the model.",
+ "rows": [
+  {"segment": "Incubator, accelerator and university staff", "sign_up": 3, "undecided": 0, "would_not": 0, "total": 3, "price": "900 TND a year per cohort; 15 TND a month per student team"},
+  {"segment": "Professionals with funded or high budgets", "sign_up": 4, "undecided": 2, "would_not": 0, "total": 6, "price": "29 TND a month called accessible; the undecided want proof first"},
+  {"segment": "Self-funded freelancers, creators and engineers", "sign_up": 1, "undecided": 3, "would_not": 0, "total": 4, "price": "29 TND a month called significant by three of four"},
+  {"segment": "Students and graduates without income", "sign_up": 1, "undecided": 4, "would_not": 0, "total": 5, "price": "Even 15 TND a month per team called a significant commitment; asked for a free tier or pay-per-test"},
+  {"segment": "Cash-on-delivery small businesses", "sign_up": 0, "undecided": 1, "would_not": 1, "total": 2, "price": "29 TND a month seen as a recurring cost that eats into margins"}
+ ],
+ "takeaway": "In this crowd, the people who would pay are those paying from an organisation's budget, not individuals paying from their own pocket."
+}

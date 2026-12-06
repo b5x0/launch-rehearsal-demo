@@ -1,0 +1,457 @@
+{
+  "slug": "c-left-handed-garden",
+  "title": "Left-handed gardening box",
+  "pitch": "A monthly subscription box of tools and seeds for left-handed gardeners, $39 a month. Each box contains one or two garden hand tools designed for left-handed use (pruners, trowels, weeders, knives), a few packets of seasonal seeds, and a short printed guide with planting tips. Subscribers can pause or cancel at any time. It is sold online and shipped to the subscriber's home.",
+  "crowd_description": "20 AI personas written from the pitch: home gardeners, left- and right-handed, hobbyists and people on tight budgets.",
+  "settings": {
+    "model": "google/gemini-3.1-flash-lite",
+    "agents": 20,
+    "rounds": 3,
+    "seed": "1"
+  },
+  "crowd": {
+    "agents": [
+      {
+        "id": 0,
+        "name": "Fatima Al-Sayed",
+        "stance": "would_not",
+        "quote": "I appreciate the focus on left-handed design, but as someone who maintains a meticulous garden, I prefer investing in single, high-end professional pieces rather than a recurring subscription box."
+      },
+      {
+        "id": 1,
+        "name": "Benjamin Wright",
+        "stance": "undecided",
+        "quote": "While a $39 subscription is a bold move, the convenience of home delivery for specialized left-handed gear is a major plus for those of us who struggle to find local stock."
+      },
+      {
+        "id": 2,
+        "name": "James Wilson",
+        "stance": "would_sign_up",
+        "quote": "Finally, a subscription box for us lefties! Tired of my hands cramping up after using standard right-handed pruners in my herb garden."
+      },
+      {
+        "id": 3,
+        "name": "Maria Santos",
+        "stance": "undecided",
+        "quote": "I love the concept of seasonal seeds, but I think I’d rather invest that money into a few reliable, indestructible trowels that can survive my \"forgetful gardener\" lifestyle!"
+      },
+      {
+        "id": 4,
+        "name": "Elena Volkov",
+        "stance": "would_sign_up",
+        "quote": "I would happily pay the $39 for a monthly subscription if it meant finally having access to specialized left-handed gear that aligns with my need for efficiency and quality."
+      },
+      {
+        "id": 5,
+        "name": "Ingrid Berg",
+        "stance": "undecided",
+        "quote": "Not sure. \n\nWhile I appreciate the consideration for left-handed ergonomics—as proper tool alignment is vital for reducing wrist and forearm strain—I generally prefer investing in high-quality, professional-grade forged"
+      },
+      {
+        "id": 7,
+        "name": "George Adams",
+        "stance": "would_not",
+        "quote": "At $39 a month, that cost quickly adds up to over $460 a year, which is far more than I’d ever spend on new equipment when we already have reliable gear that gets the job done right."
+      },
+      {
+        "id": 8,
+        "name": "Aiko Tanaka",
+        "stance": "would_not",
+        "quote": "As someone who treats indoor botany as a data-driven engineering project, I prefer investing in sensor-integrated hardware rather than manual tools that wouldn't fit into my existing smart-home workflow."
+      },
+      {
+        "id": 9,
+        "name": "Sofia Hernandez",
+        "stance": "undecided",
+        "quote": "Not sure. While I deeply appreciate the niche focus on ergonomic design—as I’m always hunting for high-quality, functional tools for my balcony garden—I am right-handed, so this specific subscription wouldn't be a fit"
+      },
+      {
+        "id": 10,
+        "name": "Marcus Thorne",
+        "stance": "would_not",
+        "quote": "No. I wouldn't sign up for this because it’s a solution looking for a problem that simply doesn’t align with my philosophy of long-term stewardship and frugality."
+      },
+      {
+        "id": 11,
+        "name": "David Mbeki",
+        "stance": "would_not",
+        "quote": "No. While the concept of catering to ergonomic needs is commendable, my professional practice demands tools of professional-grade precision and durability—such as my Felco or Japanese forged-steel implements—which a"
+      },
+      {
+        "id": 13,
+        "name": "Kevin Park",
+        "stance": "undecided",
+        "quote": "Not sure. While it sounds like a thoughtful concept, $39 a month is quite a bit out of my budget as a barista, especially when I usually just repurpose old coffee containers as planters to keep my costs down."
+      },
+      {
+        "id": 14,
+        "name": "Samuel Okoro",
+        "stance": "would_not",
+        "quote": "No. As an engineer, I find the $39 monthly subscription model to be an inefficient allocation of capital, especially since I prefer sourcing my tools and seeds directly from local Lagos markets where I can inspect the"
+      },
+      {
+        "id": 15,
+        "name": "Sarah Jenkins",
+        "stance": "undecided",
+        "quote": "Not sure. While the idea of specialized ergonomic tools is quite appealing given the arthritis in my hands, I would need to verify if the tools included are designed specifically for joint relief rather than just"
+      },
+      {
+        "id": 16,
+        "name": "Robert Chen",
+        "stance": "would_not",
+        "quote": "No. I find the concept of a subscription-based gardening model inherently antithetical to the principles of quality and longevity; one should invest in singular, professional-grade implements forged from high-carbon"
+      },
+      {
+        "id": 17,
+        "name": "Liam O'Connor",
+        "stance": "would_not",
+        "quote": "No. I’d be wasting my money on that, as I’ve spent twenty years on site learning how to adapt to any tool they throw at me, left-handed or not."
+      },
+      {
+        "id": 18,
+        "name": "Thomas Müller",
+        "stance": "would_not",
+        "quote": "No. While I appreciate the focus on specialized ergonomics, I am skeptical about the quality of tools included in a $39 subscription model, as professional-grade equipment that truly addresses wrist strain and material"
+      },
+      {
+        "id": 19,
+        "name": "Chloe Dubois",
+        "stance": "undecided",
+        "quote": "Not sure. While the idea of having dedicated left-handed tools sounds like a dream, $39 a month is honestly way out of my student budget—that’s nearly a week of groceries for me!"
+      },
+      {
+        "id": 20,
+        "name": "Elena Rossi",
+        "stance": "undecided",
+        "quote": "I usually prefer investing in a single, high-end, ergonomically perfect tool that lasts, but I'm open to seeing if this subscription bridges the gap for us."
+      },
+      {
+        "id": 21,
+        "name": "Alice Thompson",
+        "stance": "undecided",
+        "quote": "I'd love to hear how the quality is before committing to a subscription, though I agree with others that I often prefer just finding one perfect, durable tool."
+      }
+    ],
+    "counts": {
+      "would_sign_up": 2,
+      "would_not": 9,
+      "undecided": 9
+    },
+    "share_sign_up": 0.1
+  },
+  "objections": [
+    {
+      "quote": "At $39 a month, that cost quickly adds up to over $460 a year, which is far more than I’d ever spend on new equipment when we already have reliable gear that gets the job done right.",
+      "agent": "George Adams"
+    },
+    {
+      "quote": "As someone who treats indoor botany as a data-driven engineering project, I prefer investing in sensor-integrated hardware rather than manual tools that wouldn't fit into my existing smart-home workflow.",
+      "agent": "Aiko Tanaka"
+    },
+    {
+      "quote": "No. I’d be wasting my money on that, as I’ve spent twenty years on site learning how to adapt to any tool they throw at me, left-handed or not.",
+      "agent": "Liam O'Connor"
+    }
+  ],
+  "trust": {
+    "grade": "C",
+    "meaning": "It was weak at telling past winners from losers. Treat the result as a rough hint.",
+    "n_cases": 14,
+    "auc": 0.745,
+    "auc_ci": [
+      0.51,
+      0.956
+    ],
+    "herd_index": null,
+    "stale": false,
+    "stale_reason": null
+  },
+  "premortem": {
+    "failure_modes": [
+      {
+        "rank": 1,
+        "title": "High Customer Acquisition Cost (CAC) vs. Low Lifetime Value (LTV)",
+        "why": "The niche market size for left-handed gardeners is too small to support the high marketing spend required to find them, leading to a burn rate that exceeds subscription revenue.",
+        "cheapest_test": "Run a $500 Facebook ad campaign targeting left-handed gardening interests and measure the cost per lead."
+      },
+      {
+        "rank": 2,
+        "title": "Adaptation Bias",
+        "why": "Left-handed gardeners have spent years developing muscle memory with standard tools, making the 'solution' feel like an unnecessary learning curve rather than a benefit.",
+        "cheapest_test": "Survey 50 left-handed gardeners to ask if they feel 'handicapped' by standard garden tools."
+      },
+      {
+        "rank": 3,
+        "title": "Diminishing Utility of Specialized Tooling",
+        "why": "The customer already owns functional tools and does not perceive enough incremental value in a left-handed specific version to justify a recurring monthly expense.",
+        "cheapest_test": "Create a landing page with a 'Pre-order' button and track the conversion rate of visitors."
+      }
+    ],
+    "fix": {
+      "description": "Shift from a niche subscription for left-handers to a general high-end ergonomic tool marketplace focusing on pain-free gardening for all.",
+      "before": {
+        "agents": [
+          {
+            "id": 8,
+            "name": "Aiko Tanaka",
+            "stance": "would_not"
+          },
+          {
+            "id": 21,
+            "name": "Alice Thompson",
+            "stance": "undecided"
+          },
+          {
+            "id": 1,
+            "name": "Benjamin Wright",
+            "stance": "undecided"
+          },
+          {
+            "id": 19,
+            "name": "Chloe Dubois",
+            "stance": "undecided"
+          },
+          {
+            "id": 11,
+            "name": "David Mbeki",
+            "stance": "would_not"
+          },
+          {
+            "id": 20,
+            "name": "Elena Rossi",
+            "stance": "undecided"
+          },
+          {
+            "id": 4,
+            "name": "Elena Volkov",
+            "stance": "would_sign_up"
+          },
+          {
+            "id": 0,
+            "name": "Fatima Al-Sayed",
+            "stance": "would_not"
+          },
+          {
+            "id": 7,
+            "name": "George Adams",
+            "stance": "would_not"
+          },
+          {
+            "id": 5,
+            "name": "Ingrid Berg",
+            "stance": "undecided"
+          },
+          {
+            "id": 2,
+            "name": "James Wilson",
+            "stance": "would_sign_up"
+          },
+          {
+            "id": 13,
+            "name": "Kevin Park",
+            "stance": "undecided"
+          },
+          {
+            "id": 17,
+            "name": "Liam O'Connor",
+            "stance": "would_not"
+          },
+          {
+            "id": 10,
+            "name": "Marcus Thorne",
+            "stance": "would_not"
+          },
+          {
+            "id": 3,
+            "name": "Maria Santos",
+            "stance": "undecided"
+          },
+          {
+            "id": 16,
+            "name": "Robert Chen",
+            "stance": "would_not"
+          },
+          {
+            "id": 14,
+            "name": "Samuel Okoro",
+            "stance": "would_not"
+          },
+          {
+            "id": 15,
+            "name": "Sarah Jenkins",
+            "stance": "undecided"
+          },
+          {
+            "id": 9,
+            "name": "Sofia Hernandez",
+            "stance": "undecided"
+          },
+          {
+            "id": 18,
+            "name": "Thomas Müller",
+            "stance": "would_not"
+          }
+        ],
+        "share_sign_up": 0.1
+      },
+      "after": {
+        "agents": [
+          {
+            "id": 8,
+            "name": "Aiko Tanaka",
+            "stance": "would_not"
+          },
+          {
+            "id": 21,
+            "name": "Alice Thompson",
+            "stance": "would_sign_up"
+          },
+          {
+            "id": 1,
+            "name": "Benjamin Wright",
+            "stance": "undecided"
+          },
+          {
+            "id": 19,
+            "name": "Chloe Dubois",
+            "stance": "would_sign_up"
+          },
+          {
+            "id": 11,
+            "name": "David Mbeki",
+            "stance": "would_sign_up"
+          },
+          {
+            "id": 20,
+            "name": "Elena Rossi",
+            "stance": "would_sign_up"
+          },
+          {
+            "id": 4,
+            "name": "Elena Volkov",
+            "stance": "would_sign_up"
+          },
+          {
+            "id": 0,
+            "name": "Fatima Al-Sayed",
+            "stance": "undecided"
+          },
+          {
+            "id": 7,
+            "name": "George Adams",
+            "stance": "would_sign_up"
+          },
+          {
+            "id": 5,
+            "name": "Ingrid Berg",
+            "stance": "would_sign_up"
+          },
+          {
+            "id": 2,
+            "name": "James Wilson",
+            "stance": "would_not"
+          },
+          {
+            "id": 13,
+            "name": "Kevin Park",
+            "stance": "undecided"
+          },
+          {
+            "id": 17,
+            "name": "Liam O'Connor",
+            "stance": "would_not"
+          },
+          {
+            "id": 10,
+            "name": "Marcus Thorne",
+            "stance": "would_not"
+          },
+          {
+            "id": 3,
+            "name": "Maria Santos",
+            "stance": "would_sign_up"
+          },
+          {
+            "id": 16,
+            "name": "Robert Chen",
+            "stance": "undecided"
+          },
+          {
+            "id": 14,
+            "name": "Samuel Okoro",
+            "stance": "would_not"
+          },
+          {
+            "id": 15,
+            "name": "Sarah Jenkins",
+            "stance": "undecided"
+          },
+          {
+            "id": 9,
+            "name": "Sofia Hernandez",
+            "stance": "would_sign_up"
+          },
+          {
+            "id": 18,
+            "name": "Thomas Müller",
+            "stance": "would_sign_up"
+          }
+        ],
+        "share_sign_up": 0.5
+      },
+      "gain": 0.2988,
+      "noise_margin": 0.08,
+      "adopted": true,
+      "reason": "Would sign up: 10% before (2 of 20), 50% after (10 of 20). The decision uses the gain on the calibrated scale: +0.30, above the noise margin 0.08, so the fix was adopted."
+    },
+    "tried": [
+      {
+        "round": 1,
+        "label": "Ergonomic Garden Tool Marketplace",
+        "what_changed": "Shift from a niche subscription for left-handers to a general high-end ergonomic tool marketplace focusing on pain-free gardening for all.",
+        "would_sign_up": 10,
+        "total": 20,
+        "share_sign_up": 0.5,
+        "gain": 0.2988,
+        "adopted": true,
+        "error": null
+      },
+      {
+        "round": 1,
+        "label": "Annual 'Master Gardener' Seasonal Kit",
+        "what_changed": "Transition from a recurring monthly subscription to a high-value, singular annual seasonal kit model to reduce inventory risk and increase customer commitment.",
+        "would_sign_up": 3,
+        "total": 20,
+        "share_sign_up": 0.15,
+        "gain": 0.0603,
+        "adopted": false,
+        "error": null
+      },
+      {
+        "round": 2,
+        "label": "Professional Ergonomic Certification Platform",
+        "what_changed": "Pivot from a retailer to a niche certification and professional-grade subscription service for physical therapists and occupational health clinics.",
+        "would_sign_up": 1,
+        "total": 20,
+        "share_sign_up": 0.05,
+        "gain": -0.3855,
+        "adopted": false,
+        "error": null
+      },
+      {
+        "round": 2,
+        "label": "Industrial Strength 'Heavy-Ergo' Modular Tooling",
+        "what_changed": "Shift from lightweight materials to modular, heavy-duty metal alloys that emphasize durability while maintaining ergonomic geometry.",
+        "would_sign_up": 6,
+        "total": 20,
+        "share_sign_up": 0.3,
+        "gain": -0.1154,
+        "adopted": false,
+        "error": null
+      }
+    ]
+  },
+  "data_flow_note": "When a run is made, the pitch and a crowd roster written from it are sent to Google Vertex AI (the AI model) and to Zep Cloud (a memory database the simulation builds from the text). Opening a saved run on this page sends nothing.",
+  "generated_at": "2026-12-06T02:46:02Z",
+  "source_folder": "docs/simulations/03-left-handed-garden"
+}

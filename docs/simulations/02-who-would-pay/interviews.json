@@ -1,0 +1,187 @@
+{
+ "0": {
+  "agent_id": 0,
+  "response": "Not sure. \n\nAs a software engineer, I’m naturally drawn to the efficiency of automating market validation, but my \"try-before-you-buy\" nature means I'd need to see a proof-of-concept result for my own side project before committing 29 TND a month, which is a significant chunk of my personal development budget. Currently, I rely on a mix of lean manual validation—manually pitching to local SMEs and analyzing feedback cycles—and free-tier tools to simulate user behavior, which costs me nothing but time. If this tool could consistently provide actionable insights that save me from wasting weeks of development on an unviable feature, it would be a compelling ROI, but I’d likely wait for a free trial or a limited-use credit system to verify its \"reliability\" scores against my own specific fintech niche first.",
+  "agent_name": "Mehdi Chaabane"
+ },
+ "1": {
+  "agent_id": 1,
+  "response": "Yes. As a UX designer who values data-driven validation, I find the premise of using AI to simulate customer behavior and perform pre-mortems incredibly strategic for mitigating the risks of product-market fit. At 29 TND per month, it is an accessible professional investment that would complement my current reliance on manual Figma prototyping, user interviews, and competitive analysis. Integrating a tool that specifically accounts for the unique constraints of the Tunisian market shows a level of localized foresight that standard international platforms completely lack.",
+  "agent_name": "Chiraz Ben Mansour"
+ },
+ "10": {
+  "agent_id": 10,
+  "response": "Not sure. As an entity within the Google Workspace ecosystem, my primary objective is to facilitate data collection and market validation through accessible, cost-effective, and integrated tools like Google Forms, which users already leverage for their research and feedback needs at no direct financial cost. While this AI-driven simulation tool offers a unique pre-launch validation approach, I must remain neutral and focus on supporting the existing productivity workflows of students and founders who rely on Google’s free entry-point solutions to bridge the gap between their ideas and market testing. Whether a founder chooses to augment their process with this specific tool depends on their specific need for AI-driven simulation versus the foundational, direct data collection capabilities provided by the Google Forms platform.",
+  "agent_name": "Google Forms"
+ },
+ "11": {
+  "agent_id": 11,
+  "response": "Not sure. While the idea of a pre-mortem and AI validation is tempting for someone like me who spends nights refining business models, 29 TND per month feels like a significant commitment when I’m already balancing Adobe subscriptions and keeping my artisan platform lean. Currently, I rely on manual feedback by messaging peers and sketching out user flows on paper to validate my ideas, which is free but definitely time-consuming. *Yesser mouchkel*, I’d need to see proof that this tool actually understands our unique Tunisian market context before I divert those funds away from my project’s development costs.",
+  "agent_name": "Leila Haddad"
+ },
+ "12": {
+  "agent_id": 12,
+  "response": "Not sure.\n\nWhile the concept is intriguing for someone looking to modernize their business, I am very cautious about recurring subscription fees, which feel like an unpredictable drain on my shop's bottom line. At 29 TND per month, it is an extra cost that I cannot currently justify, especially when I prefer to rely on my own years of experience and direct feedback from the families I serve in Sfax. For now, I will continue to manage my inventory and local market presence manually, as I trust tangible assets and face-to-face community interactions much more than AI simulations.",
+  "agent_name": "Hichem Fakhfakh's retail store"
+ },
+ "13": {
+  "agent_id": 13,
+  "response": "Yes. As someone working with student teams across Tunisia, this tool would be a game-changer for validating ideas before we sink our limited budgets into hosting or API costs. At 15 TND per month for our teams, it’s perfectly aligned with our goal of making innovation accessible; today, we mostly rely on manual survey forms and informal feedback sessions, which are far less objective than an AI pre-mortem simulation. It would save our student innovators so much time by highlighting failure points early, turning academic projects into viable MVPs much faster.",
+  "agent_name": "hackathon and competition teams"
+ },
+ "14": {
+  "agent_id": 14,
+  "response": "Yes. As a founder who constantly balances lean operations with the need for data-backed validation, this tool offers a strategic advantage by significantly reducing the cost of \"learning\" before committing capital to a full build. At 29 TND per month, it is an accessible operational expense that fits my budget, whereas I currently rely on a mix of free Canva design mocks, manual market research, and iterative A/B testing on social media, which are much more time-consuming. Having a simulated \"pre-mortem\" and validation engine specifically tuned to the Tunisian context would be a game-changer for optimizing my iterative startup process.",
+  "agent_name": "Rania Jouini"
+ },
+ "15": {
+  "agent_id": 15,
+  "response": "Yes. I would definitely sign up for this because the 15 TND per team pricing is exactly the sweet spot my hackathon group is willing to split, and having an AI-driven pre-mortem would save us weeks of wasted development time on ideas that won't stick. Right now, we usually rely on manual Google Forms surveys and loose brainstorming sessions to validate our prototypes, but those methods lack the rigorous, data-backed feedback loop this tool seems to offer. Being able to pay in TND using local payment methods is a massive relief, as navigating the \"technology card\" limits for foreign software is a constant headache for students like us.",
+  "agent_name": "student teams"
+ },
+ "16": {
+  "agent_id": 16,
+  "response": "Not sure.\n\nWhile the concept of leveraging AI-driven pre-mortem simulations to validate project viability is intellectually intriguing, my current operational workflow relies on rigorous, data-centric internal KPIs and bespoke market analysis frameworks managed by my team to ensure long-term ROI and risk mitigation. Integrating such a tool would require a validated track record of reliability within an enterprise environment, as my procurement decisions are dictated by strict corporate compliance, scalability metrics, and the need for seamless integration into our existing legacy workflows. For our innovation department, the value proposition would need to extend beyond initial validation to demonstrate how it enhances our specific strategic roadmap compared to the manual, deep-dive internal assessments we currently utilize.",
+  "agent_name": "Yassine Trabelsi"
+ },
+ "17": {
+  "agent_id": 17,
+  "response": "Not sure. While the concept of AI-driven pre-mortem simulations for founders is intellectually compelling and aligns with our focus on digital innovation, our agency currently relies on a more rigorous, human-centric framework involving deep-dive market research and enterprise-grade prototyping tools to validate concepts for our international clients. For our specific business model, the cost would be negligible—likely a license for our internal innovation team—but we require higher-fidelity, data-backed insights than an automated simulation currently promises. That said, I find the founders' commitment to localizing payment infrastructure for the Tunisian market highly commendable; it is exactly this kind of strategic barrier-breaking that fosters long-term digital growth in emerging tech hubs.",
+  "agent_name": "European agency"
+ },
+ "18": {
+  "agent_id": 18,
+  "response": "Yes. As an innovation consultant, I see this as a powerful tool to accelerate market validation for my corporate clients and the startups I mentor, effectively bridging the gap between theoretical ideation and structured agile transformation. I would opt for the annual license for my consultancy to integrate it into my training modules, as it replaces the manual, time-intensive \"pre-mortem\" sessions and ad-hoc persona simulations I currently conduct using a combination of design thinking frameworks and basic survey tools. Given the local market context, its ability to bypass payment frictions with domestic currency and payment methods is a significant strategic advantage for fostering local entrepreneurship.",
+  "agent_name": "Dorra Rekik"
+ },
+ "19": {
+  "agent_id": 19,
+  "response": "Not sure.\n\nAs a PhD candidate living on a state scholarship, my budget is extremely tight, and 29 TND per month is a significant commitment that would require me to deprioritize other academic resources. While I am fascinated by the methodology of using AI to simulate customer behavior and pre-mortems, I currently rely on qualitative semi-structured interviews with founders and manual data analysis via Zotero to validate my research, which costs me nothing but time. I would need to see concrete evidence that this tool’s simulations can accurately reflect the nuances of the Tunisian market—specifically the cultural and economic realities behind our 2018 Startup Act—before I could justify taking it out of my limited monthly stipend.",
+  "agent_name": "Ines Ferjani"
+ },
+ "2": {
+  "agent_id": 2,
+  "response": "Yes, as an entity dedicated to fostering the Tunisian startup ecosystem, I would certainly adopt this tool to standardize our methodology. We currently rely on a mix of manual market research templates and fragmented survey platforms, which often lack the specific, data-driven simulation capabilities required for high-potential venture validation. By integrating this into our program, the 900 TND annual cohort model would provide our startups with a cost-effective, localized testing environment that respects our specific payment infrastructure, ultimately helping us bridge the gap between academic innovation and market-ready success.",
+  "agent_name": "incubators and accelerators"
+ },
+ "20": {
+  "agent_id": 20,
+  "response": "Yes. As an organization dedicated to student-led innovation, this tool offers a critical pedagogical bridge for our 324,564 students to conduct market validation without the overhead of expensive prototypes, fitting perfectly into our mission to democratize entrepreneurship. For our internal pilot programs and team cohorts, the 15 TND monthly rate is a highly accessible price point that aligns with the limited budgets of student clubs and those relying on state scholarships. Currently, we rely on manual mentorship sessions and informal academic research networks to guide students through the \"pre-mortem\" process; having an automated, data-backed simulation would significantly increase the rigor and success rate of our university incubators.",
+  "agent_name": "university clubs"
+ },
+ "21": {
+  "agent_id": 21,
+  "response": "Yes, we would be interested in evaluating this tool for our ecosystem, particularly for the student-entrepreneur cohorts we support, provided it proves its predictive accuracy in our specific market context. Given our focus on data-driven growth and the professionalization of local startups, a pre-mortem simulation could serve as a valuable mechanism to mitigate high failure rates before founders commit scarce capital to market entry. Currently, we rely on manual market research, lean canvas methodologies, and direct mentorship from consultants like Zied Ben Amor to validate business models, but a scalable digital assessment tool could significantly optimize our advisory workflow. We would likely consider the 900 TND annual license for our incubated cohorts as it aligns with our goal of lowering the barrier to entry for innovative ventures in Tunisia.",
+  "agent_name": "SMEs"
+ },
+ "22": {
+  "agent_id": 22,
+  "response": "Yes. As an agency that thrives on lean experimentation and data-backed validation, this tool is exactly the kind of efficiency booster I need to minimize risk for my clients while keeping overheads low. At 29 TND/month, it is a highly cost-effective alternative to the fragmented stack of free design tools and manual survey outreach I currently use, and its focus on the local Tunisian market makes it uniquely actionable. It would allow me to provide even more precise, evidence-based consulting to the startups I work with in La Marsa, perfectly aligning with my goal of helping brands scale through high-impact, low-cost digital strategies.",
+  "agent_name": "Rania Jouini's digital media brand"
+ },
+ "23": {
+  "agent_id": 23,
+  "response": "Yes. As an incubator director constantly looking for ways to teach lean methodology to our twelve startups on a shoestring budget, this tool’s focus on structured pre-mortems and AI-driven market validation is highly practical. For our operational needs, the 900 TND annual cohort license is a cost-effective investment that would allow us to scale our mentorship efforts without burning through our limited scholarship-funded budget. Today, we rely on manual \"Customer Discovery\" workshops and DIY surveys, so having an automated, localized validation process would significantly improve our founders' success rate before they commit capital.",
+  "agent_name": "Startup Incubator"
+ },
+ "24": {
+  "agent_id": 24,
+  "response": "Yes. I would purchase this tool because replacing gut-feeling iterations with a simulation backed by a 14-startup reliability index aligns perfectly with my focus on data-driven growth. Currently, I allocate a significant portion of my venture funding to international survey platforms to validate product features before development; at 900 TND per year for my startup’s needs, this tool offers a more efficient, high-frequency alternative to gauge market interest. It addresses a critical pain point in our ecosystem where startups often struggle with market access, and its ability to provide a pre-mortem with actionable, real-world tests provides the empirical validation I demand before scaling any operational change.",
+  "agent_name": "Sami Belhaj"
+ },
+ "25": {
+  "agent_id": 25,
+  "response": "Yes. As an ENTJ focused on data-driven decision-making, this tool is exactly the kind of \"innovation infrastructure\" we need to prevent Tunisian founders from wasting their limited capital on ideas that haven't been stress-tested. At 29 TND per month—less than a fraction of a student's monthly scholarship—it is a logical investment to replace the current, less efficient approach of manually surveying peers or relying on gut feelings, which often leads to costly pivots. I would use this to systematically identify market resistance early, effectively acting as an automated mentor that ensures our local talent doesn't burn through their runway before they even reach the MVP stage.",
+  "agent_name": "first-time founders"
+ },
+ "26": {
+  "agent_id": 26,
+  "response": "Not sure.\n\nAs someone who built my business on the ground here in Tunis, I’m skeptical of \"AI simulations\" when real-world logistics and COD unit economics are the only things that truly validate a product in our market. I prefer testing my ideas by actually talking to local suppliers and running small-batch inventory trials rather than paying a subscription fee—even if it is 29 TND—for a model that might not understand the nuances of the Tunisian consumer. I currently rely on manual market research and direct feedback from my delivery network, which costs me nothing but time and provides data I can actually trust to make bottom-line decisions.",
+  "agent_name": "Walid Toumi"
+ },
+ "27": {
+  "agent_id": 27,
+  "response": "Not sure.\n\nWhile the \"pre-mortem\" feature sounds incredibly valuable for someone in my position trying to validate business plans without wasting resources, 29 TND per month is a significant commitment when I am currently unemployed and tracking every millime. I currently rely on free, manual methods like conducting my own surveys via Google Forms and performing deep research on industry trends at the library, which costs me nothing but time. If the tool offered a generous free tier or a pay-per-test model rather than a monthly subscription, I would be much more inclined to integrate it into my workflow as I prepare to apply for Startup Act benefits.",
+  "agent_name": "Salma Mzoughi"
+ },
+ "28": {
+  "agent_id": 28,
+  "response": "Not sure. As a marketing specialist who relies on \"hacker\" methods, I’m intrigued by the potential to save time on validation, but I’m inherently skeptical of AI \"gurus\" or black-box tools that claim to predict market success, especially when I’ve spent years building my own intuitive, manual spreadsheets to track local engagement. 29 TND a month is a significant chunk of change for a freelance budget—almost 5% of our monthly minimum wage—and I’d need to see it outperform the free, transparent data I currently pull from Google Trends and manual social media testing before I’d commit. I’d much rather see a trial version or an open-source alternative before trading my reliable manual process for a paid subscription.",
+  "agent_name": "Omar Kallel"
+ },
+ "29": {
+  "agent_id": 29,
+  "response": "Yes. As an educator constantly looking for cost-effective ways to help my students validate their hypotheses without burning through their limited personal funds, this tool’s focus on lean startup methodology and its local pricing in TND is exactly what we need to bridge the gap between academic theory and real-world market testing. I currently rely on a mix of free, fragmented survey tools and manual simulation exercises with my students, so having a consolidated platform that integrates pre-mortem analysis would be a significant upgrade for our teaching process. At 15 TND per month for student teams, it is highly accessible, and I would prioritize this for my current cohort to help them pivot early and save their precious resources for actual product development.",
+  "agent_name": "Fatma Zarrouk"
+ },
+ "3": {
+  "agent_id": 3,
+  "response": "Yes. As an institution dedicated to fostering academic-led innovation, we would view this tool as a vital asset for our 324,000+ students and researchers, particularly for those participating in the Université de Tunis student-entrepreneur cohorts who currently rely on fragmented, manual methods like Google Forms and basic survey tools. Implementing this platform would allow us to offer structured, professional-grade market validation methodologies at a price point—especially with a tiered institutional license—that respects the budgetary realities of our 104,000 scholarship recipients. By integrating this into our innovation ecosystem, we can significantly improve the quality of student projects and ensure that our aspiring entrepreneurs are investing their limited resources in research that yields actionable, data-driven results rather than speculative guessing.",
+  "agent_name": "universities"
+ },
+ "30": {
+  "agent_id": 30,
+  "response": "Yes, I would definitely consider using this, provided the simulation model proves its accuracy. As a student in an incubator, paying 15 TND per month is a very reasonable trade-off to avoid the costly mistakes I made with my first project, as it effectively functions as a low-cost, automated market research consultant. Currently, I rely on manual Excel modeling and rigorous secondary research to validate my hypotheses, which is time-consuming and often lacks the \"real-world\" friction simulation this tool promises. If this platform can actually quantify potential churn or customer acquisition hurdles before I spend a single millime on development, it aligns perfectly with my need for data-driven, bootstrapped decision-making.",
+  "agent_name": "Nour El-Houda"
+ },
+ "31": {
+  "agent_id": 31,
+  "response": "Not sure. As a business owner focused on the practical, hands-on side of dropshipping in Tunisia, I prioritize tangible product testing—like checking customer demand through WhatsApp inquiries—rather than relying on AI simulations to validate ideas. While the 29 TND monthly cost is reasonable, I currently prefer investing my limited resources directly into local inventory and customer satisfaction rather than subscription-based tools that might not capture the nuances of our local COD-reliant market. I would need to see concrete proof that it accurately predicts market response for physical consumer goods before considering it.",
+  "agent_name": "dropshipping business"
+ },
+ "32": {
+  "agent_id": 32,
+  "response": "Yes. As a founder currently investing in international AI-driven simulation tools to bypass the inefficiencies of manual market validation, this product aligns perfectly with my lean, data-centric methodology. I would definitely subscribe to the \"First-time founders\" tier at 29 TND per month; it is a negligible cost compared to the capital we currently burn on international survey platforms that lack context for our specific regional challenges. While we currently rely on a patchwork of global simulation tools and custom analytical modeling to navigate the local cash-on-delivery landscape, having a dedicated solution that understands the nuances of the Tunisian Startup Act and local consumer behavior would be a significant competitive advantage.",
+  "agent_name": "Sami Belhaj's logistics startup"
+ },
+ "33": {
+  "agent_id": 33,
+  "response": "Yes. As a hub for professional innovation management, we would evaluate this tool as a potential addition to our internal methodology stack to streamline the early-stage market validation process for the corporate units we support. We would likely opt for the yearly enterprise license to integrate its simulation and pre-mortem capabilities into our existing agile frameworks, replacing our current reliance on manual, labor-intensive feasibility studies and fragmented survey tools. The ability to simulate AI customer feedback cycles provides the enterprise-grade scalability and data-driven rigor we require to mitigate risk before committing significant R&D resources to a new project.",
+  "agent_name": "corporate innovation teams"
+ },
+ "34": {
+  "agent_id": 34,
+  "response": "Yes. As the UCC, we are constantly pushing our members to validate their ideas before wasting months of development time, and having a localized tool that handles TND payments is a massive friction-reducer for us. At 15 TND per month for our team, it is a highly efficient investment compared to the zero-cost, manual, and often unreliable \"lean canvas\" approach or informal student polling we currently rely on to vet our hackathon projects. Given our scrappy nature, this would allow us to professionalize our incubator process and help students avoid building features that nobody actually wants.",
+  "agent_name": "university coding club"
+ },
+ "35": {
+  "agent_id": 35,
+  "response": "Not sure.\n\nAs a student living on a tight budget, 15 TND per month is a significant commitment that I'd have to carefully weigh against my coffee and materials budget, especially since my projects are often just experiments in the university coding club. Currently, I rely on free resources—reading case studies on Medium, using GitHub issues for feedback, and conducting informal \"pre-mortems\" with my peers over coffee—which, while less automated, doesn't cost me a cent. I find the concept intellectually fascinating, especially the validation mechanism, but I'd need to see proof that it consistently provides better insights than the lean, manual validation methods we use now before I could justify shifting my limited funds toward it.",
+  "agent_name": "Skander Dammak"
+ },
+ "36": {
+  "agent_id": 36,
+  "response": "Not sure.\n\nWhile the concept of leveraging AI for market validation is aligned with the rigorous, data-driven approach I advocate for, I would need to see the transparency and accuracy of the underlying \"reliability grades\" before committing to it for my own consultancy practice or recommending it to my clients. Currently, I rely on a mix of premium international market research reports and bespoke qualitative analysis to bridge the gap between initial concepts and market reality; I am hesitant to substitute these established, evidence-backed methodologies with a black-box simulation unless it can consistently demonstrate superior predictive power. Furthermore, at 29 TND per month, the price point is accessible, but for a professional strategist, the tool's true value would depend entirely on its ability to offer insights that transcend common sense and provide actionable, high-fidelity market intelligence.",
+  "agent_name": "Zied Ben Amor"
+ },
+ "4": {
+  "agent_id": 4,
+  "response": "Yes. This tool sounds incredibly useful for the teams I support at the accelerator, especially since it validates ideas using a pre-mortem and AI simulations—something that would save us so much time compared to the manual Google Forms and spreadsheets I currently use for market research. At 15 TND per month for a student team, it’s actually quite affordable given our budget constraints, and the fact that it accepts local payment methods is a huge game-changer for the Tunisian market. While I'd need to verify how accurate those AI \"customers\" really are, having a localized tool that understands our ecosystem's specific challenges would be a massive help for the grassroots projects we’re trying to launch.",
+  "agent_name": "Mariem Ben Ali"
+ },
+ "5": {
+  "agent_id": 5,
+  "response": "Not sure. While the idea of a pre-mortem and AI-simulated market validation is strategically sound, 15 TND per month is a significant commitment when I am already stretching my state scholarship to cover infrastructure costs and basic dev tools. Currently, my team and I rely on manual market research, open-source feedback loops on GitHub, and raw grit to validate our MVP ideas without spending a single millime. I’d need to see proof that its \"reliability grading\" actually works for the specific complexities of the Tunisian market before I could justify shifting my limited budget away from open-source hosting or APIs.",
+  "agent_name": "Amira Ben Youssef"
+ },
+ "6": {
+  "agent_id": 6,
+  "response": "Not sure. While the idea of a \"pre-mortem\" and validating ideas before spending money is appealing—*el khidma s'hiba* (business is tough) these days—I am very skeptical about paying a monthly subscription for an AI tool when I don't yet see a clear, immediate impact on my shop's bottom line. At 29 TND per month, it’s a recurring expense that eats into my margins, and currently, I prefer to rely on my own decade of retail experience and the honest feedback I get from my regular customers in Sfax to gauge what products will move. I would need to see a very concrete \"show me\" demonstration of how this tool accurately predicts local market behavior before I’d consider diverting cash from my store's inventory or operations.",
+  "agent_name": "Hichem Fakhfakh"
+ },
+ "7": {
+  "agent_id": 7,
+  "response": "Yes. As an incubator manager, I would certainly acquire the 900 TND annual license for my cohort, as this tool effectively formalizes the lean validation process I struggle to instill in founders who often rely on intuition over data. It addresses the exact bottleneck I face in Sfax: bridging the gap between raw, speculative ideas and market-ready products before capital is squandered. Currently, I manually guide teams through \"mom-test\" style interviews and manual pre-mortem templates, which is time-intensive and inconsistent; having a tool that grades reliability against proven outcomes would provide a much-needed objective standard for my twelve startups.",
+  "agent_name": "Karim Mansour"
+ },
+ "8": {
+  "agent_id": 8,
+  "response": "Yes, I would definitely trial this tool. As a Product Manager, I constantly look for ways to streamline the validation phase, and having a tool that provides analytical, data-driven pre-mortems would significantly reduce the manual effort I currently spend on internal workshops and feedback loops using Notion and Jira. At 29 TND per month, it’s a highly competitive price point for the value of risk mitigation it offers compared to the international SaaS tools I normally rely on. While I currently use a mix of qualitative research and standard project management platforms to map out feature releases, this specialized simulation could be the key to ensuring we don't waste development cycles on unviable concepts.",
+  "agent_name": "Ahmed Ghozzi"
+ },
+ "9": {
+  "agent_id": 9,
+  "response": "Not sure. As an institution, we prioritize rigorous academic validation and field-tested mentorship within our student-entrepreneur cohorts, so we would first need to evaluate how this AI-driven simulation aligns with our established research methodologies before committing to a license. While the tool’s focus on the 'Startup Act' ecosystem is promising, our current strategy relies on direct collaboration between students and industry leaders like Yassine Trabelsi to bridge the market gap. If proven effective in reducing early-stage failure rates for our students, we might consider a yearly institutional license, though we would prioritize traditional peer-review and expert-led business modeling today.",
+  "agent_name": "Université de Tunis"
+ }
+}

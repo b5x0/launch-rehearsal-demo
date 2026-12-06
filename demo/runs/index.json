@@ -4,6 +4,16 @@
       "slug": "a-our-idea",
       "title": "Our own idea",
       "one_line": "A tool to rehearse a launch: would founders, student teams and incubators sign up?"
+    },
+    {
+      "slug": "b-who-would-pay",
+      "title": "Who would pay, and at what price?",
+      "one_line": "The same tool with draft Tunisian prices: which segment would actually pay?"
+    },
+    {
+      "slug": "c-left-handed-garden",
+      "title": "Left-handed gardening box",
+      "one_line": "A $39 monthly box of tools and seeds for left-handed gardeners: who would subscribe?"
     }
   ]
 }

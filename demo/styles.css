@@ -47,3 +47,9 @@ blockquote footer{color:var(--muted);font-size:.9rem}
 @media(min-width:34rem){.compare{grid-template-columns:1fr 1fr}}
 .back{display:inline-block;padding:.5rem 0}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+.tried{padding-left:0;list-style:none}.tried li{margin:.5rem 0}
+.pitch{white-space:pre-line}
+.pitch-more summary{cursor:pointer;font-weight:600;margin:.5rem 0}
+.seg{width:100%;border-collapse:collapse;font-size:.92rem}.seg th,.seg td{text-align:left;vertical-align:top;padding:.45rem .35rem;border-bottom:1px solid #d5dbe1}
+.seg td:nth-child(2){white-space:nowrap;font-weight:700}.strong{font-weight:700}
+.seg th,.seg td{overflow-wrap:normal;word-break:normal;hyphens:manual}.seg th[scope=row]{width:40%}

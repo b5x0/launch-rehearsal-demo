@@ -1,0 +1,241 @@
+{
+ "adoption_score": 0.1,
+ "purchase_intent": 0.1,
+ "top_objections": [
+  "At $39 a month, that cost quickly adds up to over $460 a year, which is far more than I’d ever spend on new equipment when we already have reliable gear that gets the job done right.",
+  "As someone who treats indoor botany as a data-driven engineering project, I prefer investing in sensor-integrated hardware rather than manual tools that wouldn't fit into my existing smart-home workflow.",
+  "No. I’d be wasting my money on that, as I’ve spent twenty years on site learning how to adapt to any tool they throw at me, left-handed or not."
+ ],
+ "top_motivations": [
+  "Relief from physical pain and wrist strain",
+  "Lack of local availability for left-handed gear",
+  "Ergonomic health and injury prevention"
+ ],
+ "herd_index": 0.0,
+ "n_actions": 28,
+ "rationale": "The product faces a fundamental conflict between the subscription model and the target audience's preference for high-quality, permanent tools. While there is a genuine market for ergonomic relief, the $39 monthly cost is likely to cause high churn once a user has acquired a basic set of tools, making the subscription model unsustainable for long-term retention.",
+ "details": {
+  "score_definition": "share of roster agents whose interview stance is would_sign_up",
+  "herd_measurable": false,
+  "engagement_actions": 8,
+  "counts": {
+   "would_sign_up": 2,
+   "would_not": 9,
+   "undecided": 9,
+   "total": 20,
+   "share_sign_up": 0.1
+  },
+  "per_agent": [
+   {
+    "agent_id": 0,
+    "name": "Fatima Al-Sayed",
+    "stance": "would_not",
+    "quote": "I appreciate the focus on left-handed design, but as someone who maintains a meticulous garden, I prefer investing in single, high-end professional pieces rather than a recurring subscription box.",
+    "quote_source": "action",
+    "method": "llm"
+   },
+   {
+    "agent_id": 1,
+    "name": "Benjamin Wright",
+    "stance": "undecided",
+    "quote": "While a $39 subscription is a bold move, the convenience of home delivery for specialized left-handed gear is a major plus for those of us who struggle to find local stock.",
+    "quote_source": "action",
+    "method": "llm"
+   },
+   {
+    "agent_id": 2,
+    "name": "James Wilson",
+    "stance": "would_sign_up",
+    "quote": "Finally, a subscription box for us lefties! Tired of my hands cramping up after using standard right-handed pruners in my herb garden.",
+    "quote_source": "action",
+    "method": "llm"
+   },
+   {
+    "agent_id": 3,
+    "name": "Maria Santos",
+    "stance": "undecided",
+    "quote": "I love the concept of seasonal seeds, but I think I’d rather invest that money into a few reliable, indestructible trowels that can survive my \"forgetful gardener\" lifestyle!",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 4,
+    "name": "Elena Volkov",
+    "stance": "would_sign_up",
+    "quote": "I would happily pay the $39 for a monthly subscription if it meant finally having access to specialized left-handed gear that aligns with my need for efficiency and quality.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 5,
+    "name": "Ingrid Berg",
+    "stance": "undecided",
+    "quote": "Not sure. \n\nWhile I appreciate the consideration for left-handed ergonomics—as proper tool alignment is vital for reducing wrist and forearm strain—I generally prefer investing in high-quality, professional-grade forged",
+    "quote_source": "interview",
+    "method": "fallback"
+   },
+   {
+    "agent_id": 7,
+    "name": "George Adams",
+    "stance": "would_not",
+    "quote": "At $39 a month, that cost quickly adds up to over $460 a year, which is far more than I’d ever spend on new equipment when we already have reliable gear that gets the job done right.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 8,
+    "name": "Aiko Tanaka",
+    "stance": "would_not",
+    "quote": "As someone who treats indoor botany as a data-driven engineering project, I prefer investing in sensor-integrated hardware rather than manual tools that wouldn't fit into my existing smart-home workflow.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 9,
+    "name": "Sofia Hernandez",
+    "stance": "undecided",
+    "quote": "Not sure. While I deeply appreciate the niche focus on ergonomic design—as I’m always hunting for high-quality, functional tools for my balcony garden—I am right-handed, so this specific subscription wouldn't be a fit",
+    "quote_source": "interview",
+    "method": "fallback"
+   },
+   {
+    "agent_id": 10,
+    "name": "Marcus Thorne",
+    "stance": "would_not",
+    "quote": "No. I wouldn't sign up for this because it’s a solution looking for a problem that simply doesn’t align with my philosophy of long-term stewardship and frugality.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 11,
+    "name": "David Mbeki",
+    "stance": "would_not",
+    "quote": "No. While the concept of catering to ergonomic needs is commendable, my professional practice demands tools of professional-grade precision and durability—such as my Felco or Japanese forged-steel implements—which a",
+    "quote_source": "interview",
+    "method": "fallback"
+   },
+   {
+    "agent_id": 13,
+    "name": "Kevin Park",
+    "stance": "undecided",
+    "quote": "Not sure. While it sounds like a thoughtful concept, $39 a month is quite a bit out of my budget as a barista, especially when I usually just repurpose old coffee containers as planters to keep my costs down.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 14,
+    "name": "Samuel Okoro",
+    "stance": "would_not",
+    "quote": "No. As an engineer, I find the $39 monthly subscription model to be an inefficient allocation of capital, especially since I prefer sourcing my tools and seeds directly from local Lagos markets where I can inspect the",
+    "quote_source": "interview",
+    "method": "fallback"
+   },
+   {
+    "agent_id": 15,
+    "name": "Sarah Jenkins",
+    "stance": "undecided",
+    "quote": "Not sure. While the idea of specialized ergonomic tools is quite appealing given the arthritis in my hands, I would need to verify if the tools included are designed specifically for joint relief rather than just",
+    "quote_source": "interview",
+    "method": "fallback"
+   },
+   {
+    "agent_id": 16,
+    "name": "Robert Chen",
+    "stance": "would_not",
+    "quote": "No. I find the concept of a subscription-based gardening model inherently antithetical to the principles of quality and longevity; one should invest in singular, professional-grade implements forged from high-carbon",
+    "quote_source": "interview",
+    "method": "fallback"
+   },
+   {
+    "agent_id": 17,
+    "name": "Liam O'Connor",
+    "stance": "would_not",
+    "quote": "No. I’d be wasting my money on that, as I’ve spent twenty years on site learning how to adapt to any tool they throw at me, left-handed or not.",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 18,
+    "name": "Thomas Müller",
+    "stance": "would_not",
+    "quote": "No. While I appreciate the focus on specialized ergonomics, I am skeptical about the quality of tools included in a $39 subscription model, as professional-grade equipment that truly addresses wrist strain and material",
+    "quote_source": "interview",
+    "method": "fallback"
+   },
+   {
+    "agent_id": 19,
+    "name": "Chloe Dubois",
+    "stance": "undecided",
+    "quote": "Not sure. While the idea of having dedicated left-handed tools sounds like a dream, $39 a month is honestly way out of my student budget—that’s nearly a week of groceries for me!",
+    "quote_source": "interview",
+    "method": "llm"
+   },
+   {
+    "agent_id": 20,
+    "name": "Elena Rossi",
+    "stance": "undecided",
+    "quote": "I usually prefer investing in a single, high-end, ergonomically perfect tool that lasts, but I'm open to seeing if this subscription bridges the gap for us.",
+    "quote_source": "action",
+    "method": "llm"
+   },
+   {
+    "agent_id": 21,
+    "name": "Alice Thompson",
+    "stance": "undecided",
+    "quote": "I'd love to hear how the quality is before committing to a subscription, though I agree with others that I often prefer just finding one perfect, durable tool.",
+    "quote_source": "action",
+    "method": "llm"
+   }
+  ],
+  "excluded_agents": [
+   {
+    "agent_id": 6,
+    "name": "community garden project",
+    "stance": "undecided",
+    "quote": "This subscription could be a game-changer for accessibility, though the monthly cost is quite high for a student budget.",
+    "quote_source": "action",
+    "method": "llm"
+   },
+   {
+    "agent_id": 12,
+    "name": "George Adams's spouse",
+    "stance": "would_not",
+    "quote": "No. As a right-handed gardener who has spent over thirty years carefully maintaining our specialized equipment alongside George, this service simply doesn't fit our needs.",
+    "quote_source": "interview",
+    "method": "llm"
+   }
+  ],
+  "objections": [
+   {
+    "quote": "At $39 a month, that cost quickly adds up to over $460 a year, which is far more than I’d ever spend on new equipment when we already have reliable gear that gets the job done right.",
+    "agent": "George Adams",
+    "agent_id": 7
+   },
+   {
+    "quote": "As someone who treats indoor botany as a data-driven engineering project, I prefer investing in sensor-integrated hardware rather than manual tools that wouldn't fit into my existing smart-home workflow.",
+    "agent": "Aiko Tanaka",
+    "agent_id": 8
+   },
+   {
+    "quote": "No. I’d be wasting my money on that, as I’ve spent twenty years on site learning how to adapt to any tool they throw at me, left-handed or not.",
+    "agent": "Liam O'Connor",
+    "agent_id": 17
+   }
+  ],
+  "analyst_score": 0.35,
+  "analyst_purchase_intent": 0.25,
+  "analyst_objections": [
+   "Subscription model is inferior to purchasing high-end, individual tools",
+   "High price point relative to perceived value of recurring items",
+   "Deep-seated habit of using right-handed tools",
+   "Budget constraints for non-essential hobby equipment",
+   "Preference for local sourcing over curated boxes"
+  ],
+  "analyst_motivations": [
+   "Relief from physical pain and wrist strain",
+   "Lack of local availability for left-handed gear",
+   "Ergonomic health and injury prevention"
+  ],
+  "analyst_rationale": "The product faces a fundamental conflict between the subscription model and the target audience's preference for high-quality, permanent tools. While there is a genuine market for ergonomic relief, the $39 monthly cost is likely to cause high churn once a user has acquired a basic set of tools, making the subscription model unsustainable for long-term retention."
+ }
+}

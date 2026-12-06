@@ -41,6 +41,9 @@ class SimulationArtifacts:
     simulation_id: str
     actions: List[Dict[str, Any]] = field(default_factory=list)
     report_markdown: str = ""
+    # agent_id (str) -> {"agent_id", "agent_name", "response"}: answers to one neutral interview question
+    interviews: Dict[str, Dict[str, Any]] = field(default_factory=dict)
+    extra: Dict[str, Any] = field(default_factory=dict)  # roster, timings, ids
 
 
 @dataclass
@@ -54,6 +57,8 @@ class Verdict:
     herd_index: float = 0.0  # 0..1, engagement concentration (higher = more herding)
     n_actions: int = 0
     rationale: str = ""
+    # crowd details for display: per_agent stances, verbatim objections, counts, analyst score
+    details: Dict[str, Any] = field(default_factory=dict)
 
     def to_dict(self) -> Dict[str, Any]:
         return asdict(self)
@@ -67,6 +72,7 @@ class Verdict:
             top_motivations=list(d.get("top_motivations", [])),
             herd_index=float(d.get("herd_index", 0.0)),
             n_actions=int(d.get("n_actions", 0)),
+            details=dict(d.get("details") or {}),
             rationale=d.get("rationale", ""),
         )
 

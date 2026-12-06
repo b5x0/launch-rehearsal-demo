@@ -41,14 +41,14 @@ except Exception:  # pragma: no cover
     pass
 
 # USD per 1M tokens (input, output). Output includes thinking tokens, which Vertex bills as output.
-# Source: Vertex AI generative AI pricing page; checked when the model was chosen (see docs/SPEND.md).
+# Source: https://cloud.google.com/model-garden/pricing (global endpoint, standard tier), read 2026-12-05.
+# Gemini 3.8 Flash is at an introductory price until 2026-12-31 ($1.50 / $7.50 after).
 PRICES = {
-    "gemini-2.5-flash-lite": (0.10, 0.40),
-    "gemini-2.0-flash-lite": (0.075, 0.30),
-    "gemini-2.0-flash": (0.15, 0.60),
-    "gemini-2.5-flash": (0.30, 2.50),
+    "gemini-3.1-flash-lite": (0.25, 1.50),
+    "gemini-3.5-flash-lite": (0.30, 2.50),
+    "gemini-3.8-flash": (0.75, 3.75),
 }
-DEFAULT_PRICE = (0.50, 3.00)  # deliberately pessimistic for unknown models
+DEFAULT_PRICE = (1.50, 9.00)  # deliberately pessimistic for unknown models
 
 
 def price_for(model: str) -> tuple[float, float]:

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Launch rehearsal (demo)</title>
+<meta name="description" content="Rehearse your launch before you build.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1>Launch rehearsal (demo)</h1>
+  <p>Rehearse your launch before you build.</p>
+</div></header>
+<main class="wrap" id="top">
+  <section class="panel" aria-labelledby="try-h">
+    <h2 id="try-h">Try an idea</h2>
+    <form id="pitch-form">
+      <label for="pitch">Describe your idea in a few sentences</label>
+      <textarea id="pitch" maxlength="600" rows="5"></textarea>
+      <p class="muted" id="counter">0 / 600</p>
+      <button type="submit" class="btn">Rehearse the launch</button>
+    </form>
+    <div id="status" role="status" aria-live="polite"></div>
+  </section>
+
+  <section id="cards-section" aria-labelledby="cards-h">
+    <h2 id="cards-h">See a saved run</h2>
+    <ul id="cards" class="cards"></ul>
+  </section>
+
+  <article id="report" hidden></article>
+  <p><a href="#top" id="back" class="back">Back to start</a></p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

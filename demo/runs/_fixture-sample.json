@@ -1,0 +1,371 @@
+{
+ "slug": "_fixture-sample",
+ "title": "Sample fixture idea",
+ "pitch": "Generic sample pitch for testing the page.",
+ "crowd_description": "A generic sample crowd of 20 people.",
+ "settings": {
+  "model": "sample/model",
+  "agents": 20,
+  "rounds": 3,
+  "seed": "1"
+ },
+ "crowd": {
+  "agents": [
+   {
+    "id": 0,
+    "name": "Alex Sample",
+    "stance": "would_sign_up",
+    "quote": "Generic sample comment."
+   },
+   {
+    "id": 1,
+    "name": "Bea Sample",
+    "stance": "would_sign_up",
+    "quote": "Generic sample comment."
+   },
+   {
+    "id": 2,
+    "name": "Chris Sample",
+    "stance": "would_sign_up",
+    "quote": "Generic sample comment."
+   },
+   {
+    "id": 3,
+    "name": "Dana Sample",
+    "stance": "would_sign_up",
+    "quote": "Generic sample comment."
+   },
+   {
+    "id": 4,
+    "name": "Eli Sample",
+    "stance": "would_sign_up",
+    "quote": "Generic sample comment."
+   },
+   {
+    "id": 5,
+    "name": "Fay Sample",
+    "stance": "would_sign_up",
+    "quote": "Generic sample comment."
+   },
+   {
+    "id": 6,
+    "name": "Gus Sample",
+    "stance": "would_not",
+    "quote": "Generic sample comment."
+   },
+   {
+    "id": 7,
+    "name": "Hana Sample",
+    "stance": "would_not",
+    "quote": "Generic sample comment."
+   },
+   {
+    "id": 8,
+    "name": "Ivan Sample",
+    "stance": "would_not",
+    "quote": "Generic sample comment."
+   },
+   {
+    "id": 9,
+    "name": "Jo Sample",
+    "stance": "would_not",
+    "quote": "Generic sample comment."
+   },
+   {
+    "id": 10,
+    "name": "Kim Sample",
+    "stance": "would_not",
+    "quote": "Generic sample comment."
+   },
+   {
+    "id": 11,
+    "name": "Lee Sample",
+    "stance": "would_not",
+    "quote": "Generic sample comment."
+   },
+   {
+    "id": 12,
+    "name": "Max Sample",
+    "stance": "would_not",
+    "quote": "Generic sample comment."
+   },
+   {
+    "id": 13,
+    "name": "Nia Sample",
+    "stance": "would_not",
+    "quote": "Generic sample comment."
+   },
+   {
+    "id": 14,
+    "name": "Omar Sample",
+    "stance": "would_not",
+    "quote": "Generic sample comment."
+   },
+   {
+    "id": 15,
+    "name": "Pat Sample",
+    "stance": "would_not",
+    "quote": "Generic sample comment."
+   },
+   {
+    "id": 16,
+    "name": "Quinn Sample",
+    "stance": "undecided",
+    "quote": "Generic sample comment."
+   },
+   {
+    "id": 17,
+    "name": "Rae Sample",
+    "stance": "undecided",
+    "quote": "Generic sample comment."
+   },
+   {
+    "id": 18,
+    "name": "Sky Sample",
+    "stance": "undecided",
+    "quote": "Generic sample comment."
+   },
+   {
+    "id": 19,
+    "name": "Tom Sample",
+    "stance": "undecided",
+    "quote": "Generic sample comment."
+   }
+  ],
+  "counts": {
+   "would_sign_up": 6,
+   "would_not": 10,
+   "undecided": 4
+  },
+  "share_sign_up": 0.3
+ },
+ "objections": [
+  {
+   "quote": "Generic sample objection 0.",
+   "agent": "Gus Sample"
+  },
+  {
+   "quote": "Generic sample objection 1.",
+   "agent": "Hana Sample"
+  },
+  {
+   "quote": "Generic sample objection 2.",
+   "agent": "Ivan Sample"
+  }
+ ],
+ "trust": {
+  "grade": "D",
+  "meaning": "Generic sample sentence: the check was weak, so treat the result as a guess.",
+  "n_cases": 14,
+  "auc": 0.62,
+  "auc_ci": [
+   0.31,
+   0.88
+  ],
+  "herd_index": 0.41,
+  "stale": true,
+  "stale_reason": "Generic sample reason: the check data is old."
+ },
+ "premortem": {
+  "failure_modes": [
+   {
+    "rank": 1,
+    "title": "Generic failure mode 1",
+    "why": "Generic sample explanation.",
+    "cheapest_test": "Generic sample test with five real people."
+   },
+   {
+    "rank": 2,
+    "title": "Generic failure mode 2",
+    "why": "Generic sample explanation.",
+    "cheapest_test": "Generic sample test with five real people."
+   },
+   {
+    "rank": 3,
+    "title": "Generic failure mode 3",
+    "why": "Generic sample explanation.",
+    "cheapest_test": "Generic sample test with five real people."
+   }
+  ],
+  "fix": {
+   "description": "Generic sample fix description.",
+   "before": {
+    "agents": [
+     {
+      "id": 0,
+      "stance": "would_sign_up"
+     },
+     {
+      "id": 1,
+      "stance": "would_sign_up"
+     },
+     {
+      "id": 2,
+      "stance": "would_sign_up"
+     },
+     {
+      "id": 3,
+      "stance": "would_sign_up"
+     },
+     {
+      "id": 4,
+      "stance": "would_sign_up"
+     },
+     {
+      "id": 5,
+      "stance": "would_sign_up"
+     },
+     {
+      "id": 6,
+      "stance": "would_not"
+     },
+     {
+      "id": 7,
+      "stance": "would_not"
+     },
+     {
+      "id": 8,
+      "stance": "would_not"
+     },
+     {
+      "id": 9,
+      "stance": "would_not"
+     },
+     {
+      "id": 10,
+      "stance": "would_not"
+     },
+     {
+      "id": 11,
+      "stance": "would_not"
+     },
+     {
+      "id": 12,
+      "stance": "would_not"
+     },
+     {
+      "id": 13,
+      "stance": "would_not"
+     },
+     {
+      "id": 14,
+      "stance": "would_not"
+     },
+     {
+      "id": 15,
+      "stance": "would_not"
+     },
+     {
+      "id": 16,
+      "stance": "undecided"
+     },
+     {
+      "id": 17,
+      "stance": "undecided"
+     },
+     {
+      "id": 18,
+      "stance": "undecided"
+     },
+     {
+      "id": 19,
+      "stance": "undecided"
+     }
+    ],
+    "share_sign_up": 0.3
+   },
+   "after": {
+    "agents": [
+     {
+      "id": 0,
+      "stance": "would_sign_up"
+     },
+     {
+      "id": 1,
+      "stance": "would_sign_up"
+     },
+     {
+      "id": 2,
+      "stance": "would_sign_up"
+     },
+     {
+      "id": 3,
+      "stance": "would_sign_up"
+     },
+     {
+      "id": 4,
+      "stance": "would_sign_up"
+     },
+     {
+      "id": 5,
+      "stance": "would_sign_up"
+     },
+     {
+      "id": 6,
+      "stance": "would_sign_up"
+     },
+     {
+      "id": 7,
+      "stance": "would_sign_up"
+     },
+     {
+      "id": 8,
+      "stance": "would_sign_up"
+     },
+     {
+      "id": 9,
+      "stance": "would_not"
+     },
+     {
+      "id": 10,
+      "stance": "would_not"
+     },
+     {
+      "id": 11,
+      "stance": "would_not"
+     },
+     {
+      "id": 12,
+      "stance": "would_not"
+     },
+     {
+      "id": 13,
+      "stance": "would_not"
+     },
+     {
+      "id": 14,
+      "stance": "would_not"
+     },
+     {
+      "id": 15,
+      "stance": "would_not"
+     },
+     {
+      "id": 16,
+      "stance": "undecided"
+     },
+     {
+      "id": 17,
+      "stance": "undecided"
+     },
+     {
+      "id": 18,
+      "stance": "undecided"
+     },
+     {
+      "id": 19,
+      "stance": "undecided"
+     }
+    ],
+    "share_sign_up": 0.45
+   },
+   "gain": 0.15,
+   "noise_margin": 0.12,
+   "adopted": true,
+   "reason": "Gain 0.15 is above the noise margin 0.12, so the fix was adopted."
+  }
+ },
+ "data_flow_note": "Generic sample note about where text is sent.",
+ "generated_at": "2026-12-06T10:00:00Z",
+ "source_folder": "none"
+}

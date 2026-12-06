@@ -65,3 +65,6 @@ backend/data/demo_runtime/
 backend/uploads/
 logs/
 !backend/app/services/validation/data/
+demo/tests/node_modules
+backend/.hf-cache/
+backend/runs/

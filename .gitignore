@@ -58,3 +58,10 @@ backend/uploads/
 
 # Docker 数据
 data/
+# Launch rehearsal demo
+vertex_key.txt
+*.key
+backend/data/demo_runtime/
+backend/uploads/
+logs/
+!backend/app/services/validation/data/

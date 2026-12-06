@@ -1,0 +1,11 @@
+# Backend-only image for the launch rehearsal demo (Flask API + /demo page).
+FROM python:3.11-slim
+COPY --from=ghcr.io/astral-sh/uv:0.9.26 /uv /uvx /bin/
+ENV UV_LINK_MODE=copy PYTHONUNBUFFERED=1
+WORKDIR /app/backend
+COPY backend/pyproject.toml backend/uv.lock ./
+RUN uv sync --frozen --all-extras --no-install-project
+COPY backend/ ./
+COPY locales/ /app/locales/
+EXPOSE 5001
+CMD ["uv", "run", "--no-sync", "python", "run.py"]
